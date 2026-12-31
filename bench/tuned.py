@@ -43,3 +43,18 @@ JEV_DECISION = {
     "duplicate": "both_v2",  # 1.00 [1.00, 1.00]
     "claim": "claim",        # single wording; 0.72 [0.69, 0.73]
 }
+
+# Hosted System 1 APIs (added 2026-12-31, bench/run_decisions.py; recorded before any of their test
+# items ran). 50 dev items each, v2 wording. Best dev macro-F1; ties go to the order-averaged question.
+DECISION_API = {
+    "gpt-6-luna-decisions": {
+        "discount": "both_v2",   # all four forms tied at 1.00
+        "duplicate": "noul_v2",  # 1.00 [1.00, 1.00]; both 0.98, ab and ba 0.96
+        "claim": "claim",        # single wording; 0.72 [0.63, 0.80]
+    },
+    "gemini-decision-2": {
+        "discount": "both_v2",   # all four forms tied at 1.00
+        "duplicate": "both_v2",  # all four forms tied at 1.00
+        "claim": "claim",        # single wording; 0.91 [0.79, 0.97]
+    },
+}

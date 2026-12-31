@@ -43,6 +43,8 @@ EXTRACTORS = {
     "gemini-3.5-flash-lite text": ("gemini-3.5-flash-lite", "extract"),
 }
 HOSTED_DECISION_MODELS = ["gpt-6.3-astra", "gpt-6-luna", "gemini-4-carbon", "gemini-3.5-flash-lite"]
+# hosted System 1 models (bench/run_decisions.py, added 2026-12-31): Laya's questions and record format
+DECISION_API_MODELS = ["gpt-6-luna-decisions", "gemini-decision-2"]
 CLAUDE_DECISION_JOB = {"discount": "discount_v2", "duplicate": "duplicate_v2", "claim": "claim"}
 # Budget: Clairic text mode ran on DocILE test for a fixed subset only, the first 100 test documents
 # in the dataset's seeded order (chosen before any test result). All models are also scored on it.
@@ -65,7 +67,7 @@ def _version(model: str, job: str) -> str:
     return P.prompt_version(job)
 
 
-COMPARISON_MODELS = {"claude-opus-5-5", "gpt-6.3-astra", "gpt-6-luna", "gemini-4-carbon", "gemini-3.5-flash-lite"}
+COMPARISON_MODELS = {"claude-opus-5-5", *HOSTED_DECISION_MODELS, *DECISION_API_MODELS}
 
 
 def incomplete_note(model: str | None, job: str, dataset: str, ids: list[str]) -> str | None:
@@ -208,7 +210,7 @@ def evaluate_decisions(split: str, n_boot: int) -> tuple[dict, list[dict]]:
         runs = [(f"laya {q}{v}", (q, v, "laya", None)) for q, v in runs]
         # JEV-9B (added 2026-12-30): Laya's questions, v2 wording only (the wording family Laya chose on dev)
         jev = [("noul", "_v2"), ("ab", "_v2"), ("ba", "_v2"), ("both", "_v2")] if task != "claim" else [("claim", "")]
-        runs += [(f"jev-9b {q}{v}", (q, v, "jev-9b", None)) for q, v in jev]
+        runs += [(f"{m} {q}{v}", (q, v, m, None)) for m in ("jev-9b", *DECISION_API_MODELS) for q, v in jev]
         runs.append(("claude opus 5.5", ("claude", "", "claude-opus-5-5", CLAUDE_DECISION_JOB[task])))
         # hosted OpenAI / Gemini runs share Claude's prompts and record format (answer key "claude")
         runs += [(m, ("claude", "", m, CLAUDE_DECISION_JOB[task])) for m in HOSTED_DECISION_MODELS]
@@ -317,12 +319,19 @@ def evaluate_classification(split: str, n_boot: int) -> tuple[dict, list[dict]]:
     cuts["tfidf + logreg"] = _best_cut(list(tf["dev_probs"][:, inv]), dev_truth)
     p_split = tf["dev_probs"][:, inv] if split == "dev" else tf["test_probs"][:, inv]
     preds[("binary, dev cut-off", "tfidf + logreg")] = _cut(list(p_split), cuts["tfidf + logreg"])
-    for model in ("laya", "gliformer", "jev-9b"):
+    lat: dict[tuple[str, str], dict] = {}
+    for model in ("laya", "gliformer", "jev-9b", *DECISION_API_MODELS):
         for job, kind in (("doctype_flat", "flat"), ("doctype_binary", "binary")):
             recs = _preds(model, job, "rvl")
             if recs is None or not any(r["doc_id"] in recs for r in rows):
                 preds[(kind, model)] = "not run"
                 continue
+            if model in DECISION_API_MODELS:  # hosted: a partial run is "not run", never scored
+                have = sum(r["doc_id"] in recs for r in rows)
+                if have < len(rows):
+                    preds[(kind, model)] = f"not run: {have} of {len(rows)} pages answered"
+                    continue
+                lat[(kind, model)] = summarize_latency(recs[r["doc_id"]].get("latency_s") for r in rows)
             preds[(kind, model)] = [_cls_pred(recs.get(r["doc_id"]))[0] for r in rows]
             if kind == "binary":  # P(invoice) cut-off chosen on dev for the best invoice F1
                 cuts[model] = _best_cut(_p_invoice(recs, dev), dev_truth)
@@ -334,7 +343,6 @@ def evaluate_classification(split: str, n_boot: int) -> tuple[dict, list[dict]]:
                                                  for p in preds[("two-step", model)]]
     # Hosted comparison models (approved for RVL-CDIP on 2026-12-30, SSNs masked): direct answers only.
     # No dev run, so no dev cut-off and no two-step. A partial run is "not run", never scored.
-    lat: dict[tuple[str, str], dict] = {}
     for name, model in [("claude opus 5.5", "claude-opus-5-5")] + [(m, m) for m in HOSTED_DECISION_MODELS]:
         for job, kind in (("doctype_flat", "flat"), ("doctype_binary", "binary")):
             recs = _preds(model, job, "rvl") or {}

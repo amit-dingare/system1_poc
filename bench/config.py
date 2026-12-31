@@ -3,7 +3,7 @@
 Code lives in the project folder, which is synced by OneDrive. Everything large or sensitive
 (environments, model weights, datasets, OCR text, raw outputs) lives in WORK, outside OneDrive,
 so RVL-CDIP scans and their OCR text never reach the synced folder. The only way RVL-CDIP text may leave
-this machine is through the doctype_* jobs of run_hosted / run_claude, with Social Security numbers masked.
+this machine is through the doctype_* jobs of run_hosted / run_claude / run_decisions, with Social Security numbers masked.
 """
 
 from __future__ import annotations
@@ -29,7 +29,8 @@ PINS = {
 }
 
 # Datasets that may contain real personal data. Never printed. Hosted extraction and Clairic refuse them;
-# only the masked doctype_* jobs of run_hosted / run_claude may send them (user, 2026-12-30).
+# only the masked doctype_* jobs of run_hosted / run_claude (user, 2026-12-30) and run_decisions (user,
+# 2026-12-31) may send them.
 LOCAL_ONLY_DATASETS = {"rvl"}
 
 TESSERACT = Path(os.environ.get(

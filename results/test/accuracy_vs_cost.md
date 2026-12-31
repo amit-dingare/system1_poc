@@ -43,6 +43,8 @@
 | Decision: discount | majority | 0.67 [0.59, 0.74] | local ($0 API) |
 | Decision: discount | Laya | 0.63 [0.56, 0.71] | local ($0 API) |
 | Decision: discount | JEV-9B | 1.00 [1.00, 1.00] | local ($0 API) |
+| Decision: discount | luna-decisions | 1.00 [1.00, 1.00] | $0.08 |
+| Decision: discount | gemini-decision-2 | 1.00 [1.00, 1.00] | $0.07 |
 | Decision: discount | Opus 5.5 | 1.00 [1.00, 1.00] | $4.39 |
 | Decision: discount | gpt-6.3-astra | 1.00 [1.00, 1.00] | $4.85 |
 | Decision: discount | gpt-6-luna | 1.00 [1.00, 1.00] | $0.07 |
@@ -51,6 +53,8 @@
 | Decision: duplicate | majority | 0.50 [0.42, 0.58] | local ($0 API) |
 | Decision: duplicate | Laya | 0.47 [0.39, 0.55] | local ($0 API) |
 | Decision: duplicate | JEV-9B | 1.00 [1.00, 1.00] | local ($0 API) |
+| Decision: duplicate | luna-decisions | 1.00 [1.00, 1.00] | $0.13 |
+| Decision: duplicate | gemini-decision-2 | 1.00 [1.00, 1.00] | $0.12 |
 | Decision: duplicate | Opus 5.5 | 1.00 [1.00, 1.00] | $6.20 |
 | Decision: duplicate | gpt-6.3-astra | 1.00 [1.00, 1.00] | $7.89 |
 | Decision: duplicate | gpt-6-luna | 0.98 [0.95, 1.00] | $0.11 |
@@ -59,6 +63,8 @@
 | Decision: claim type | majority | 0.60 [0.53, 0.67] | local ($0 API) |
 | Decision: claim type | Laya | 0.23 [0.17, 0.30] | local ($0 API) |
 | Decision: claim type | JEV-9B | 0.85 [0.79, 0.91] | local ($0 API) |
+| Decision: claim type | luna-decisions | 0.57 [0.49, 0.64] | $0.06 |
+| Decision: claim type | gemini-decision-2 | 0.96 [0.93, 0.99] | $0.06 |
 | Decision: claim type | Opus 5.5 | 0.95 [0.91, 0.98] | $8.88 |
 | Decision: claim type | gpt-6.3-astra | 0.98 [0.95, 1.00] | $7.63 |
 | Decision: claim type | gpt-6-luna | 0.95 [0.91, 0.98] | $0.15 |
@@ -69,6 +75,8 @@
 | Classification: 16 document types | Laya | 0.15 [0.12, 0.17] | local ($0 API) |
 | Classification: 16 document types | GLiFormer | 0.42 [0.39, 0.45] | local ($0 API) |
 | Classification: 16 document types | JEV-9B | 0.61 [0.57, 0.64] | local ($0 API) |
+| Classification: 16 document types | luna-decisions | 0.65 [0.61, 0.68] | $0.07 |
+| Classification: 16 document types | gemini-decision-2 | 0.69 [0.66, 0.72] | $0.07 |
 | Classification: 16 document types | Opus 5.5 | 0.75 [0.72, 0.78] | $6.16 |
 | Classification: 16 document types | gpt-6.3-astra | 0.77 [0.74, 0.80] | $6.78 |
 | Classification: 16 document types | gpt-6-luna | 0.68 [0.65, 0.71] | $0.12 |
@@ -79,6 +87,8 @@
 | Classification: invoice or not | Laya | 0.54 [0.50, 0.58] | local ($0 API) |
 | Classification: invoice or not | GLiFormer | 0.52 [0.48, 0.55] | local ($0 API) |
 | Classification: invoice or not | JEV-9B | 0.82 [0.76, 0.87] | local ($0 API) |
+| Classification: invoice or not | luna-decisions | 0.83 [0.77, 0.89] | $0.05 |
+| Classification: invoice or not | gemini-decision-2 | 0.81 [0.75, 0.86] | $0.05 |
 | Classification: invoice or not | Opus 5.5 | 0.86 [0.80, 0.91] | $4.13 |
 | Classification: invoice or not | gpt-6.3-astra | 0.84 [0.78, 0.90] | $4.55 |
 | Classification: invoice or not | gpt-6-luna | 0.82 [0.76, 0.88] | $0.07 |

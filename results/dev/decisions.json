@@ -739,6 +739,470 @@
    "no": 37
   }
  },
+ "discount | gpt-6-luna-decisions noul_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0,
+  "calibration": {
+   "temperature": 0.5073936067464306,
+   "ece_before": 0.0,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18954279999888968,
+   "p95_s": 0.3448130750017297
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
+ "discount | gpt-6-luna-decisions ab_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.006000000000000116,
+  "calibration": {
+   "temperature": 0.06192030369613811,
+   "ece_before": 0.006000000000000116,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18954279999888968,
+   "p95_s": 0.3448130750017297
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
+ "discount | gpt-6-luna-decisions ba_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0008000000000000229,
+  "calibration": {
+   "temperature": 0.10738741990472533,
+   "ece_before": 0.0008000000000000229,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18954279999888968,
+   "p95_s": 0.3448130750017297
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
+ "discount | gpt-6-luna-decisions both_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0034000000000000696,
+  "calibration": {
+   "temperature": 0.07833636507182015,
+   "ece_before": 0.0034000000000000696,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18954279999888968,
+   "p95_s": 0.3448130750017297
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
+ "discount | gemini-decision-2 noul_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.002876401616016322,
+  "calibration": {
+   "temperature": 0.1301480155676513,
+   "ece_before": 0.002876401616016322,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.17591725000238512,
+   "p95_s": 0.26087124999685324
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
+ "discount | gemini-decision-2 ab_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0021617051782765184,
+  "calibration": {
+   "temperature": 0.13164919356882085,
+   "ece_before": 0.0021617051782765184,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.17591725000238512,
+   "p95_s": 0.26087124999685324
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
+ "discount | gemini-decision-2 ba_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.002537527289478203,
+  "calibration": {
+   "temperature": 0.13065157927060572,
+   "ece_before": 0.002537527289478203,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.17591725000238512,
+   "p95_s": 0.26087124999685324
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
+ "discount | gemini-decision-2 both_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     13,
+     0
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0023496162338773052,
+  "calibration": {
+   "temperature": 0.1311844707121513,
+   "ece_before": 0.0023496162338773052,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.17591725000238512,
+   "p95_s": 0.26087124999685324
+  },
+  "pred_counts": {
+   "yes": 13,
+   "no": 37
+  }
+ },
  "discount | claude opus 5.5": {
   "n": 50,
   "failures": 0,
@@ -1769,6 +2233,470 @@
    "no": 24
   }
  },
+ "duplicate | gpt-6-luna-decisions noul_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     26,
+     0
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0026000000000000467,
+  "calibration": {
+   "temperature": 0.07012774727980284,
+   "ece_before": 0.0026000000000000467,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18600359999982174,
+   "p95_s": 0.30326181000491464
+  },
+  "pred_counts": {
+   "yes": 26,
+   "no": 24
+  }
+ },
+ "duplicate | gpt-6-luna-decisions ab_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   0.96,
+   0.9,
+   1.0
+  ],
+  "macro_f1": [
+   0.96,
+   0.898989898989899,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 0.96,
+   "no": 0.96
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     24,
+     2
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   0.9230769230769231,
+   0.8076923076923077,
+   1.0
+  ],
+  "ece": 0.036599999999999994,
+  "calibration": {
+   "temperature": 0.33479737996004255,
+   "ece_before": 0.036599999999999994,
+   "ece_after": 0.03931428702689945
+  },
+  "latency": {
+   "median_s": 0.18600359999982174,
+   "p95_s": 0.30326181000491464
+  },
+  "pred_counts": {
+   "yes": 24,
+   "no": 26
+  }
+ },
+ "duplicate | gpt-6-luna-decisions ba_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   0.96,
+   0.9,
+   1.0
+  ],
+  "macro_f1": [
+   0.96,
+   0.8966515088879703,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 0.96,
+   "no": 0.96
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     24,
+     2
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   0.9230769230769231,
+   0.8,
+   1.0
+  ],
+  "ece": 0.03899999999999991,
+  "calibration": {
+   "temperature": 0.6249840193759133,
+   "ece_before": 0.03899999999999991,
+   "ece_after": 0.0405296338008908
+  },
+  "latency": {
+   "median_s": 0.18600359999982174,
+   "p95_s": 0.30326181000491464
+  },
+  "pred_counts": {
+   "yes": 24,
+   "no": 26
+  }
+ },
+ "duplicate | gpt-6-luna-decisions both_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   0.98,
+   0.94,
+   1.0
+  ],
+  "macro_f1": [
+   0.9799919967987194,
+   0.9379909053327822,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 0.9803921568627451,
+   "no": 0.9795918367346939
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     25,
+     1
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   0.9615384615384616,
+   0.8709677419354839,
+   1.0
+  ],
+  "ece": 0.04739999999999997,
+  "calibration": {
+   "temperature": 0.41407638384753126,
+   "ece_before": 0.04739999999999997,
+   "ece_after": 0.013405646866387302
+  },
+  "latency": {
+   "median_s": 0.18600359999982174,
+   "p95_s": 0.30326181000491464
+  },
+  "pred_counts": {
+   "yes": 25,
+   "no": 25
+  }
+ },
+ "duplicate | gemini-decision-2 noul_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     26,
+     0
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0028720913443840423,
+  "calibration": {
+   "temperature": 0.12993226487955192,
+   "ece_before": 0.0028720913443840423,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18241694999596803,
+   "p95_s": 0.2371701050105912
+  },
+  "pred_counts": {
+   "yes": 26,
+   "no": 24
+  }
+ },
+ "duplicate | gemini-decision-2 ab_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     26,
+     0
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0032048404831122035,
+  "calibration": {
+   "temperature": 0.09783354968653821,
+   "ece_before": 0.0032048404831122035,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18241694999596803,
+   "p95_s": 0.2371701050105912
+  },
+  "pred_counts": {
+   "yes": 26,
+   "no": 24
+  }
+ },
+ "duplicate | gemini-decision-2 ba_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     26,
+     0
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0026793363155196426,
+  "calibration": {
+   "temperature": 0.09888532745212014,
+   "ece_before": 0.0026793363155196426,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18241694999596803,
+   "p95_s": 0.2371701050105912
+  },
+  "pred_counts": {
+   "yes": 26,
+   "no": 24
+  }
+ },
+ "duplicate | gemini-decision-2 both_v2": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "macro_f1": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "f1_per_class": {
+   "yes": 1.0,
+   "no": 1.0
+  },
+  "confusion": {
+   "labels": [
+    "yes",
+    "no"
+   ],
+   "matrix": [
+    [
+     26,
+     0
+    ],
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  "precision": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ece": 0.0029420883993159785,
+  "calibration": {
+   "temperature": 0.09883650955208709,
+   "ece_before": 0.0029420883993159785,
+   "ece_after": 0.0
+  },
+  "latency": {
+   "median_s": 0.18241694999596803,
+   "p95_s": 0.2371701050105912
+  },
+  "pred_counts": {
+   "yes": 26,
+   "no": 24
+  }
+ },
  "duplicate | claude opus 5.5": {
   "n": 50,
   "failures": 0,
@@ -2251,6 +3179,146 @@
    "missed_discount": 6,
    "arithmetic_error": 1,
    "no_issue": 37
+  }
+ },
+ "claim | gpt-6-luna-decisions claim": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   0.58,
+   0.44,
+   0.7
+  ],
+  "macro_f1": [
+   0.7219512195121951,
+   0.6395644242503246,
+   0.8000348432055746
+  ],
+  "f1_per_class": {
+   "duplicate_billing": 1.0,
+   "missed_discount": 1.0,
+   "arithmetic_error": 0.4,
+   "no_issue": 0.4878048780487805
+  },
+  "confusion": {
+   "labels": [
+    "duplicate_billing",
+    "missed_discount",
+    "arithmetic_error",
+    "no_issue"
+   ],
+   "matrix": [
+    [
+     6,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     7,
+     1
+    ],
+    [
+     0,
+     0,
+     20,
+     10
+    ]
+   ]
+  },
+  "ece": 0.1768,
+  "calibration": {
+   "temperature": 1.2172357921877883,
+   "ece_before": 0.1768,
+   "ece_after": 0.13012209661256746
+  },
+  "latency": {
+   "median_s": 0.1829321000041091,
+   "p95_s": 0.2570389350024925
+  },
+  "pred_counts": {
+   "duplicate_billing": 6,
+   "missed_discount": 6,
+   "arithmetic_error": 27,
+   "no_issue": 11
+  }
+ },
+ "claim | gemini-decision-2 claim": {
+  "n": 50,
+  "failures": 0,
+  "accuracy": [
+   0.9,
+   0.82,
+   0.98
+  ],
+  "macro_f1": [
+   0.9053429027113238,
+   0.7932917567058353,
+   0.9735457981073652
+  ],
+  "f1_per_class": {
+   "duplicate_billing": 0.9090909090909091,
+   "missed_discount": 1.0,
+   "arithmetic_error": 0.8,
+   "no_issue": 0.9122807017543859
+  },
+  "confusion": {
+   "labels": [
+    "duplicate_billing",
+    "missed_discount",
+    "arithmetic_error",
+    "no_issue"
+   ],
+   "matrix": [
+    [
+     5,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     8,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     26
+    ]
+   ]
+  },
+  "ece": 0.037490180338196136,
+  "calibration": {
+   "temperature": 1.0642008103872476,
+   "ece_before": 0.037490180338196136,
+   "ece_after": 0.03509419133619765
+  },
+  "latency": {
+   "median_s": 0.1726152999981423,
+   "p95_s": 0.2419877050007926
+  },
+  "pred_counts": {
+   "duplicate_billing": 5,
+   "missed_discount": 6,
+   "arithmetic_error": 12,
+   "no_issue": 27
   }
  },
  "claim | claude opus 5.5": {

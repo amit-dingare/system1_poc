@@ -92,7 +92,8 @@ def decisions(res: dict) -> list[str]:
           "`both` ab and ba probabilities averaged. `_v2` = the evidence-based wording. ECE: top-label "
           "calibration error before -> after temperature scaling fit on dev (T). Chosen on dev "
           "(bench/tuned.py): Laya discount `ab_v2`, duplicate `ba_v2`, claim `claim`; JEV-9B discount and "
-          "duplicate `both_v2`, claim `claim`.", ""]
+          "duplicate `both_v2`, claim `claim`; gpt-6-luna-decisions discount `both_v2`, duplicate `noul_v2`, claim "
+          "`claim`; gemini-decision-2 discount and duplicate `both_v2`, claim `claim`.", ""]
     for task in ("discount", "duplicate", "claim"):
         rows = [(k.split(" | ")[1], v) for k, v in res.items() if k.startswith(task + " | ")]
         yes = task != "claim"
@@ -116,7 +117,8 @@ def classification(res: dict) -> list[str]:
           "vs everything else (1 invoice in 16 pages); `binary, dev cut-off` P(invoice) cut-off chosen on dev "
           "for the best invoice F1; `two-step binary` the two-step type mapped to invoice/other. Hosted models "
           "(added 2026-12-30, Social Security numbers masked first) ran on test only, one direct answer per "
-          "question. Clairic: not run.", "",
+          "question. The hosted System 1 APIs (gpt-6-luna-decisions, gemini-decision-2; added 2026-12-31, same "
+          "masking) also ran on dev, so they have a dev cut-off. Clairic: not run.", "",
           "| run | model | accuracy | macro F1 | invoice precision | invoice recall | failures | without low-text pages: accuracy / macro F1 |",
           "|---|---|---|---|---|---|---|---|"]
     flat = {}
@@ -140,7 +142,8 @@ def classification(res: dict) -> list[str]:
         md.append(f"| {t} | " + " | ".join(f"{flat[m][t]:.2f}" for m in flat) + " |")
     for k, m in res.items():
         if k in ("flat | claude opus 5.5", "flat | gpt-6.3-astra", "flat | gpt-6-luna", "flat | gemini-4-carbon",
-                 "flat | gemini-3.5-flash-lite", "flat | laya", "flat | gliformer", "flat | jev-9b", "flat | tfidf + logreg") and not m.get("not_run"):
+                 "flat | gemini-3.5-flash-lite", "flat | laya", "flat | gliformer", "flat | jev-9b", "flat | gpt-6-luna-decisions",
+                 "flat | gemini-decision-2", "flat | tfidf + logreg") and not m.get("not_run"):
             labels, mat = m["confusion"]["labels"], np.array(m["confusion"]["matrix"])
             off = [(mat[i, j], labels[i], labels[j]) for i in range(len(labels)) for j in range(len(labels)) if i != j]
             top = ", ".join(f"{a}->{b} ({n})" for n, a, b in sorted(off, reverse=True)[:6])
@@ -157,13 +160,15 @@ def speed(split: str) -> list[str]:
             ("gliformer", "extract", "cord"), ("gliformer", "extract", "docile"),
             ("jev-9b", "discount_v2", "decisions"), ("jev-9b", "duplicate_v2", "decisions"), ("jev-9b", "claim", "decisions"),
             ("jev-9b", "doctype_flat", "rvl"), ("jev-9b", "doctype_binary", "rvl")]
+    jobs += [(m, j, "rvl" if j.startswith("doctype") else "decisions") for m in ("gpt-6-luna-decisions", "gemini-decision-2")
+             for j in ("discount_v2", "duplicate_v2", "claim", "doctype_flat", "doctype_binary")]
     for model, job, ds in jobs:
         recs = cache.load(cache.path(model, job, ds, P.prompt_version(job)))
         name = "decisions" if ds == "decisions" else ds
         ids = {docs.item_id(r) for r in docs.load(name, split, task=job.replace("_v2", "") if ds == "decisions" else None)}
         lat = summarize_latency(r.get("latency_s") for k, r in recs.items() if k in ids)
         md.append(f"| {model} | {job} ({ds}) | {lat['median_s']:.3f} | {lat['p95_s']:.3f} |")
-    md += ["", "JEV-9B latency is with part of the model in CPU RAM (its bf16 weights do not fit the 12 GB GPU).",
+    md += ["", "gpt-6-luna-decisions and gemini-decision-2 are hosted; their times include the network.", "JEV-9B latency is with part of the model in CPU RAM (its bf16 weights do not fit the 12 GB GPU).",
            "GLiFormer extraction latency is the 4-threshold confidence sweep divided by 4 (about one call).",
            "Clairic latencies (hosted, Workers AI) are in the extraction tables.", ""]
     return md

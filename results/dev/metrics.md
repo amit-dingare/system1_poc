@@ -164,7 +164,7 @@ Peak memory on this machine (local models): {'laya': {'peak_gpu_gib': 2.04, 'rss
 
 ## Decisions (synthetic invoices)
 
-Question ids: `noul` yes/no; `ab` two options with A = yes; `ba` the same options with A = no; `both` ab and ba probabilities averaged. `_v2` = the evidence-based wording. ECE: top-label calibration error before -> after temperature scaling fit on dev (T). Chosen on dev (bench/tuned.py): Laya discount `ab_v2`, duplicate `ba_v2`, claim `claim`; JEV-9B discount and duplicate `both_v2`, claim `claim`.
+Question ids: `noul` yes/no; `ab` two options with A = yes; `ba` the same options with A = no; `both` ab and ba probabilities averaged. `_v2` = the evidence-based wording. ECE: top-label calibration error before -> after temperature scaling fit on dev (T). Chosen on dev (bench/tuned.py): Laya discount `ab_v2`, duplicate `ba_v2`, claim `claim`; JEV-9B discount and duplicate `both_v2`, claim `claim`; gpt-6-luna-decisions discount `both_v2`, duplicate `noul_v2`, claim `claim`; gemini-decision-2 discount and duplicate `both_v2`, claim `claim`.
 
 ### discount
 
@@ -183,6 +183,14 @@ Question ids: `noul` yes/no; `ab` two options with A = yes; `ba` the same option
 | jev-9b ab_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.02 -> 0.00 (0.05) | {'yes': 13, 'no': 37} |
 | jev-9b ba_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.02 -> 0.00 (0.05) | {'yes': 13, 'no': 37} |
 | jev-9b both_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.02 -> 0.00 (0.05) | {'yes': 13, 'no': 37} |
+| gpt-6-luna-decisions noul_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.51) | {'yes': 13, 'no': 37} |
+| gpt-6-luna-decisions ab_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.01 -> 0.00 (0.06) | {'yes': 13, 'no': 37} |
+| gpt-6-luna-decisions ba_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.11) | {'yes': 13, 'no': 37} |
+| gpt-6-luna-decisions both_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.08) | {'yes': 13, 'no': 37} |
+| gemini-decision-2 noul_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.13) | {'yes': 13, 'no': 37} |
+| gemini-decision-2 ab_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.13) | {'yes': 13, 'no': 37} |
+| gemini-decision-2 ba_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.13) | {'yes': 13, 'no': 37} |
+| gemini-decision-2 both_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.13) | {'yes': 13, 'no': 37} |
 | claude opus 5.5 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.04 -> 0.00 (0.05) | {'yes': 13, 'no': 37} |
 | gpt-6.3-astra | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.15) | {'yes': 13, 'no': 37} |
 | gpt-6-luna | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.01 -> 0.00 (0.11) | {'yes': 13, 'no': 37} |
@@ -206,6 +214,14 @@ Question ids: `noul` yes/no; `ab` two options with A = yes; `ba` the same option
 | jev-9b ab_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.07) | {'yes': 26, 'no': 24} |
 | jev-9b ba_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.01 -> 0.00 (0.07) | {'yes': 26, 'no': 24} |
 | jev-9b both_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.01 -> 0.00 (0.08) | {'yes': 26, 'no': 24} |
+| gpt-6-luna-decisions noul_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.07) | {'yes': 26, 'no': 24} |
+| gpt-6-luna-decisions ab_v2 | 0.96 [0.90, 1.00] | 0.96 [0.90, 1.00] | 1.00 [1.00, 1.00] | 0.92 [0.81, 1.00] | 0.04 -> 0.04 (0.33) | {'yes': 24, 'no': 26} |
+| gpt-6-luna-decisions ba_v2 | 0.96 [0.90, 1.00] | 0.96 [0.90, 1.00] | 1.00 [1.00, 1.00] | 0.92 [0.80, 1.00] | 0.04 -> 0.04 (0.62) | {'yes': 24, 'no': 26} |
+| gpt-6-luna-decisions both_v2 | 0.98 [0.94, 1.00] | 0.98 [0.94, 1.00] | 1.00 [1.00, 1.00] | 0.96 [0.87, 1.00] | 0.05 -> 0.01 (0.41) | {'yes': 25, 'no': 25} |
+| gemini-decision-2 noul_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.13) | {'yes': 26, 'no': 24} |
+| gemini-decision-2 ab_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.10) | {'yes': 26, 'no': 24} |
+| gemini-decision-2 ba_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.10) | {'yes': 26, 'no': 24} |
+| gemini-decision-2 both_v2 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.10) | {'yes': 26, 'no': 24} |
 | claude opus 5.5 | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.02 -> 0.00 (0.08) | {'yes': 26, 'no': 24} |
 | gpt-6.3-astra | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.51) | {'yes': 26, 'no': 24} |
 | gpt-6-luna | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 -> 0.00 (0.11) | {'yes': 26, 'no': 24} |
@@ -219,6 +235,8 @@ Question ids: `noul` yes/no; `ab` two options with A = yes; `ba` the same option
 | majority baseline | 0.60 [0.46, 0.74] | 0.19 [0.16, 0.21] | - | - |
 | laya claim | 0.30 [0.18, 0.42] | 0.26 [0.14, 0.40] | 0.45 -> 0.12 (20.00) | {'duplicate_billing': 23, 'missed_discount': 12, 'arithmetic_error': 2, 'no_issue': 13} |
 | jev-9b claim | 0.82 [0.70, 0.92] | 0.72 [0.69, 0.74] | 0.15 -> 0.13 (0.52) | {'duplicate_billing': 6, 'missed_discount': 6, 'arithmetic_error': 1, 'no_issue': 37} |
+| gpt-6-luna-decisions claim | 0.58 [0.44, 0.70] | 0.72 [0.64, 0.80] | 0.18 -> 0.13 (1.22) | {'duplicate_billing': 6, 'missed_discount': 6, 'arithmetic_error': 27, 'no_issue': 11} |
+| gemini-decision-2 claim | 0.90 [0.82, 0.98] | 0.91 [0.79, 0.97] | 0.04 -> 0.04 (1.06) | {'duplicate_billing': 5, 'missed_discount': 6, 'arithmetic_error': 12, 'no_issue': 27} |
 | claude opus 5.5 | 0.92 [0.84, 0.98] | 0.92 [0.81, 0.98] | 0.04 -> 0.01 (0.92) | {'duplicate_billing': 5, 'missed_discount': 6, 'arithmetic_error': 11, 'no_issue': 28} |
 | gpt-6.3-astra | 0.96 [0.90, 1.00] | 0.95 [0.86, 1.00] | 0.04 -> 0.03 (2.36) | {'duplicate_billing': 5, 'missed_discount': 6, 'arithmetic_error': 9, 'no_issue': 30} |
 | gpt-6-luna | 0.92 [0.84, 0.98] | 0.92 [0.81, 0.98] | 0.07 -> 0.14 (2.17) | {'duplicate_billing': 5, 'missed_discount': 6, 'arithmetic_error': 11, 'no_issue': 28} |
@@ -227,7 +245,7 @@ Question ids: `noul` yes/no; `ab` two options with A = yes; `ba` the same option
 
 ## Document classification (RVL-CDIP, OCR text)
 
-Runs: `flat` 16 types in one question; `two-step` group (defined on dev) then type; `binary` invoice vs everything else (1 invoice in 16 pages); `binary, dev cut-off` P(invoice) cut-off chosen on dev for the best invoice F1; `two-step binary` the two-step type mapped to invoice/other. Hosted models (added 2026-12-30, Social Security numbers masked first) ran on test only, one direct answer per question. Clairic: not run.
+Runs: `flat` 16 types in one question; `two-step` group (defined on dev) then type; `binary` invoice vs everything else (1 invoice in 16 pages); `binary, dev cut-off` P(invoice) cut-off chosen on dev for the best invoice F1; `two-step binary` the two-step type mapped to invoice/other. Hosted models (added 2026-12-30, Social Security numbers masked first) ran on test only, one direct answer per question. The hosted System 1 APIs (gpt-6-luna-decisions, gemini-decision-2; added 2026-12-31, same masking) also ran on dev, so they have a dev cut-off. Clairic: not run.
 
 | run | model | accuracy | macro F1 | invoice precision | invoice recall | failures | without low-text pages: accuracy / macro F1 |
 |---|---|---|---|---|---|---|---|
@@ -250,6 +268,14 @@ Runs: `flat` 16 types in one question; `two-step` group (defined on dev) then ty
 | binary | jev-9b | 0.96 [0.93, 0.98] | 0.83 [0.74, 0.91] | 0.62 [0.42, 0.83] | 0.75 [0.54, 0.93] | 0 | 0.95 / 0.83 |
 | binary, dev cut-off | jev-9b | 0.96 [0.93, 0.98] | 0.83 [0.74, 0.91] | 0.62 [0.42, 0.83] | 0.75 [0.54, 0.93] | 0 | 0.95 / 0.83 |
 | two-step | jev-9b | not run |||||||
+| flat | gpt-6-luna-decisions | 0.68 [0.63, 0.73] | 0.69 [0.63, 0.73] | - | - | 8 | 0.72 / 0.71 |
+| binary | gpt-6-luna-decisions | 0.95 [0.93, 0.97] | 0.76 [0.64, 0.86] | 0.69 [0.44, 0.93] | 0.45 [0.24, 0.67] | 0 | 0.95 / 0.78 |
+| binary, dev cut-off | gpt-6-luna-decisions | 0.96 [0.93, 0.98] | 0.79 [0.69, 0.89] | 0.69 [0.44, 0.91] | 0.55 [0.33, 0.77] | 0 | 0.96 / 0.81 |
+| two-step | gpt-6-luna-decisions | not run |||||||
+| flat | gemini-decision-2 | 0.71 [0.66, 0.76] | 0.72 [0.66, 0.76] | - | - | 0 | 0.75 / 0.73 |
+| binary | gemini-decision-2 | 0.95 [0.93, 0.97] | 0.80 [0.69, 0.88] | 0.63 [0.40, 0.85] | 0.60 [0.38, 0.81] | 0 | 0.96 / 0.81 |
+| binary, dev cut-off | gemini-decision-2 | 0.95 [0.93, 0.97] | 0.80 [0.69, 0.88] | 0.63 [0.40, 0.85] | 0.60 [0.38, 0.81] | 0 | 0.96 / 0.81 |
+| two-step | gemini-decision-2 | not run |||||||
 | flat | claude opus 5.5 | not run: 5 of 320 pages answered |||||||
 | binary | claude opus 5.5 | not run: 5 of 320 pages answered |||||||
 | flat | gpt-6.3-astra | not run: 5 of 320 pages answered |||||||
@@ -261,28 +287,28 @@ Runs: `flat` 16 types in one question; `two-step` group (defined on dev) then ty
 | flat | gemini-3.5-flash-lite | not run: 5 of 320 pages answered |||||||
 | binary | gemini-3.5-flash-lite | not run: 5 of 320 pages answered |||||||
 
-Low-text pages (< 10 OCR words): {'n': 37, 'of': 320}. TF-IDF: {'C': 30, 'dev_macro_f1': 0.6798598117021191}. Binary cut-offs chosen on dev: {'tfidf + logreg': 0.2787028452319874, 'laya': 0.9149, 'gliformer': 0.9171518137035378, 'jev-9b': 0.5079386830329895}.
+Low-text pages (< 10 OCR words): {'n': 37, 'of': 320}. TF-IDF: {'C': 30, 'dev_macro_f1': 0.6798598117021191}. Binary cut-offs chosen on dev: {'tfidf + logreg': 0.27870284522939676, 'laya': 0.9149, 'gliformer': 0.9171518137035378, 'jev-9b': 0.5079386830329895, 'gpt-6-luna-decisions': 0.27, 'gemini-decision-2': 0.506964709866146}.
 
 F1 per type:
 
-| type | majority baseline (flat) | tfidf + logreg (flat) | laya (flat) | laya (two-step) | gliformer (flat) | gliformer (two-step) | jev-9b (flat) |
-|---|---|---|---|---|---|---|---|
-| advertisement | 0.00 | 0.55 | 0.08 | 0.09 | 0.45 | 0.30 | 0.59 |
-| budget | 0.12 | 0.59 | 0.00 | 0.07 | 0.33 | 0.26 | 0.24 |
-| email | 0.00 | 0.89 | 0.12 | 0.17 | 0.45 | 0.30 | 0.81 |
-| file_folder | 0.00 | 0.49 | 0.16 | 0.00 | 0.17 | 0.18 | 0.70 |
-| form | 0.00 | 0.62 | 0.00 | 0.08 | 0.25 | 0.09 | 0.43 |
-| handwritten | 0.00 | 0.52 | 0.17 | 0.00 | 0.00 | 0.00 | 0.44 |
-| invoice | 0.00 | 0.67 | 0.18 | 0.13 | 0.45 | 0.41 | 0.61 |
-| letter | 0.00 | 0.63 | 0.15 | 0.07 | 0.40 | 0.49 | 0.67 |
-| memo | 0.00 | 0.82 | 0.38 | 0.00 | 0.52 | 0.36 | 0.72 |
-| news_article | 0.00 | 0.62 | 0.20 | 0.16 | 0.70 | 0.56 | 0.75 |
-| presentation | 0.00 | 0.41 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| questionnaire | 0.00 | 0.86 | 0.00 | 0.30 | 0.71 | 0.65 | 0.71 |
-| resume | 0.00 | 0.82 | 0.40 | 0.09 | 0.80 | 0.81 | 0.95 |
-| scientific_publication | 0.00 | 0.84 | 0.46 | 0.32 | 0.65 | 0.67 | 0.74 |
-| scientific_report | 0.00 | 0.58 | 0.16 | 0.17 | 0.47 | 0.54 | 0.59 |
-| specification | 0.00 | 0.95 | 0.24 | 0.00 | 0.58 | 0.71 | 0.80 |
+| type | majority baseline (flat) | tfidf + logreg (flat) | laya (flat) | laya (two-step) | gliformer (flat) | gliformer (two-step) | jev-9b (flat) | gpt-6-luna-decisions (flat) | gemini-decision-2 (flat) |
+|---|---|---|---|---|---|---|---|---|---|
+| advertisement | 0.00 | 0.55 | 0.08 | 0.09 | 0.45 | 0.30 | 0.59 | 0.63 | 0.76 |
+| budget | 0.12 | 0.59 | 0.00 | 0.07 | 0.33 | 0.26 | 0.24 | 0.43 | 0.40 |
+| email | 0.00 | 0.89 | 0.12 | 0.17 | 0.45 | 0.30 | 0.81 | 0.86 | 0.89 |
+| file_folder | 0.00 | 0.49 | 0.16 | 0.00 | 0.17 | 0.18 | 0.70 | 0.62 | 0.51 |
+| form | 0.00 | 0.62 | 0.00 | 0.08 | 0.25 | 0.09 | 0.43 | 0.52 | 0.59 |
+| handwritten | 0.00 | 0.52 | 0.17 | 0.00 | 0.00 | 0.00 | 0.44 | 0.68 | 0.65 |
+| invoice | 0.00 | 0.67 | 0.18 | 0.13 | 0.45 | 0.41 | 0.61 | 0.59 | 0.57 |
+| letter | 0.00 | 0.63 | 0.15 | 0.07 | 0.40 | 0.49 | 0.67 | 0.73 | 0.60 |
+| memo | 0.00 | 0.82 | 0.38 | 0.00 | 0.52 | 0.36 | 0.72 | 0.81 | 0.83 |
+| news_article | 0.00 | 0.62 | 0.20 | 0.16 | 0.70 | 0.56 | 0.75 | 0.77 | 0.81 |
+| presentation | 0.00 | 0.41 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.37 | 0.65 |
+| questionnaire | 0.00 | 0.86 | 0.00 | 0.30 | 0.71 | 0.65 | 0.71 | 0.82 | 0.82 |
+| resume | 0.00 | 0.82 | 0.40 | 0.09 | 0.80 | 0.81 | 0.95 | 0.89 | 0.97 |
+| scientific_publication | 0.00 | 0.84 | 0.46 | 0.32 | 0.65 | 0.67 | 0.74 | 0.76 | 0.86 |
+| scientific_report | 0.00 | 0.58 | 0.16 | 0.17 | 0.47 | 0.54 | 0.59 | 0.65 | 0.72 |
+| specification | 0.00 | 0.95 | 0.24 | 0.00 | 0.58 | 0.71 | 0.80 | 0.86 | 0.82 |
 
 Most common confusions, flat | tfidf + logreg: advertisement->file_folder (8), handwritten->file_folder (6), presentation->scientific_report (3), presentation->letter (3), file_folder->handwritten (3), budget->invoice (3)
 
@@ -291,6 +317,10 @@ Most common confusions, flat | laya: file_folder->handwritten (15), memo->email 
 Most common confusions, flat | gliformer: handwritten->letter (7), form->scientific_report (5), form->letter (5), file_folder->specification (5), memo->scientific_report (4), handwritten->advertisement (4)
 
 Most common confusions, flat | jev-9b: budget->invoice (7), questionnaire->form (5), scientific_report->scientific_publication (4), presentation->news_article (4), presentation->handwritten (4), news_article->handwritten (4)
+
+Most common confusions, flat | gpt-6-luna-decisions: invoice->form (6), budget->invoice (6), specification->form (4), presentation->scientific_report (4), presentation->news_article (4), budget->form (4)
+
+Most common confusions, flat | gemini-decision-2: budget->form (7), file_folder->letter (6), presentation->news_article (5), invoice->form (5), handwritten->file_folder (5), letter->memo (4)
 
 ## Speed (this machine, after warm-up)
 
@@ -309,7 +339,18 @@ Most common confusions, flat | jev-9b: budget->invoice (7), questionnaire->form 
 | jev-9b | claim (decisions) | 1.637 | 2.490 |
 | jev-9b | doctype_flat (rvl) | 1.702 | 3.010 |
 | jev-9b | doctype_binary (rvl) | 1.125 | 2.631 |
+| gpt-6-luna-decisions | discount_v2 (decisions) | 0.190 | 0.345 |
+| gpt-6-luna-decisions | duplicate_v2 (decisions) | 0.186 | 0.303 |
+| gpt-6-luna-decisions | claim (decisions) | 0.183 | 0.257 |
+| gpt-6-luna-decisions | doctype_flat (rvl) | 0.178 | 0.255 |
+| gpt-6-luna-decisions | doctype_binary (rvl) | 0.177 | 0.236 |
+| gemini-decision-2 | discount_v2 (decisions) | 0.176 | 0.261 |
+| gemini-decision-2 | duplicate_v2 (decisions) | 0.182 | 0.237 |
+| gemini-decision-2 | claim (decisions) | 0.173 | 0.242 |
+| gemini-decision-2 | doctype_flat (rvl) | 0.161 | 0.219 |
+| gemini-decision-2 | doctype_binary (rvl) | 0.155 | 0.220 |
 
+gpt-6-luna-decisions and gemini-decision-2 are hosted; their times include the network.
 JEV-9B latency is with part of the model in CPU RAM (its bf16 weights do not fit the 12 GB GPU).
 GLiFormer extraction latency is the 4-threshold confidence sweep divided by 4 (about one call).
 Clairic latencies (hosted, Workers AI) are in the extraction tables.

@@ -5759,3 +5759,1923 @@ rvl-scientific_report-2501747592_7593,jev-9b,"binary, dev cut-off",True,other,Fa
 rvl-scientific_report-87475105,jev-9b,"binary, dev cut-off",True,other,False,other,dev
 rvl-specification-2057448814_2057448815,jev-9b,"binary, dev cut-off",True,other,False,other,dev
 rvl-specification-2069732349,jev-9b,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-2058503151,gpt-6-luna-decisions,flat,False,advertisement,True,handwritten,dev
+rvl-advertisement-2061001888,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-2063684412,gpt-6-luna-decisions,flat,False,advertisement,True,FAILED,dev
+rvl-advertisement-2070190948,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-500362352+-2352,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-501948204,gpt-6-luna-decisions,flat,False,advertisement,False,handwritten,dev
+rvl-advertisement-502474072,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-502592372,gpt-6-luna-decisions,flat,True,advertisement,True,advertisement,dev
+rvl-advertisement-502598175,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-502612160+-2160,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-516425495+-5497,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-71213763,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-71359980,gpt-6-luna-decisions,flat,False,advertisement,False,form,dev
+rvl-advertisement-71389299,gpt-6-luna-decisions,flat,False,advertisement,False,form,dev
+rvl-advertisement-71917833,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-93852615,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-98227092,gpt-6-luna-decisions,flat,False,advertisement,True,FAILED,dev
+rvl-budget-0000435201,gpt-6-luna-decisions,flat,False,budget,True,FAILED,dev
+rvl-budget-01409351,gpt-6-luna-decisions,flat,False,budget,False,form,dev
+rvl-budget-09005341,gpt-6-luna-decisions,flat,False,budget,False,form,dev
+rvl-budget-11005187,gpt-6-luna-decisions,flat,False,budget,False,memo,dev
+rvl-budget-11007129,gpt-6-luna-decisions,flat,False,budget,False,form,dev
+rvl-budget-2040649107,gpt-6-luna-decisions,flat,False,budget,False,invoice,dev
+rvl-budget-2040962469_2040962470,gpt-6-luna-decisions,flat,True,budget,False,budget,dev
+rvl-budget-2049426304_2049426308,gpt-6-luna-decisions,flat,True,budget,False,budget,dev
+rvl-budget-2077000117,gpt-6-luna-decisions,flat,False,budget,False,invoice,dev
+rvl-budget-24010598,gpt-6-luna-decisions,flat,False,budget,False,invoice,dev
+rvl-budget-okl00203.52,gpt-6-luna-decisions,flat,False,budget,False,invoice,dev
+rvl-budget-ti14861741,gpt-6-luna-decisions,flat,True,budget,False,budget,dev
+rvl-budget-ti16980390_0394,gpt-6-luna-decisions,flat,False,budget,True,letter,dev
+rvl-budget-tnwl0025821,gpt-6-luna-decisions,flat,False,budget,False,form,dev
+rvl-budget-tob07117.33,gpt-6-luna-decisions,flat,False,budget,False,invoice,dev
+rvl-email-2072185446c_5447,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2072356455c,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2072389300d_9301,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2072537291a,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2074179123a,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2078307283,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2078480511,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2078721472b,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2081501092,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2505398846a,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-527815163+-5163,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-528010642+-0645,gpt-6-luna-decisions,flat,False,email,False,advertisement,dev
+rvl-email-528014204+-4207,gpt-6-luna-decisions,flat,False,email,False,memo,dev
+rvl-email-529208551+-8562,gpt-6-luna-decisions,flat,False,email,True,scientific_report,dev
+rvl-email-530906264+-6278,gpt-6-luna-decisions,flat,False,email,False,form,dev
+rvl-file_folder-0060161287,gpt-6-luna-decisions,flat,False,file_folder,True,FAILED,dev
+rvl-file_folder-0060211799,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2023618405,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2030618164,gpt-6-luna-decisions,flat,False,file_folder,True,FAILED,dev
+rvl-file_folder-2042411446,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2044344063,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2048881104,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2067530126,gpt-6-luna-decisions,flat,True,file_folder,False,file_folder,dev
+rvl-file_folder-2067708279,gpt-6-luna-decisions,flat,True,file_folder,False,file_folder,dev
+rvl-file_folder-50428461-8461,gpt-6-luna-decisions,flat,False,file_folder,True,FAILED,dev
+rvl-file_folder-50595966-5966,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-91980391,gpt-6-luna-decisions,flat,False,file_folder,True,handwritten,dev
+rvl-file_folder-94404987,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-form-0012198677,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-01185877,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2051036417,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2051732245,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2056600094,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2062100518,gpt-6-luna-decisions,flat,False,form,False,email,dev
+rvl-form-2063652539,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2073806203,gpt-6-luna-decisions,flat,False,form,False,scientific_report,dev
+rvl-form-2074677755,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2078139419,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2078562118,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-507714325+-4327,gpt-6-luna-decisions,flat,False,form,False,file_folder,dev
+rvl-form-510300277+-0277,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-516063762+-3765,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-520093890+-3893,gpt-6-luna-decisions,flat,False,form,True,presentation,dev
+rvl-form-87115849_5851,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-96076934,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-handwritten-504973736_504973739,gpt-6-luna-decisions,flat,False,handwritten,True,file_folder,dev
+rvl-handwritten-506435073_506435081,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-506698217,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-508464190_508464191,gpt-6-luna-decisions,flat,False,handwritten,True,file_folder,dev
+rvl-handwritten-513601892,gpt-6-luna-decisions,flat,False,handwritten,False,letter,dev
+rvl-handwritten-517547221+-7224,gpt-6-luna-decisions,flat,False,handwritten,False,form,dev
+rvl-handwritten-517687407+-7408,gpt-6-luna-decisions,flat,True,handwritten,True,handwritten,dev
+rvl-handwritten-518220618+-0619,gpt-6-luna-decisions,flat,False,handwritten,True,file_folder,dev
+rvl-handwritten-518220744+-0744,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-518223911+-3912,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-518224203+-4205,gpt-6-luna-decisions,flat,True,handwritten,True,handwritten,dev
+rvl-handwritten-519626635+-6636,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-521429712+-9712,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-522721930+-1931,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-522752083+-2086,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-524120226+-0230,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-invoice-0001156475,gpt-6-luna-decisions,flat,False,invoice,True,form,dev
+rvl-invoice-0060116328,gpt-6-luna-decisions,flat,False,invoice,True,advertisement,dev
+rvl-invoice-0060281109,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-03565384,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-11233923,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-2021630832,gpt-6-luna-decisions,flat,False,invoice,False,form,dev
+rvl-invoice-2028716454,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-2029370352,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-80701394,gpt-6-luna-decisions,flat,False,invoice,False,form,dev
+rvl-invoice-87147985,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-91550518,gpt-6-luna-decisions,flat,False,invoice,False,form,dev
+rvl-invoice-ti15269213_9214,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-ti16310287,gpt-6-luna-decisions,flat,False,invoice,False,form,dev
+rvl-invoice-ti16310871,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-letter-0000293552,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-0001172609,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-03602166_03602167,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-2028443172_3173,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-2041816851,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-2064862972_2973,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-50045268,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-506682377+-2379,gpt-6-luna-decisions,flat,False,letter,False,advertisement,dev
+rvl-letter-509405202_509405203,gpt-6-luna-decisions,flat,False,letter,False,memo,dev
+rvl-letter-515688679+-8682,gpt-6-luna-decisions,flat,False,letter,False,memo,dev
+rvl-letter-518447261+-7263,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-timn0165856_5864,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-memo-0000075801,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-0000258115,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-0060052293,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-0060161368,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-1000052005,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-1000135501,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-1000827638,gpt-6-luna-decisions,flat,False,memo,False,scientific_report,dev
+rvl-memo-1000881688,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-1001802602_1001802604,gpt-6-luna-decisions,flat,False,memo,False,letter,dev
+rvl-memo-1003184438_1003184439,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-2023392672,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-2024273086,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-2076203831,gpt-6-luna-decisions,flat,False,memo,False,letter,dev
+rvl-memo-2076233109,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-2078366633_6634,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-87216853_87216855,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-96156256,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-news_article-01139021,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-1003185622_1003185625,gpt-6-luna-decisions,flat,False,news_article,False,scientific_publication,dev
+rvl-news_article-1003542937-a,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2023175415,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2023269968,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2047128103_8105,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2048548061_8062,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2048551932,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2069591998,gpt-6-luna-decisions,flat,False,news_article,False,letter,dev
+rvl-news_article-2070691640,gpt-6-luna-decisions,flat,False,news_article,False,handwritten,dev
+rvl-news_article-2071549589,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2074292203,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2078881420a_1421,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2083542847,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2083774551,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2083790522,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-2085579641,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-88066541,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-news_article-tob11428.13,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-presentation-0001162722,gpt-6-luna-decisions,flat,False,presentation,False,form,dev
+rvl-presentation-0001253660,gpt-6-luna-decisions,flat,False,presentation,False,file_folder,dev
+rvl-presentation-0060194712,gpt-6-luna-decisions,flat,False,presentation,False,news_article,dev
+rvl-presentation-01133083,gpt-6-luna-decisions,flat,False,presentation,False,scientific_report,dev
+rvl-presentation-01254720,gpt-6-luna-decisions,flat,False,presentation,False,advertisement,dev
+rvl-presentation-2022208535_2022208537,gpt-6-luna-decisions,flat,False,presentation,False,news_article,dev
+rvl-presentation-2024843504_2024843580,gpt-6-luna-decisions,flat,True,presentation,False,presentation,dev
+rvl-presentation-2028921827,gpt-6-luna-decisions,flat,True,presentation,False,presentation,dev
+rvl-presentation-2041252180_2215,gpt-6-luna-decisions,flat,True,presentation,False,presentation,dev
+rvl-presentation-2044412148,gpt-6-luna-decisions,flat,False,presentation,False,news_article,dev
+rvl-presentation-2074586659_6676,gpt-6-luna-decisions,flat,False,presentation,False,scientific_publication,dev
+rvl-presentation-2080637038_7039,gpt-6-luna-decisions,flat,True,presentation,False,presentation,dev
+rvl-presentation-2081471503_1508,gpt-6-luna-decisions,flat,False,presentation,False,scientific_report,dev
+rvl-presentation-2500128034,gpt-6-luna-decisions,flat,False,presentation,False,advertisement,dev
+rvl-presentation-2501406920_2501406923,gpt-6-luna-decisions,flat,False,presentation,False,scientific_report,dev
+rvl-presentation-92705457,gpt-6-luna-decisions,flat,False,presentation,False,letter,dev
+rvl-questionnaire-0001478022,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-2024748115_2024748117,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-2060020129_2060020145,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-2504030197_0213,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-505866001,gpt-6-luna-decisions,flat,False,questionnaire,False,form,dev
+rvl-questionnaire-505936891+-6896,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-506049650+-9656,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-508280955+-0956,gpt-6-luna-decisions,flat,False,questionnaire,False,scientific_report,dev
+rvl-questionnaire-517619214+-9215,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-518218847+-8848,gpt-6-luna-decisions,flat,False,questionnaire,False,letter,dev
+rvl-questionnaire-522814699+-4700,gpt-6-luna-decisions,flat,False,questionnaire,False,letter,dev
+rvl-questionnaire-524698497+-8760,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-60000191_60000193,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-88017236_88017237,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-resume-0000144815,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-1005135443,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-10393366,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-2021584855_2021584868,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-2023342863_2023342873,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-2072741649_1651,gpt-6-luna-decisions,flat,False,resume,False,handwritten,dev
+rvl-resume-2501070889_2501070900,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-40013740-3741,gpt-6-luna-decisions,flat,False,resume,False,form,dev
+rvl-resume-40018363-8364,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-50150808-0811,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-50290448-0450,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-50351646-1647,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-50438300-8302,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-50466623-6624,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-50502792-2793,gpt-6-luna-decisions,flat,False,resume,False,form,dev
+rvl-resume-50565140-5141,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-resume-50579701-9702,gpt-6-luna-decisions,flat,False,resume,False,form,dev
+rvl-resume-50616974-6975,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-scientific_publication-0000720380,gpt-6-luna-decisions,flat,False,scientific_publication,False,news_article,dev
+rvl-scientific_publication-03755083_03755094,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-1002976777,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-10168054_10168058,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2024484688,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2025994461,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2025995243,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2051516608_2051516612,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2063607236,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2065329420_9422,gpt-6-luna-decisions,flat,False,scientific_publication,False,news_article,dev
+rvl-scientific_publication-2075169560_9567,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2076412401_2417,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2501052046_2501052050,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2505487720_7726,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-50349052-9059,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-50532264-2264,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-60031543_60031554,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-PUBLICATIONS036306-6,gpt-6-luna-decisions,flat,False,scientific_publication,False,advertisement,dev
+rvl-scientific_report-0000981206,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2021580182_2021580191,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2024707288_2024707304,gpt-6-luna-decisions,flat,False,scientific_report,False,scientific_publication,dev
+rvl-scientific_report-2026464058_2026464063,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2028524860_2028524862,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2050865191,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2063122298,gpt-6-luna-decisions,flat,False,scientific_report,False,scientific_publication,dev
+rvl-scientific_report-2064511195,gpt-6-luna-decisions,flat,False,scientific_report,False,scientific_publication,dev
+rvl-scientific_report-2073037153,gpt-6-luna-decisions,flat,False,scientific_report,False,form,dev
+rvl-scientific_report-2076121195_1315,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2078574909_4911,gpt-6-luna-decisions,flat,False,scientific_report,False,budget,dev
+rvl-scientific_report-2505158253_8254,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2505380351,gpt-6-luna-decisions,flat,False,scientific_report,False,form,dev
+rvl-scientific_report-81305424,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-87326828,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-89388876_8884,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-98703946,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-specification-0011920135,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2031299179,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2031506109_6110,gpt-6-luna-decisions,flat,False,specification,False,handwritten,dev
+rvl-specification-2031516137,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2053578962_2053578967,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2057409245_2057409249,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2057410682_2057410683,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2057416899_2057416900,gpt-6-luna-decisions,flat,False,specification,False,form,dev
+rvl-specification-2057432130,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2057466926_2057466927,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2057672002,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2069714655,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2069730613,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-2069731963,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-504526150,gpt-6-luna-decisions,flat,False,specification,False,form,dev
+rvl-specification-508206485_508206491,gpt-6-luna-decisions,flat,False,specification,False,form,dev
+rvl-specification-509334712_509334713,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-specification-522289062+-9067,gpt-6-luna-decisions,flat,True,specification,True,specification,dev
+rvl-advertisement-03280313,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-2084412858,gpt-6-luna-decisions,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-502219156,gpt-6-luna-decisions,flat,False,advertisement,True,file_folder,dev
+rvl-budget-0001490140,gpt-6-luna-decisions,flat,True,budget,False,budget,dev
+rvl-budget-2041718454,gpt-6-luna-decisions,flat,True,budget,False,budget,dev
+rvl-budget-2045814314,gpt-6-luna-decisions,flat,True,budget,False,budget,dev
+rvl-budget-86264081_4082,gpt-6-luna-decisions,flat,False,budget,True,file_folder,dev
+rvl-budget-94008170,gpt-6-luna-decisions,flat,False,budget,False,invoice,dev
+rvl-email-2078707162,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2080920004a,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2083705622,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2084578473_8474,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-email-2085108245a,gpt-6-luna-decisions,flat,True,email,False,email,dev
+rvl-file_folder-0060336284,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2021605236,gpt-6-luna-decisions,flat,False,file_folder,True,FAILED,dev
+rvl-file_folder-2021631893,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2046516000,gpt-6-luna-decisions,flat,False,file_folder,True,presentation,dev
+rvl-file_folder-2050850232,gpt-6-luna-decisions,flat,False,file_folder,True,FAILED,dev
+rvl-file_folder-2080506401,gpt-6-luna-decisions,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-60012156,gpt-6-luna-decisions,flat,False,file_folder,True,advertisement,dev
+rvl-form-03307110_03307111,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-2061671042,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-form-520977001+-7001,gpt-6-luna-decisions,flat,True,form,False,form,dev
+rvl-handwritten-503216233+-6233,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-517237477+-7479,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-517548578+-8579,gpt-6-luna-decisions,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-522676590+-6590,gpt-6-luna-decisions,flat,False,handwritten,False,advertisement,dev
+rvl-invoice-0001464616,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-00921536,gpt-6-luna-decisions,flat,False,invoice,False,scientific_report,dev
+rvl-invoice-2021633311,gpt-6-luna-decisions,flat,False,invoice,False,form,dev
+rvl-invoice-2028725892,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-invoice-2084020105,gpt-6-luna-decisions,flat,False,invoice,False,budget,dev
+rvl-invoice-ti31379007_9013,gpt-6-luna-decisions,flat,True,invoice,False,invoice,dev
+rvl-letter-0001172429,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-0060058175,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-1000127780_1000127782,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-11281701,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-2022924651_2022924653,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-2063858169,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-letter-502853989,gpt-6-luna-decisions,flat,False,letter,False,memo,dev
+rvl-letter-91769126,gpt-6-luna-decisions,flat,True,letter,False,letter,dev
+rvl-memo-0000977058,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-0060217707,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-memo-0071039894,gpt-6-luna-decisions,flat,True,memo,False,memo,dev
+rvl-news_article-1005040547,gpt-6-luna-decisions,flat,True,news_article,False,news_article,dev
+rvl-presentation-0000158951,gpt-6-luna-decisions,flat,False,presentation,False,news_article,dev
+rvl-presentation-2046038044_8048,gpt-6-luna-decisions,flat,True,presentation,False,presentation,dev
+rvl-presentation-89546499_6520,gpt-6-luna-decisions,flat,False,presentation,False,scientific_publication,dev
+rvl-presentation-tob06114.28_tob06114.41,gpt-6-luna-decisions,flat,False,presentation,False,scientific_report,dev
+rvl-questionnaire-0001223908,gpt-6-luna-decisions,flat,False,questionnaire,False,news_article,dev
+rvl-questionnaire-01838136_01838140,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-505528720_505528734,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-506994877+-4877,gpt-6-luna-decisions,flat,False,questionnaire,False,form,dev
+rvl-questionnaire-507288261,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-92515817_5818,gpt-6-luna-decisions,flat,True,questionnaire,False,questionnaire,dev
+rvl-resume-50147338-7350,gpt-6-luna-decisions,flat,True,resume,True,resume,dev
+rvl-resume-50471375-1376,gpt-6-luna-decisions,flat,True,resume,False,resume,dev
+rvl-scientific_publication-2024886487_6488,gpt-6-luna-decisions,flat,False,scientific_publication,False,handwritten,dev
+rvl-scientific_publication-2029135597,gpt-6-luna-decisions,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_report-2053694974,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2501747592_7593,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-87475105,gpt-6-luna-decisions,flat,True,scientific_report,False,scientific_report,dev
+rvl-specification-2057448814_2057448815,gpt-6-luna-decisions,flat,False,specification,False,form,dev
+rvl-specification-2069732349,gpt-6-luna-decisions,flat,True,specification,False,specification,dev
+rvl-advertisement-2058503151,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-advertisement-2061001888,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-2063684412,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-advertisement-2070190948,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-500362352+-2352,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-501948204,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-502474072,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-502592372,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-advertisement-502598175,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-502612160+-2160,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-516425495+-5497,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-71213763,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-71359980,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-71389299,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-71917833,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-93852615,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-98227092,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-budget-0000435201,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-budget-01409351,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-09005341,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-11005187,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-11007129,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-2040649107,gpt-6-luna-decisions,binary,False,other,False,invoice,dev
+rvl-budget-2040962469_2040962470,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-2049426304_2049426308,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-2077000117,gpt-6-luna-decisions,binary,False,other,False,invoice,dev
+rvl-budget-24010598,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-okl00203.52,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-ti14861741,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-ti16980390_0394,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-budget-tnwl0025821,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-tob07117.33,gpt-6-luna-decisions,binary,False,other,False,invoice,dev
+rvl-email-2072185446c_5447,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2072356455c,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2072389300d_9301,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2072537291a,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2074179123a,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2078307283,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2078480511,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2078721472b,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2081501092,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2505398846a,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-527815163+-5163,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-528010642+-0645,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-528014204+-4207,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-529208551+-8562,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-email-530906264+-6278,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-file_folder-0060161287,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-0060211799,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2023618405,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2030618164,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2042411446,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2044344063,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2048881104,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2067530126,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-file_folder-2067708279,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-file_folder-50428461-8461,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-50595966-5966,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-91980391,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-94404987,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-form-0012198677,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-01185877,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2051036417,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2051732245,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2056600094,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2062100518,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2063652539,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2073806203,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2074677755,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2078139419,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2078562118,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-507714325+-4327,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-510300277+-0277,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-516063762+-3765,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-520093890+-3893,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-form-87115849_5851,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-96076934,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-504973736_504973739,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-handwritten-506435073_506435081,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-506698217,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-508464190_508464191,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-handwritten-513601892,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-517547221+-7224,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-517687407+-7408,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-handwritten-518220618+-0619,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-handwritten-518220744+-0744,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-518223911+-3912,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-518224203+-4205,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-handwritten-519626635+-6636,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-521429712+-9712,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-522721930+-1931,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-522752083+-2086,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-524120226+-0230,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-invoice-0001156475,gpt-6-luna-decisions,binary,False,invoice,True,other,dev
+rvl-invoice-0060116328,gpt-6-luna-decisions,binary,False,invoice,True,other,dev
+rvl-invoice-0060281109,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-03565384,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-11233923,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-2021630832,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-2028716454,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-2029370352,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-80701394,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-87147985,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-91550518,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-ti15269213_9214,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-ti16310287,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-ti16310871,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-letter-0000293552,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-0001172609,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-03602166_03602167,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-2028443172_3173,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-2041816851,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-2064862972_2973,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-50045268,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-506682377+-2379,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-509405202_509405203,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-515688679+-8682,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-518447261+-7263,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-timn0165856_5864,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-0000075801,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-0000258115,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-0060052293,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-0060161368,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-1000052005,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-1000135501,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-1000827638,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-1000881688,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-1001802602_1001802604,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-1003184438_1003184439,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-2023392672,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-2024273086,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-2076203831,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-2076233109,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-2078366633_6634,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-87216853_87216855,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-96156256,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-01139021,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-1003185622_1003185625,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-1003542937-a,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2023175415,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2023269968,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2047128103_8105,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2048548061_8062,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2048551932,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2069591998,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2070691640,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2071549589,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2074292203,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2078881420a_1421,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2083542847,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2083774551,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2083790522,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-2085579641,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-88066541,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-tob11428.13,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-0001162722,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-0001253660,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-0060194712,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-01133083,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-01254720,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2022208535_2022208537,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2024843504_2024843580,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2028921827,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2041252180_2215,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2044412148,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2074586659_6676,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2080637038_7039,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2081471503_1508,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2500128034,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2501406920_2501406923,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-92705457,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-0001478022,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-2024748115_2024748117,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-2060020129_2060020145,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-2504030197_0213,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-505866001,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-505936891+-6896,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-506049650+-9656,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-508280955+-0956,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-517619214+-9215,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-518218847+-8848,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-522814699+-4700,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-524698497+-8760,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-60000191_60000193,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-88017236_88017237,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-0000144815,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-1005135443,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-10393366,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-2021584855_2021584868,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-2023342863_2023342873,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-2072741649_1651,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-2501070889_2501070900,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-40013740-3741,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-40018363-8364,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50150808-0811,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50290448-0450,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50351646-1647,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50438300-8302,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50466623-6624,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50502792-2793,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50565140-5141,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50579701-9702,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50616974-6975,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-0000720380,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-03755083_03755094,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-1002976777,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-10168054_10168058,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2024484688,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2025994461,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2025995243,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2051516608_2051516612,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2063607236,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2065329420_9422,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2075169560_9567,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2076412401_2417,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2501052046_2501052050,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2505487720_7726,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-50349052-9059,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-50532264-2264,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-60031543_60031554,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-PUBLICATIONS036306-6,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-0000981206,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2021580182_2021580191,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2024707288_2024707304,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2026464058_2026464063,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2028524860_2028524862,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2050865191,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2063122298,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2064511195,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2073037153,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2076121195_1315,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2078574909_4911,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2505158253_8254,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2505380351,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-81305424,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-87326828,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-89388876_8884,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-98703946,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-0011920135,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2031299179,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2031506109_6110,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2031516137,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2053578962_2053578967,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2057409245_2057409249,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2057410682_2057410683,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2057416899_2057416900,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2057432130,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2057466926_2057466927,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2057672002,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2069714655,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2069730613,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2069731963,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-504526150,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-508206485_508206491,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-509334712_509334713,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-522289062+-9067,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-advertisement-03280313,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-2084412858,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-502219156,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-budget-0001490140,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-2041718454,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-2045814314,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-budget-86264081_4082,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-budget-94008170,gpt-6-luna-decisions,binary,False,other,False,invoice,dev
+rvl-email-2078707162,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2080920004a,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2083705622,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2084578473_8474,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-email-2085108245a,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-file_folder-0060336284,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2021605236,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2021631893,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2046516000,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2050850232,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-2080506401,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-file_folder-60012156,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-form-03307110_03307111,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-2061671042,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-form-520977001+-7001,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-503216233+-6233,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-517237477+-7479,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-517548578+-8579,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-handwritten-522676590+-6590,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-invoice-0001464616,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-00921536,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-2021633311,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-2028725892,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-invoice-2084020105,gpt-6-luna-decisions,binary,False,invoice,False,other,dev
+rvl-invoice-ti31379007_9013,gpt-6-luna-decisions,binary,True,invoice,False,invoice,dev
+rvl-letter-0001172429,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-0060058175,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-1000127780_1000127782,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-11281701,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-2022924651_2022924653,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-2063858169,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-502853989,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-letter-91769126,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-0000977058,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-0060217707,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-memo-0071039894,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-news_article-1005040547,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-0000158951,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-2046038044_8048,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-89546499_6520,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-presentation-tob06114.28_tob06114.41,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-0001223908,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-01838136_01838140,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-505528720_505528734,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-506994877+-4877,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-507288261,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-questionnaire-92515817_5818,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-resume-50147338-7350,gpt-6-luna-decisions,binary,True,other,True,other,dev
+rvl-resume-50471375-1376,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2024886487_6488,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_publication-2029135597,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2053694974,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-2501747592_7593,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-scientific_report-87475105,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2057448814_2057448815,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-specification-2069732349,gpt-6-luna-decisions,binary,True,other,False,other,dev
+rvl-advertisement-2058503151,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-2061001888,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-2063684412,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-2070190948,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-500362352+-2352,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-501948204,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502474072,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502592372,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-502598175,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502612160+-2160,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-516425495+-5497,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-71213763,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-71359980,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-71389299,gpt-6-luna-decisions,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-advertisement-71917833,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-93852615,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-98227092,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-0000435201,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-01409351,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-09005341,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-11005187,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-11007129,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2040649107,gpt-6-luna-decisions,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-budget-2040962469_2040962470,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2049426304_2049426308,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2077000117,gpt-6-luna-decisions,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-budget-24010598,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-okl00203.52,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-ti14861741,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-ti16980390_0394,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-tnwl0025821,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-tob07117.33,gpt-6-luna-decisions,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-email-2072185446c_5447,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2072356455c,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2072389300d_9301,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2072537291a,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2074179123a,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2078307283,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2078480511,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2078721472b,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2081501092,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2505398846a,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-527815163+-5163,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-528010642+-0645,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-528014204+-4207,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-529208551+-8562,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-email-530906264+-6278,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-file_folder-0060161287,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-0060211799,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2023618405,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2030618164,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2042411446,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2044344063,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2048881104,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2067530126,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-file_folder-2067708279,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-file_folder-50428461-8461,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-50595966-5966,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-91980391,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-94404987,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-form-0012198677,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-01185877,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2051036417,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2051732245,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2056600094,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2062100518,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2063652539,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2073806203,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2074677755,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2078139419,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2078562118,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-507714325+-4327,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-510300277+-0277,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-516063762+-3765,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-520093890+-3893,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-form-87115849_5851,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-96076934,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-504973736_504973739,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-506435073_506435081,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-506698217,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-508464190_508464191,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-513601892,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517547221+-7224,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517687407+-7408,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-518220618+-0619,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-518220744+-0744,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-518223911+-3912,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-518224203+-4205,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-519626635+-6636,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-521429712+-9712,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-522721930+-1931,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-522752083+-2086,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-524120226+-0230,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-invoice-0001156475,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,True,other,dev
+rvl-invoice-0060116328,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,True,other,dev
+rvl-invoice-0060281109,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-03565384,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-11233923,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-2021630832,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-2028716454,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-2029370352,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-80701394,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-87147985,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-91550518,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-ti15269213_9214,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-ti16310287,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-ti16310871,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-letter-0000293552,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-0001172609,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-03602166_03602167,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2028443172_3173,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2041816851,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2064862972_2973,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-50045268,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-506682377+-2379,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-509405202_509405203,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-515688679+-8682,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-518447261+-7263,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-timn0165856_5864,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0000075801,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0000258115,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0060052293,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0060161368,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000052005,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000135501,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000827638,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000881688,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1001802602_1001802604,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1003184438_1003184439,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2023392672,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2024273086,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2076203831,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2076233109,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2078366633_6634,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-87216853_87216855,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-96156256,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-01139021,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-1003185622_1003185625,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-1003542937-a,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2023175415,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2023269968,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2047128103_8105,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2048548061_8062,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2048551932,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2069591998,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2070691640,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2071549589,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2074292203,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2078881420a_1421,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2083542847,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2083774551,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2083790522,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2085579641,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-88066541,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-tob11428.13,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0001162722,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0001253660,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0060194712,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-01133083,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-01254720,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2022208535_2022208537,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2024843504_2024843580,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2028921827,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2041252180_2215,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2044412148,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2074586659_6676,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2080637038_7039,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2081471503_1508,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2500128034,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2501406920_2501406923,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-92705457,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-0001478022,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-2024748115_2024748117,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-2060020129_2060020145,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-2504030197_0213,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-505866001,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-505936891+-6896,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-506049650+-9656,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-508280955+-0956,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-517619214+-9215,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-518218847+-8848,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-522814699+-4700,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-524698497+-8760,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-60000191_60000193,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-88017236_88017237,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-0000144815,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-1005135443,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-10393366,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2021584855_2021584868,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2023342863_2023342873,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2072741649_1651,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2501070889_2501070900,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-40013740-3741,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-40018363-8364,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50150808-0811,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50290448-0450,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50351646-1647,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50438300-8302,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50466623-6624,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50502792-2793,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50565140-5141,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50579701-9702,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50616974-6975,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-0000720380,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-03755083_03755094,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-1002976777,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-10168054_10168058,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2024484688,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2025994461,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2025995243,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2051516608_2051516612,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2063607236,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2065329420_9422,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2075169560_9567,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2076412401_2417,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2501052046_2501052050,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2505487720_7726,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-50349052-9059,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-50532264-2264,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-60031543_60031554,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-PUBLICATIONS036306-6,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-0000981206,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2021580182_2021580191,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2024707288_2024707304,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2026464058_2026464063,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2028524860_2028524862,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2050865191,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2063122298,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2064511195,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2073037153,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2076121195_1315,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2078574909_4911,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2505158253_8254,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2505380351,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-81305424,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-87326828,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-89388876_8884,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-98703946,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-0011920135,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2031299179,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2031506109_6110,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2031516137,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2053578962_2053578967,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057409245_2057409249,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057410682_2057410683,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057416899_2057416900,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057432130,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057466926_2057466927,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057672002,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069714655,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069730613,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069731963,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-504526150,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-508206485_508206491,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-509334712_509334713,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-522289062+-9067,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-03280313,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-2084412858,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502219156,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-0001490140,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2041718454,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2045814314,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-86264081_4082,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-94008170,gpt-6-luna-decisions,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-email-2078707162,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2080920004a,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2083705622,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2084578473_8474,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2085108245a,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-file_folder-0060336284,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2021605236,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2021631893,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2046516000,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2050850232,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2080506401,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-60012156,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-form-03307110_03307111,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2061671042,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-520977001+-7001,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-503216233+-6233,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517237477+-7479,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517548578+-8579,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-522676590+-6590,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-invoice-0001464616,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-00921536,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-2021633311,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-2028725892,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-2084020105,gpt-6-luna-decisions,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-ti31379007_9013,gpt-6-luna-decisions,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-letter-0001172429,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-0060058175,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-1000127780_1000127782,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-11281701,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2022924651_2022924653,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2063858169,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-502853989,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-91769126,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0000977058,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0060217707,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0071039894,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-1005040547,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0000158951,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2046038044_8048,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-89546499_6520,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-tob06114.28_tob06114.41,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-0001223908,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-01838136_01838140,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-505528720_505528734,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-506994877+-4877,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-507288261,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-92515817_5818,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50147338-7350,gpt-6-luna-decisions,"binary, dev cut-off",True,other,True,other,dev
+rvl-resume-50471375-1376,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2024886487_6488,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2029135597,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2053694974,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2501747592_7593,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-87475105,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057448814_2057448815,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069732349,gpt-6-luna-decisions,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-2058503151,gemini-decision-2,flat,False,advertisement,True,handwritten,dev
+rvl-advertisement-2061001888,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-2063684412,gemini-decision-2,flat,False,advertisement,True,letter,dev
+rvl-advertisement-2070190948,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-500362352+-2352,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-501948204,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-502474072,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-502592372,gemini-decision-2,flat,True,advertisement,True,advertisement,dev
+rvl-advertisement-502598175,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-502612160+-2160,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-516425495+-5497,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-71213763,gemini-decision-2,flat,False,advertisement,False,letter,dev
+rvl-advertisement-71359980,gemini-decision-2,flat,False,advertisement,False,form,dev
+rvl-advertisement-71389299,gemini-decision-2,flat,False,advertisement,False,invoice,dev
+rvl-advertisement-71917833,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-93852615,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-98227092,gemini-decision-2,flat,False,advertisement,True,letter,dev
+rvl-budget-0000435201,gemini-decision-2,flat,False,budget,True,letter,dev
+rvl-budget-01409351,gemini-decision-2,flat,False,budget,False,form,dev
+rvl-budget-09005341,gemini-decision-2,flat,False,budget,False,form,dev
+rvl-budget-11005187,gemini-decision-2,flat,False,budget,False,memo,dev
+rvl-budget-11007129,gemini-decision-2,flat,False,budget,False,form,dev
+rvl-budget-2040649107,gemini-decision-2,flat,False,budget,False,form,dev
+rvl-budget-2040962469_2040962470,gemini-decision-2,flat,True,budget,False,budget,dev
+rvl-budget-2049426304_2049426308,gemini-decision-2,flat,True,budget,False,budget,dev
+rvl-budget-2077000117,gemini-decision-2,flat,False,budget,False,invoice,dev
+rvl-budget-24010598,gemini-decision-2,flat,False,budget,False,form,dev
+rvl-budget-okl00203.52,gemini-decision-2,flat,False,budget,False,form,dev
+rvl-budget-ti14861741,gemini-decision-2,flat,False,budget,False,invoice,dev
+rvl-budget-ti16980390_0394,gemini-decision-2,flat,False,budget,True,file_folder,dev
+rvl-budget-tnwl0025821,gemini-decision-2,flat,False,budget,False,form,dev
+rvl-budget-tob07117.33,gemini-decision-2,flat,False,budget,False,invoice,dev
+rvl-email-2072185446c_5447,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2072356455c,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2072389300d_9301,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2072537291a,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2074179123a,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2078307283,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2078480511,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2078721472b,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2081501092,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2505398846a,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-527815163+-5163,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-528010642+-0645,gemini-decision-2,flat,False,email,False,advertisement,dev
+rvl-email-528014204+-4207,gemini-decision-2,flat,False,email,False,memo,dev
+rvl-email-529208551+-8562,gemini-decision-2,flat,False,email,True,file_folder,dev
+rvl-email-530906264+-6278,gemini-decision-2,flat,False,email,False,form,dev
+rvl-file_folder-0060161287,gemini-decision-2,flat,False,file_folder,True,letter,dev
+rvl-file_folder-0060211799,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2023618405,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2030618164,gemini-decision-2,flat,False,file_folder,True,letter,dev
+rvl-file_folder-2042411446,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2044344063,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2048881104,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2067530126,gemini-decision-2,flat,True,file_folder,False,file_folder,dev
+rvl-file_folder-2067708279,gemini-decision-2,flat,True,file_folder,False,file_folder,dev
+rvl-file_folder-50428461-8461,gemini-decision-2,flat,False,file_folder,True,letter,dev
+rvl-file_folder-50595966-5966,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-91980391,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-94404987,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-form-0012198677,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-01185877,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2051036417,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2051732245,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2056600094,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2062100518,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2063652539,gemini-decision-2,flat,False,form,False,memo,dev
+rvl-form-2073806203,gemini-decision-2,flat,False,form,False,scientific_report,dev
+rvl-form-2074677755,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2078139419,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2078562118,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-507714325+-4327,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-510300277+-0277,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-516063762+-3765,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-520093890+-3893,gemini-decision-2,flat,False,form,True,file_folder,dev
+rvl-form-87115849_5851,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-96076934,gemini-decision-2,flat,True,form,False,form,dev
+rvl-handwritten-504973736_504973739,gemini-decision-2,flat,False,handwritten,True,file_folder,dev
+rvl-handwritten-506435073_506435081,gemini-decision-2,flat,False,handwritten,False,presentation,dev
+rvl-handwritten-506698217,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-508464190_508464191,gemini-decision-2,flat,False,handwritten,True,file_folder,dev
+rvl-handwritten-513601892,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-517547221+-7224,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-517687407+-7408,gemini-decision-2,flat,True,handwritten,True,handwritten,dev
+rvl-handwritten-518220618+-0619,gemini-decision-2,flat,False,handwritten,True,file_folder,dev
+rvl-handwritten-518220744+-0744,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-518223911+-3912,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-518224203+-4205,gemini-decision-2,flat,False,handwritten,True,file_folder,dev
+rvl-handwritten-519626635+-6636,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-521429712+-9712,gemini-decision-2,flat,False,handwritten,False,file_folder,dev
+rvl-handwritten-522721930+-1931,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-522752083+-2086,gemini-decision-2,flat,False,handwritten,False,letter,dev
+rvl-handwritten-524120226+-0230,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-invoice-0001156475,gemini-decision-2,flat,False,invoice,True,file_folder,dev
+rvl-invoice-0060116328,gemini-decision-2,flat,False,invoice,True,file_folder,dev
+rvl-invoice-0060281109,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-03565384,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-11233923,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-2021630832,gemini-decision-2,flat,False,invoice,False,form,dev
+rvl-invoice-2028716454,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-2029370352,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-80701394,gemini-decision-2,flat,False,invoice,False,file_folder,dev
+rvl-invoice-87147985,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-91550518,gemini-decision-2,flat,False,invoice,False,form,dev
+rvl-invoice-ti15269213_9214,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-ti16310287,gemini-decision-2,flat,False,invoice,False,form,dev
+rvl-invoice-ti16310871,gemini-decision-2,flat,False,invoice,False,form,dev
+rvl-letter-0000293552,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-0001172609,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-03602166_03602167,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-2028443172_3173,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-2041816851,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-2064862972_2973,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-50045268,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-506682377+-2379,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-509405202_509405203,gemini-decision-2,flat,False,letter,False,memo,dev
+rvl-letter-515688679+-8682,gemini-decision-2,flat,False,letter,False,memo,dev
+rvl-letter-518447261+-7263,gemini-decision-2,flat,False,letter,False,memo,dev
+rvl-letter-timn0165856_5864,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-memo-0000075801,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-0000258115,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-0060052293,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-0060161368,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-1000052005,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-1000135501,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-1000827638,gemini-decision-2,flat,False,memo,False,scientific_report,dev
+rvl-memo-1000881688,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-1001802602_1001802604,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-1003184438_1003184439,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-2023392672,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-2024273086,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-2076203831,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-2076233109,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-2078366633_6634,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-87216853_87216855,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-96156256,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-news_article-01139021,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-1003185622_1003185625,gemini-decision-2,flat,False,news_article,False,scientific_publication,dev
+rvl-news_article-1003542937-a,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2023175415,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2023269968,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2047128103_8105,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2048548061_8062,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2048551932,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2069591998,gemini-decision-2,flat,False,news_article,False,letter,dev
+rvl-news_article-2070691640,gemini-decision-2,flat,False,news_article,False,handwritten,dev
+rvl-news_article-2071549589,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2074292203,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2078881420a_1421,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2083542847,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2083774551,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2083790522,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-2085579641,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-88066541,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-news_article-tob11428.13,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-presentation-0001162722,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-0001253660,gemini-decision-2,flat,False,presentation,False,file_folder,dev
+rvl-presentation-0060194712,gemini-decision-2,flat,False,presentation,False,letter,dev
+rvl-presentation-01133083,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-01254720,gemini-decision-2,flat,False,presentation,False,letter,dev
+rvl-presentation-2022208535_2022208537,gemini-decision-2,flat,False,presentation,False,news_article,dev
+rvl-presentation-2024843504_2024843580,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-2028921827,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-2041252180_2215,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-2044412148,gemini-decision-2,flat,False,presentation,False,news_article,dev
+rvl-presentation-2074586659_6676,gemini-decision-2,flat,False,presentation,False,file_folder,dev
+rvl-presentation-2080637038_7039,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-2081471503_1508,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-2500128034,gemini-decision-2,flat,False,presentation,False,news_article,dev
+rvl-presentation-2501406920_2501406923,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-92705457,gemini-decision-2,flat,False,presentation,False,news_article,dev
+rvl-questionnaire-0001478022,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-2024748115_2024748117,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-2060020129_2060020145,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-2504030197_0213,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-505866001,gemini-decision-2,flat,False,questionnaire,False,form,dev
+rvl-questionnaire-505936891+-6896,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-506049650+-9656,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-508280955+-0956,gemini-decision-2,flat,False,questionnaire,False,scientific_report,dev
+rvl-questionnaire-517619214+-9215,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-518218847+-8848,gemini-decision-2,flat,False,questionnaire,False,letter,dev
+rvl-questionnaire-522814699+-4700,gemini-decision-2,flat,False,questionnaire,False,letter,dev
+rvl-questionnaire-524698497+-8760,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-60000191_60000193,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-88017236_88017237,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-resume-0000144815,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-1005135443,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-10393366,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-2021584855_2021584868,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-2023342863_2023342873,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-2072741649_1651,gemini-decision-2,flat,False,resume,False,handwritten,dev
+rvl-resume-2501070889_2501070900,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-40013740-3741,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-40018363-8364,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50150808-0811,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50290448-0450,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50351646-1647,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50438300-8302,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50466623-6624,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50502792-2793,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50565140-5141,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50579701-9702,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-resume-50616974-6975,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-scientific_publication-0000720380,gemini-decision-2,flat,False,scientific_publication,False,file_folder,dev
+rvl-scientific_publication-03755083_03755094,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-1002976777,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-10168054_10168058,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2024484688,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2025994461,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2025995243,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2051516608_2051516612,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2063607236,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2065329420_9422,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2075169560_9567,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2076412401_2417,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2501052046_2501052050,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-2505487720_7726,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-50349052-9059,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-50532264-2264,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-60031543_60031554,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_publication-PUBLICATIONS036306-6,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_report-0000981206,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2021580182_2021580191,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2024707288_2024707304,gemini-decision-2,flat,False,scientific_report,False,scientific_publication,dev
+rvl-scientific_report-2026464058_2026464063,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2028524860_2028524862,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2050865191,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2063122298,gemini-decision-2,flat,False,scientific_report,False,scientific_publication,dev
+rvl-scientific_report-2064511195,gemini-decision-2,flat,False,scientific_report,False,scientific_publication,dev
+rvl-scientific_report-2073037153,gemini-decision-2,flat,False,scientific_report,False,file_folder,dev
+rvl-scientific_report-2076121195_1315,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2078574909_4911,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2505158253_8254,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2505380351,gemini-decision-2,flat,False,scientific_report,False,form,dev
+rvl-scientific_report-81305424,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-87326828,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-89388876_8884,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-98703946,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-specification-0011920135,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2031299179,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2031506109_6110,gemini-decision-2,flat,False,specification,False,handwritten,dev
+rvl-specification-2031516137,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2053578962_2053578967,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2057409245_2057409249,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2057410682_2057410683,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2057416899_2057416900,gemini-decision-2,flat,False,specification,False,form,dev
+rvl-specification-2057432130,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2057466926_2057466927,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2057672002,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2069714655,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2069730613,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-2069731963,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-504526150,gemini-decision-2,flat,False,specification,False,form,dev
+rvl-specification-508206485_508206491,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-specification-509334712_509334713,gemini-decision-2,flat,False,specification,False,scientific_report,dev
+rvl-specification-522289062+-9067,gemini-decision-2,flat,False,specification,True,file_folder,dev
+rvl-advertisement-03280313,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-2084412858,gemini-decision-2,flat,True,advertisement,False,advertisement,dev
+rvl-advertisement-502219156,gemini-decision-2,flat,False,advertisement,True,file_folder,dev
+rvl-budget-0001490140,gemini-decision-2,flat,True,budget,False,budget,dev
+rvl-budget-2041718454,gemini-decision-2,flat,True,budget,False,budget,dev
+rvl-budget-2045814314,gemini-decision-2,flat,True,budget,False,budget,dev
+rvl-budget-86264081_4082,gemini-decision-2,flat,False,budget,True,file_folder,dev
+rvl-budget-94008170,gemini-decision-2,flat,False,budget,False,invoice,dev
+rvl-email-2078707162,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2080920004a,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2083705622,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2084578473_8474,gemini-decision-2,flat,True,email,False,email,dev
+rvl-email-2085108245a,gemini-decision-2,flat,True,email,False,email,dev
+rvl-file_folder-0060336284,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2021605236,gemini-decision-2,flat,False,file_folder,True,letter,dev
+rvl-file_folder-2021631893,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2046516000,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-file_folder-2050850232,gemini-decision-2,flat,False,file_folder,True,letter,dev
+rvl-file_folder-2080506401,gemini-decision-2,flat,False,file_folder,True,letter,dev
+rvl-file_folder-60012156,gemini-decision-2,flat,True,file_folder,True,file_folder,dev
+rvl-form-03307110_03307111,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-2061671042,gemini-decision-2,flat,True,form,False,form,dev
+rvl-form-520977001+-7001,gemini-decision-2,flat,True,form,False,form,dev
+rvl-handwritten-503216233+-6233,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-517237477+-7479,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-517548578+-8579,gemini-decision-2,flat,True,handwritten,False,handwritten,dev
+rvl-handwritten-522676590+-6590,gemini-decision-2,flat,False,handwritten,False,letter,dev
+rvl-invoice-0001464616,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-00921536,gemini-decision-2,flat,False,invoice,False,scientific_report,dev
+rvl-invoice-2021633311,gemini-decision-2,flat,False,invoice,False,form,dev
+rvl-invoice-2028725892,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-invoice-2084020105,gemini-decision-2,flat,False,invoice,False,file_folder,dev
+rvl-invoice-ti31379007_9013,gemini-decision-2,flat,True,invoice,False,invoice,dev
+rvl-letter-0001172429,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-0060058175,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-1000127780_1000127782,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-11281701,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-2022924651_2022924653,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-2063858169,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-letter-502853989,gemini-decision-2,flat,False,letter,False,memo,dev
+rvl-letter-91769126,gemini-decision-2,flat,True,letter,False,letter,dev
+rvl-memo-0000977058,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-0060217707,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-memo-0071039894,gemini-decision-2,flat,True,memo,False,memo,dev
+rvl-news_article-1005040547,gemini-decision-2,flat,True,news_article,False,news_article,dev
+rvl-presentation-0000158951,gemini-decision-2,flat,False,presentation,False,news_article,dev
+rvl-presentation-2046038044_8048,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-presentation-89546499_6520,gemini-decision-2,flat,False,presentation,False,file_folder,dev
+rvl-presentation-tob06114.28_tob06114.41,gemini-decision-2,flat,True,presentation,False,presentation,dev
+rvl-questionnaire-0001223908,gemini-decision-2,flat,False,questionnaire,False,file_folder,dev
+rvl-questionnaire-01838136_01838140,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-505528720_505528734,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-506994877+-4877,gemini-decision-2,flat,False,questionnaire,False,form,dev
+rvl-questionnaire-507288261,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-questionnaire-92515817_5818,gemini-decision-2,flat,True,questionnaire,False,questionnaire,dev
+rvl-resume-50147338-7350,gemini-decision-2,flat,True,resume,True,resume,dev
+rvl-resume-50471375-1376,gemini-decision-2,flat,True,resume,False,resume,dev
+rvl-scientific_publication-2024886487_6488,gemini-decision-2,flat,False,scientific_publication,False,handwritten,dev
+rvl-scientific_publication-2029135597,gemini-decision-2,flat,True,scientific_publication,False,scientific_publication,dev
+rvl-scientific_report-2053694974,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-scientific_report-2501747592_7593,gemini-decision-2,flat,False,scientific_report,False,form,dev
+rvl-scientific_report-87475105,gemini-decision-2,flat,True,scientific_report,False,scientific_report,dev
+rvl-specification-2057448814_2057448815,gemini-decision-2,flat,False,specification,False,form,dev
+rvl-specification-2069732349,gemini-decision-2,flat,True,specification,False,specification,dev
+rvl-advertisement-2058503151,gemini-decision-2,binary,True,other,True,other,dev
+rvl-advertisement-2061001888,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-2063684412,gemini-decision-2,binary,True,other,True,other,dev
+rvl-advertisement-2070190948,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-500362352+-2352,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-501948204,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-502474072,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-502592372,gemini-decision-2,binary,True,other,True,other,dev
+rvl-advertisement-502598175,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-502612160+-2160,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-516425495+-5497,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-71213763,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-71359980,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-71389299,gemini-decision-2,binary,False,other,False,invoice,dev
+rvl-advertisement-71917833,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-93852615,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-98227092,gemini-decision-2,binary,True,other,True,other,dev
+rvl-budget-0000435201,gemini-decision-2,binary,True,other,True,other,dev
+rvl-budget-01409351,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-09005341,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-11005187,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-11007129,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-2040649107,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-2040962469_2040962470,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-2049426304_2049426308,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-2077000117,gemini-decision-2,binary,False,other,False,invoice,dev
+rvl-budget-24010598,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-okl00203.52,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-ti14861741,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-ti16980390_0394,gemini-decision-2,binary,True,other,True,other,dev
+rvl-budget-tnwl0025821,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-tob07117.33,gemini-decision-2,binary,False,other,False,invoice,dev
+rvl-email-2072185446c_5447,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2072356455c,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2072389300d_9301,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2072537291a,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2074179123a,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2078307283,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2078480511,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2078721472b,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2081501092,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2505398846a,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-527815163+-5163,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-528010642+-0645,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-528014204+-4207,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-529208551+-8562,gemini-decision-2,binary,True,other,True,other,dev
+rvl-email-530906264+-6278,gemini-decision-2,binary,False,other,False,invoice,dev
+rvl-file_folder-0060161287,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-0060211799,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2023618405,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2030618164,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2042411446,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2044344063,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2048881104,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2067530126,gemini-decision-2,binary,True,other,False,other,dev
+rvl-file_folder-2067708279,gemini-decision-2,binary,True,other,False,other,dev
+rvl-file_folder-50428461-8461,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-50595966-5966,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-91980391,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-94404987,gemini-decision-2,binary,True,other,True,other,dev
+rvl-form-0012198677,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-01185877,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2051036417,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2051732245,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2056600094,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2062100518,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2063652539,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2073806203,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2074677755,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2078139419,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2078562118,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-507714325+-4327,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-510300277+-0277,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-516063762+-3765,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-520093890+-3893,gemini-decision-2,binary,True,other,True,other,dev
+rvl-form-87115849_5851,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-96076934,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-504973736_504973739,gemini-decision-2,binary,True,other,True,other,dev
+rvl-handwritten-506435073_506435081,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-506698217,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-508464190_508464191,gemini-decision-2,binary,True,other,True,other,dev
+rvl-handwritten-513601892,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-517547221+-7224,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-517687407+-7408,gemini-decision-2,binary,True,other,True,other,dev
+rvl-handwritten-518220618+-0619,gemini-decision-2,binary,True,other,True,other,dev
+rvl-handwritten-518220744+-0744,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-518223911+-3912,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-518224203+-4205,gemini-decision-2,binary,False,other,True,invoice,dev
+rvl-handwritten-519626635+-6636,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-521429712+-9712,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-522721930+-1931,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-522752083+-2086,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-524120226+-0230,gemini-decision-2,binary,True,other,False,other,dev
+rvl-invoice-0001156475,gemini-decision-2,binary,False,invoice,True,other,dev
+rvl-invoice-0060116328,gemini-decision-2,binary,True,invoice,True,invoice,dev
+rvl-invoice-0060281109,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-03565384,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-11233923,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-2021630832,gemini-decision-2,binary,False,invoice,False,other,dev
+rvl-invoice-2028716454,gemini-decision-2,binary,False,invoice,False,other,dev
+rvl-invoice-2029370352,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-80701394,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-87147985,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-91550518,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-ti15269213_9214,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-ti16310287,gemini-decision-2,binary,False,invoice,False,other,dev
+rvl-invoice-ti16310871,gemini-decision-2,binary,False,invoice,False,other,dev
+rvl-letter-0000293552,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-0001172609,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-03602166_03602167,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-2028443172_3173,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-2041816851,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-2064862972_2973,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-50045268,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-506682377+-2379,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-509405202_509405203,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-515688679+-8682,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-518447261+-7263,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-timn0165856_5864,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-0000075801,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-0000258115,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-0060052293,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-0060161368,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-1000052005,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-1000135501,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-1000827638,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-1000881688,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-1001802602_1001802604,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-1003184438_1003184439,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-2023392672,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-2024273086,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-2076203831,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-2076233109,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-2078366633_6634,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-87216853_87216855,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-96156256,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-01139021,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-1003185622_1003185625,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-1003542937-a,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2023175415,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2023269968,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2047128103_8105,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2048548061_8062,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2048551932,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2069591998,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2070691640,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2071549589,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2074292203,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2078881420a_1421,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2083542847,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2083774551,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2083790522,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-2085579641,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-88066541,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-tob11428.13,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-0001162722,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-0001253660,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-0060194712,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-01133083,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-01254720,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2022208535_2022208537,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2024843504_2024843580,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2028921827,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2041252180_2215,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2044412148,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2074586659_6676,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2080637038_7039,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2081471503_1508,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2500128034,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2501406920_2501406923,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-92705457,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-0001478022,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-2024748115_2024748117,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-2060020129_2060020145,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-2504030197_0213,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-505866001,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-505936891+-6896,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-506049650+-9656,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-508280955+-0956,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-517619214+-9215,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-518218847+-8848,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-522814699+-4700,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-524698497+-8760,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-60000191_60000193,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-88017236_88017237,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-0000144815,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-1005135443,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-10393366,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-2021584855_2021584868,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-2023342863_2023342873,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-2072741649_1651,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-2501070889_2501070900,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-40013740-3741,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-40018363-8364,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50150808-0811,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50290448-0450,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50351646-1647,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50438300-8302,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50466623-6624,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50502792-2793,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50565140-5141,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50579701-9702,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50616974-6975,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-0000720380,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-03755083_03755094,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-1002976777,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-10168054_10168058,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2024484688,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2025994461,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2025995243,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2051516608_2051516612,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2063607236,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2065329420_9422,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2075169560_9567,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2076412401_2417,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2501052046_2501052050,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2505487720_7726,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-50349052-9059,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-50532264-2264,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-60031543_60031554,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-PUBLICATIONS036306-6,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-0000981206,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2021580182_2021580191,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2024707288_2024707304,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2026464058_2026464063,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2028524860_2028524862,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2050865191,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2063122298,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2064511195,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2073037153,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2076121195_1315,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2078574909_4911,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2505158253_8254,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2505380351,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-81305424,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-87326828,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-89388876_8884,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-98703946,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-0011920135,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2031299179,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2031506109_6110,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2031516137,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2053578962_2053578967,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2057409245_2057409249,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2057410682_2057410683,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2057416899_2057416900,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2057432130,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2057466926_2057466927,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2057672002,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2069714655,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2069730613,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2069731963,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-504526150,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-508206485_508206491,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-509334712_509334713,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-522289062+-9067,gemini-decision-2,binary,True,other,True,other,dev
+rvl-advertisement-03280313,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-2084412858,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-502219156,gemini-decision-2,binary,True,other,True,other,dev
+rvl-budget-0001490140,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-2041718454,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-2045814314,gemini-decision-2,binary,True,other,False,other,dev
+rvl-budget-86264081_4082,gemini-decision-2,binary,True,other,True,other,dev
+rvl-budget-94008170,gemini-decision-2,binary,False,other,False,invoice,dev
+rvl-email-2078707162,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2080920004a,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2083705622,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2084578473_8474,gemini-decision-2,binary,True,other,False,other,dev
+rvl-email-2085108245a,gemini-decision-2,binary,True,other,False,other,dev
+rvl-file_folder-0060336284,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2021605236,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2021631893,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2046516000,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2050850232,gemini-decision-2,binary,True,other,True,other,dev
+rvl-file_folder-2080506401,gemini-decision-2,binary,False,other,True,invoice,dev
+rvl-file_folder-60012156,gemini-decision-2,binary,True,other,True,other,dev
+rvl-form-03307110_03307111,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-2061671042,gemini-decision-2,binary,True,other,False,other,dev
+rvl-form-520977001+-7001,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-503216233+-6233,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-517237477+-7479,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-517548578+-8579,gemini-decision-2,binary,True,other,False,other,dev
+rvl-handwritten-522676590+-6590,gemini-decision-2,binary,True,other,False,other,dev
+rvl-invoice-0001464616,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-00921536,gemini-decision-2,binary,False,invoice,False,other,dev
+rvl-invoice-2021633311,gemini-decision-2,binary,False,invoice,False,other,dev
+rvl-invoice-2028725892,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-invoice-2084020105,gemini-decision-2,binary,False,invoice,False,other,dev
+rvl-invoice-ti31379007_9013,gemini-decision-2,binary,True,invoice,False,invoice,dev
+rvl-letter-0001172429,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-0060058175,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-1000127780_1000127782,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-11281701,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-2022924651_2022924653,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-2063858169,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-502853989,gemini-decision-2,binary,True,other,False,other,dev
+rvl-letter-91769126,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-0000977058,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-0060217707,gemini-decision-2,binary,True,other,False,other,dev
+rvl-memo-0071039894,gemini-decision-2,binary,True,other,False,other,dev
+rvl-news_article-1005040547,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-0000158951,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-2046038044_8048,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-89546499_6520,gemini-decision-2,binary,True,other,False,other,dev
+rvl-presentation-tob06114.28_tob06114.41,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-0001223908,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-01838136_01838140,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-505528720_505528734,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-506994877+-4877,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-507288261,gemini-decision-2,binary,True,other,False,other,dev
+rvl-questionnaire-92515817_5818,gemini-decision-2,binary,True,other,False,other,dev
+rvl-resume-50147338-7350,gemini-decision-2,binary,True,other,True,other,dev
+rvl-resume-50471375-1376,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2024886487_6488,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_publication-2029135597,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2053694974,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-2501747592_7593,gemini-decision-2,binary,True,other,False,other,dev
+rvl-scientific_report-87475105,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2057448814_2057448815,gemini-decision-2,binary,True,other,False,other,dev
+rvl-specification-2069732349,gemini-decision-2,binary,True,other,False,other,dev
+rvl-advertisement-2058503151,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-2061001888,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-2063684412,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-2070190948,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-500362352+-2352,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-501948204,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502474072,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502592372,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-502598175,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502612160+-2160,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-516425495+-5497,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-71213763,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-71359980,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-71389299,gemini-decision-2,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-advertisement-71917833,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-93852615,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-98227092,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-0000435201,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-01409351,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-09005341,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-11005187,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-11007129,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2040649107,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2040962469_2040962470,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2049426304_2049426308,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2077000117,gemini-decision-2,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-budget-24010598,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-okl00203.52,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-ti14861741,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-ti16980390_0394,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-tnwl0025821,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-tob07117.33,gemini-decision-2,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-email-2072185446c_5447,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2072356455c,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2072389300d_9301,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2072537291a,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2074179123a,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2078307283,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2078480511,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2078721472b,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2081501092,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2505398846a,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-527815163+-5163,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-528010642+-0645,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-528014204+-4207,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-529208551+-8562,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-email-530906264+-6278,gemini-decision-2,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-file_folder-0060161287,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-0060211799,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2023618405,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2030618164,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2042411446,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2044344063,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2048881104,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2067530126,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-file_folder-2067708279,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-file_folder-50428461-8461,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-50595966-5966,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-91980391,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-94404987,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-form-0012198677,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-01185877,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2051036417,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2051732245,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2056600094,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2062100518,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2063652539,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2073806203,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2074677755,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2078139419,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2078562118,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-507714325+-4327,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-510300277+-0277,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-516063762+-3765,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-520093890+-3893,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-form-87115849_5851,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-96076934,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-504973736_504973739,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-506435073_506435081,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-506698217,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-508464190_508464191,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-513601892,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517547221+-7224,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517687407+-7408,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-518220618+-0619,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-handwritten-518220744+-0744,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-518223911+-3912,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-518224203+-4205,gemini-decision-2,"binary, dev cut-off",False,other,True,invoice,dev
+rvl-handwritten-519626635+-6636,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-521429712+-9712,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-522721930+-1931,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-522752083+-2086,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-524120226+-0230,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-invoice-0001156475,gemini-decision-2,"binary, dev cut-off",False,invoice,True,other,dev
+rvl-invoice-0060116328,gemini-decision-2,"binary, dev cut-off",True,invoice,True,invoice,dev
+rvl-invoice-0060281109,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-03565384,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-11233923,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-2021630832,gemini-decision-2,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-2028716454,gemini-decision-2,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-2029370352,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-80701394,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-87147985,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-91550518,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-ti15269213_9214,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-ti16310287,gemini-decision-2,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-ti16310871,gemini-decision-2,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-letter-0000293552,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-0001172609,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-03602166_03602167,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2028443172_3173,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2041816851,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2064862972_2973,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-50045268,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-506682377+-2379,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-509405202_509405203,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-515688679+-8682,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-518447261+-7263,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-timn0165856_5864,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0000075801,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0000258115,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0060052293,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0060161368,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000052005,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000135501,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000827638,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1000881688,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1001802602_1001802604,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-1003184438_1003184439,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2023392672,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2024273086,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2076203831,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2076233109,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-2078366633_6634,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-87216853_87216855,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-96156256,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-01139021,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-1003185622_1003185625,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-1003542937-a,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2023175415,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2023269968,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2047128103_8105,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2048548061_8062,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2048551932,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2069591998,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2070691640,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2071549589,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2074292203,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2078881420a_1421,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2083542847,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2083774551,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2083790522,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-2085579641,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-88066541,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-tob11428.13,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0001162722,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0001253660,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0060194712,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-01133083,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-01254720,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2022208535_2022208537,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2024843504_2024843580,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2028921827,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2041252180_2215,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2044412148,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2074586659_6676,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2080637038_7039,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2081471503_1508,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2500128034,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2501406920_2501406923,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-92705457,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-0001478022,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-2024748115_2024748117,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-2060020129_2060020145,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-2504030197_0213,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-505866001,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-505936891+-6896,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-506049650+-9656,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-508280955+-0956,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-517619214+-9215,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-518218847+-8848,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-522814699+-4700,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-524698497+-8760,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-60000191_60000193,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-88017236_88017237,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-0000144815,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-1005135443,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-10393366,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2021584855_2021584868,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2023342863_2023342873,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2072741649_1651,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-2501070889_2501070900,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-40013740-3741,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-40018363-8364,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50150808-0811,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50290448-0450,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50351646-1647,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50438300-8302,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50466623-6624,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50502792-2793,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50565140-5141,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50579701-9702,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50616974-6975,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-0000720380,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-03755083_03755094,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-1002976777,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-10168054_10168058,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2024484688,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2025994461,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2025995243,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2051516608_2051516612,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2063607236,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2065329420_9422,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2075169560_9567,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2076412401_2417,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2501052046_2501052050,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2505487720_7726,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-50349052-9059,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-50532264-2264,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-60031543_60031554,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-PUBLICATIONS036306-6,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-0000981206,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2021580182_2021580191,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2024707288_2024707304,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2026464058_2026464063,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2028524860_2028524862,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2050865191,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2063122298,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2064511195,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2073037153,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2076121195_1315,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2078574909_4911,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2505158253_8254,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2505380351,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-81305424,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-87326828,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-89388876_8884,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-98703946,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-0011920135,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2031299179,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2031506109_6110,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2031516137,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2053578962_2053578967,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057409245_2057409249,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057410682_2057410683,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057416899_2057416900,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057432130,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057466926_2057466927,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057672002,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069714655,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069730613,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069731963,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-504526150,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-508206485_508206491,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-509334712_509334713,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-522289062+-9067,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-advertisement-03280313,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-2084412858,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-advertisement-502219156,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-0001490140,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2041718454,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-2045814314,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-budget-86264081_4082,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-budget-94008170,gemini-decision-2,"binary, dev cut-off",False,other,False,invoice,dev
+rvl-email-2078707162,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2080920004a,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2083705622,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2084578473_8474,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-email-2085108245a,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-file_folder-0060336284,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2021605236,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2021631893,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2046516000,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2050850232,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-file_folder-2080506401,gemini-decision-2,"binary, dev cut-off",False,other,True,invoice,dev
+rvl-file_folder-60012156,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-form-03307110_03307111,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-2061671042,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-form-520977001+-7001,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-503216233+-6233,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517237477+-7479,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-517548578+-8579,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-handwritten-522676590+-6590,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-invoice-0001464616,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-00921536,gemini-decision-2,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-2021633311,gemini-decision-2,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-2028725892,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-invoice-2084020105,gemini-decision-2,"binary, dev cut-off",False,invoice,False,other,dev
+rvl-invoice-ti31379007_9013,gemini-decision-2,"binary, dev cut-off",True,invoice,False,invoice,dev
+rvl-letter-0001172429,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-0060058175,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-1000127780_1000127782,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-11281701,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2022924651_2022924653,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-2063858169,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-502853989,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-letter-91769126,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0000977058,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0060217707,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-memo-0071039894,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-news_article-1005040547,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-0000158951,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-2046038044_8048,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-89546499_6520,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-presentation-tob06114.28_tob06114.41,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-0001223908,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-01838136_01838140,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-505528720_505528734,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-506994877+-4877,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-507288261,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-questionnaire-92515817_5818,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-resume-50147338-7350,gemini-decision-2,"binary, dev cut-off",True,other,True,other,dev
+rvl-resume-50471375-1376,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2024886487_6488,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_publication-2029135597,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2053694974,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-2501747592_7593,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-scientific_report-87475105,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2057448814_2057448815,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev
+rvl-specification-2069732349,gemini-decision-2,"binary, dev cut-off",True,other,False,other,dev

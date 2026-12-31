@@ -27,6 +27,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from bench.config import CACHE  # noqa: E402
+from bench.tuned import DECISION_API  # noqa: E402  hosted System 1 APIs and their question forms
 
 ROOT = Path(__file__).resolve().parents[1]
 # extraction label -> (ledger, ledger model, ledger job) ; None = local
@@ -47,6 +48,7 @@ JEV = {"discount": "jev-9b both_v2", "duplicate": "jev-9b both_v2", "claim": "je
 HOSTED = ["claude opus 5.5", "gpt-6.3-astra", "gpt-6-luna", "gemini-4-carbon", "gemini-3.5-flash-lite"]
 SHORT = {"clairic-flash text, all-text fields": "Clairic text", "clairic-flash image, all-text fields": "Clairic image",
          "claude opus 5.5 text": "Opus 5.5", "claude opus 5.5": "Opus 5.5",
+         "gpt-6-luna-decisions": "luna-decisions",
          "gliformer spans": "GLiFormer", "gliformer": "GLiFormer", "laya": "Laya", "jev-9b": "JEV-9B", "tfidf + logreg": "TF-IDF", "regex baseline": "regex", "majority baseline": "majority",
          **{v: "Laya" for v in LAYA.values()}, **{v: "JEV-9B" for v in JEV.values()}}
 PANELS = [("extraction", "synthetic", "Extraction: synthetic"), ("extraction", "cord", "Extraction: CORD"),
@@ -59,7 +61,8 @@ CLASS_JOB = {"flat": "doctype_flat", "binary": "doctype_binary"}
 # reference palette, first three categorical slots (validated all-pairs for scatter), text inks
 # why a comparison model has no results at all (2026-12-29)
 NOT_RUN_REASON = {"gemini-4-carbon": "test run stopped at the per-job spending limit; dev ran"}
-COLORS = {"hosted": "#257de0", "local": "#f47230", "baseline": "#00b894"}
+COLORS = {"hosted": "#257de0", "system1 api": "#257de0", "local": "#f47230", "baseline": "#00b894"}
+MARKERS = {"system1 api": "D"}  # hosted like the blue dots, told apart by shape
 INK, INK2, GRID = "#191919", "#666666", "#e6e6e6"
 
 
@@ -91,7 +94,7 @@ def points(split: str) -> list[dict]:
     out = []
     for kind, block, title in PANELS:
         if kind == "classification":
-            for name in ["majority baseline", "tfidf + logreg", "laya", "gliformer", "jev-9b", *HOSTED]:
+            for name in ["majority baseline", "tfidf + logreg", "laya", "gliformer", "jev-9b", *DECISION_API, *HOSTED]:
                 r = cls.get(f"{block} | {name}") or {}
                 if r.get("not_run") or not r:
                     out.append(dict(panel=title, name=_short(name), not_run=True, note=r.get("note")))
@@ -100,6 +103,8 @@ def points(split: str) -> list[dict]:
                 if name in HOSTED:
                     src = ("claude", None) if name.startswith("claude") else ("hosted", name)
                     cost, group = per_1000(src[0], src[1], CLASS_JOB[block], "rvl"), "hosted"
+                elif name in DECISION_API:
+                    cost, group = per_1000("hosted", name, CLASS_JOB[block], "rvl"), "system1 api"
                 out.append(dict(panel=title, name=_short(name), acc=r["macro_f1"], cost=cost, group=group, n=r.get("n")))
             continue
         if kind == "extraction":
@@ -115,15 +120,19 @@ def points(split: str) -> list[dict]:
                 group = "baseline" if "baseline" in label else ("local" if src is None else "hosted")
                 out.append(dict(panel=title, name=_short(label), acc=r["header_all_correct"], cost=cost, group=group, n=r.get("n_docs")))
         else:
-            names = ["majority baseline", LAYA[block], JEV[block], *HOSTED]
+            api = {f"{m} {forms[block]}": m for m, forms in DECISION_API.items()}  # result label -> model
+            names = ["majority baseline", LAYA[block], JEV[block], *api, *HOSTED]
             for name in names:
                 r = dec.get(f"{block} | {name}") or {}
                 if r.get("not_run") or not r:
-                    out.append(dict(panel=title, name=_short(name), not_run=True, note=(r or {}).get("note")))
+                    out.append(dict(panel=title, name=_short(api.get(name, name)), not_run=True, note=(r or {}).get("note")))
                     continue
                 if name in HOSTED:
                     src = ("claude", None) if name.startswith("claude") else ("hosted", name)
                     cost, group = per_1000(src[0], src[1], DECIDE_JOB[block], "decisions"), "hosted"
+                elif name in api:
+                    name = api[name]
+                    cost, group = per_1000("hosted", name, DECIDE_JOB[block], "decisions"), "system1 api"
                 else:
                     cost, group = None, ("baseline" if "baseline" in name else "local")
                 out.append(dict(panel=title, name=_short(name), acc=r["accuracy"], cost=cost, group=group, n=r.get("n")))
@@ -165,12 +174,13 @@ FIGURES = {
 }
 _HOSTED_KEY = ("Opus 5.5 = Anthropic Claude Opus 5.5; gpt-6.3-astra and gpt-6-luna = OpenAI flagship and low-cost tiers; "
                "gemini-4-carbon and gemini-3.5-flash-lite = Google flagship and low-cost tiers.")
+_API_KEY = ("luna-decisions = gpt-6-luna through OpenAI's Decisions API; gemini-decision-2 = Google's Gemini Decisions API. ")
 KEY = {
     "extraction": "Models: " + _HOSTED_KEY + "\nClairic = Clairic-flash on Cloudflare Workers AI, given the OCR text or the page "
                   "image; GLiFormer = small open model run locally; regex = pattern-matching baseline.",
-    "decision": "Models: " + _HOSTED_KEY + "\nLaya and JEV-9B = open models run locally (question form chosen on dev); majority = "
+    "decision": "Models: " + _HOSTED_KEY + "\n" + _API_KEY + "\nLaya and JEV-9B = open models run locally (question form chosen on dev); majority = "
                 "baseline that always gives the most common answer.",
-    "classification": "Models: " + _HOSTED_KEY + "\nLaya, GLiFormer and JEV-9B = open models run locally, no training; TF-IDF = simple "
+    "classification": "Models: " + _HOSTED_KEY + "\n" + _API_KEY + "\nLaya, GLiFormer and JEV-9B = open models run locally, no training; TF-IDF = simple "
                       "classifier trained on 2,077 labeled pages; majority = always the most common answer.",
 }
 
@@ -187,7 +197,7 @@ def draw(pts: list[dict], path: Path, kind: str, split: str) -> None:
                          "xtick.color": INK2, "ytick.color": INK2, "font.family": "DejaVu Sans"})
     panels = [x for x in PANELS if x[0] == kind]
     fig, axes = plt.subplots(1, len(panels), figsize=(16, 7.4), dpi=150)
-    LOCAL_X = 0.02  # where the local column sits on the log axis
+    LOCAL_X = 0.02 if kind == "extraction" else 0.01  # where the local column sits on the log axis
     for ax, (_, _, title) in zip(axes.flat, panels):
         ps = [p for p in pts if p["panel"] == title and not p.get("not_run")]
         hosted_costs = [p["cost"] for p in ps if p["cost"] is not None]
@@ -209,7 +219,7 @@ def draw(pts: list[dict], path: Path, kind: str, split: str) -> None:
             y, lo, up = p["acc"]
             c = COLORS[p["group"]]
             ax.errorbar([x], [y], yerr=[[y - lo], [up - y]], fmt="none", ecolor=c, elinewidth=1.4, capsize=0, zorder=2)
-            ax.scatter([x], [y], s=46, color=c, edgecolor="white", linewidth=1.6, zorder=3)
+            ax.scatter([x], [y], s=46, marker=MARKERS.get(p["group"], "o"), color=c, edgecolor="white", linewidth=1.6, zorder=3)
         # labels: placed one at a time (highest accuracy first) beside their point; a label whose box
         # would overlap an earlier one moves down (or up near the axis) and gets a thin leader line
         x0 = np.log10(LOCAL_X / 2.2)
@@ -266,20 +276,21 @@ def draw(pts: list[dict], path: Path, kind: str, split: str) -> None:
         ax.set_xlabel("API cost per 1,000 documents, USD, log scale  (← cheaper)")
     headline, acc_def = FIGURES[kind]
     axes.flat[0].set_ylabel(f"{acc_def}\n(↑ better; bar = 95% CI)")
-    handles = [plt.Line2D([], [], marker="o", ls="", color=c, markeredgecolor="white", markersize=7, label=l)
-               for l, c in (("hosted API model", COLORS["hosted"]), ("local model", COLORS["local"]),
-                            ("baseline", COLORS["baseline"]))]
-    fig.legend(handles=handles, loc="upper right", bbox_to_anchor=(0.995, 0.985), ncol=3, frameon=False, fontsize=9)
+    groups = [("hosted language model" if kind != "extraction" else "hosted API model", "hosted"),
+              ("hosted System 1 API", "system1 api"), ("local model", "local"), ("baseline", "baseline")]
+    handles = [plt.Line2D([], [], marker=MARKERS.get(g, "o"), ls="", color=COLORS[g], markeredgecolor="white", markersize=7, label=l)
+               for l, g in groups if kind != "extraction" or g != "system1 api"]
+    fig.legend(handles=handles, loc="upper right", bbox_to_anchor=(0.995, 0.985), ncol=4, frameon=False, fontsize=9)
     fig.text(0.01, 0.975, headline, ha="left", va="top", fontsize=15, color=INK, fontweight="bold")
     fig.text(0.01, 0.935, "Benchmark for accounts payable recovery audit work. Every model gets the same OCR text and "
              f"instructions; scored on the held-out {split} split. Top left is best: accurate and cheap.",
              ha="left", va="top", fontsize=9.5, color=INK2)
-    fig.text(0.01, 0.012, "How to read: dot = score; vertical bar = 95% bootstrap interval resampled by document "
+    fig.text(0.01, 0.012, "How to read: marker = score; vertical bar = 95% bootstrap interval resampled by document "
              "(overlapping bars mean no clear winner). Dashed lines = median hosted cost and median accuracy in the "
              "panel, a reading aid only.\nCost = measured API spend at list price"
              + ("" if kind == "classification" else " (some Gemini Flash-Lite calls ran on the free tier)") + ". Local models have no API cost; their hardware cost is not included.\n" + KEY[kind],
              ha="left", va="bottom", fontsize=7.6, color=INK2, linespacing=1.4)
-    fig.tight_layout(rect=(0, 0.1, 1, 0.9), w_pad=2.5)
+    fig.tight_layout(rect=(0, 0.1 if kind == "extraction" else 0.12, 1, 0.9), w_pad=2.5)
     fig.savefig(path, facecolor="white")
 
 

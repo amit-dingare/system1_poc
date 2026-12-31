@@ -1,21 +1,21 @@
 # System 1 models for accounts payable recovery audit
 
-A benchmark of small, open "System 1" models on accounts payable recovery audit work. These models take a document and typed questions, and return typed answers with a confidence score instead of prose. They are compared with simple baselines and five hosted models from OpenAI, Anthropic and Google.
+A benchmark of "System 1" models, four open and two hosted, on accounts payable recovery audit work. These models take a document and typed questions, and return typed answers with a confidence score instead of prose. They are compared with simple baselines and five hosted language models from OpenAI, Anthropic and Google.
 
 The benchmark covers three jobs:
 
-| Job | What is tested | Small models |
+| Job | What is tested | System 1 models |
 |---|---|---|
 | Extraction | Header fields, totals and line items | Clairic-flash, GLiFormer |
-| Audit decisions | Discount applied, duplicate pair, claim type (4 classes) | JEV-9B, Laya |
-| Document classification | 16 document types, and invoice vs. everything else | JEV-9B, GLiFormer, Laya |
+| Audit decisions | Discount applied, duplicate pair, claim type (4 classes) | JEV-9B, Laya, gemini-decision-2, OpenAI Decisions API |
+| Document classification | 16 document types, and invoice vs. everything else | JEV-9B, GLiFormer, Laya, gemini-decision-2, OpenAI Decisions API |
 
 ## Key results
 
 - **Header fields:** Clairic-flash, the best small model, got every field right on 95% of clean synthetic invoices and 73% of receipts, but only 11% of real scans. No hosted model passed 15% on real scans.
 - **Line items:** the best small model got 49 to 66% of rows right on clean invoices. Regex rules got 98% on the layouts they were written for.
-- **Audit decisions:** JEV-9B got all 300 synthetic discount and duplicate questions right, but missed all 22 arithmetic errors. Keep sums and tax checks in code.
-- **Document classification:** a TF-IDF classifier trained on 2,077 labeled pages reached macro-F1 0.69. The best local model without training, JEV-9B, reached 0.61. Two low-cost hosted models matched the classifier with no labels (0.70 and 0.68).
+- **Audit decisions:** gemini-decision-2 and JEV-9B got all 300 synthetic discount and duplicate questions right. On claim type gemini-decision-2 scored 0.96, while JEV-9B missed all 22 arithmetic errors and OpenAI's Decisions API called 62 of 90 clean invoices arithmetic errors. Keep sums and tax checks in code.
+- **Document classification:** a TF-IDF classifier trained on 2,077 labeled pages reached macro-F1 0.69. The best local model without training, JEV-9B, reached 0.61. Three low-cost hosted models matched the classifier with no labels (0.70, 0.69 and 0.68).
 - **Cost:** gpt-6-luna read invoices for $0.23 to $0.60 per 1,000. On nearly every task its results could not be separated from models costing 40 to 90 times more.
 
 ![Audit decisions: accuracy vs. API cost](results/test/accuracy_vs_cost_decision.png)
@@ -78,6 +78,7 @@ python -m bench.run_jev --job claim --split dev --limit 5
 
 # core: hosted models; --estimate-only shows the cost without making a paid call
 python -m bench.run_hosted --model gpt-6-luna --job extract --dataset cord --split dev --estimate-only
+python -m bench.run_decisions --model gemini-decision-2 --job claim --split dev --estimate-only
 python -m bench.run_claude --job claim --split dev --estimate-only
 python -m bench.run_clairic --dataset cord --split dev --estimate-only
 

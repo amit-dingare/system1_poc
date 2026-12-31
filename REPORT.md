@@ -1,4 +1,4 @@
-# Small open models for AP recovery audit work: benchmark report
+# System 1 models for AP recovery audit work: benchmark report
 
 Test split, run once after tuning on dev. 95% bootstrap intervals, resampled by document. Every option, plus dev numbers, is in `results/test/metrics.md` and `results/dev/metrics.md`. Per-document CSVs are in `results/<split>/`. Commands to reproduce it are in `README.md`. Paid calls need `--approved-usd`.
 
@@ -8,9 +8,9 @@ Test split, run once after tuning on dev. 95% bootstrap intervals, resampled by 
 |---|---|
 | Header fields and totals | **Clairic-flash, text input, every field requested as text** (amounts and dates parsed in Python). It is clearly best on synthetic invoices and receipts, but on real scanned invoices (DocILE) only 11% of documents have every header field right. Use it for pre-filling with human review, not for unattended use. |
 | Line items | **No small open model is good enough.** The best gets 49 to 66% of rows fully right on clean synthetic invoices and 7% or less on real scans. The hosted GPT models get 80% or more on synthetic and CORD, but 21% or less on real scans. |
-| Decisions | **JEV-9B is the only small open model worth piloting** (added after the main test, below). It got every synthetic discount and duplicate item right and 0.85 on claim type, but it called all 22 arithmetic errors "no issue". **Laya is not usable without training:** it is less accurate than always giving the most common answer on all three questions, and its answers flip with option order. Keep sums, tax and exact duplicate matching in Python either way. |
+| Decisions | **If items can go to a hosted API, pilot gemini-decision-2** (added 2026-12-31, below): 1.00 on discount and duplicate and 0.96 on claim type, at $0.06 to $0.12 per 1,000. OpenAI's Decisions API matches it on the two yes/no questions but not on claim type (0.57). **JEV-9B is the only small open model worth piloting** (added after the main test, below). It got every synthetic discount and duplicate item right and 0.85 on claim type, but it called all 22 arithmetic errors "no issue". **Laya is not usable without training:** it is less accurate than always giving the most common answer on all three questions, and its answers flip with option order. Keep sums, tax and exact duplicate matching in Python either way. |
 | If hosted frontier models are allowed | **gpt-6-luna is the cost point to beat** (comparison added after the main test, below). Its intervals overlap those of gpt-6.3-astra and Claude Opus 5.5 on every extraction and decision task, at 1/40 to 1/70 of the cost; on 16 document types they beat it (0.77 and 0.75 against 0.68). Gemini 4 Carbon is highest on CORD (header 0.97, rows 0.85) and claim type (0.99), with intervals overlapping the others, at 45 to 90 times Luna's price; Flash-Lite is cheap but clearly weaker on CORD rows (0.48) and claim type (0.78). It beats Clairic text on CORD header fields (0.90 against 0.73) and on line rows on both synthetic and CORD. On real scans (DocILE) nothing improves much: 0.11 to 0.15 for every hosted model, intervals overlapping. |
-| Document classification | **If pages must stay local, label data and train a simple classifier.** TF-IDF plus logistic regression beats every local zero-shot model on 16 types (macro-F1 0.69 against 0.61 for JEV-9B, 0.42 for GLiFormer and 0.15 for Laya). **If they can go to a hosted API, start with Gemini 3.5 Flash-Lite or gpt-6-luna:** 0.70 and 0.68 with no labels, at $0.26 and $0.12 per 1,000 pages. The flagships reach 0.75 to 0.77 at $6 to $9. No model is a reliable invoice filter: the hosted ones miss 17 to 22 of 50. |
+| Document classification | **If pages must stay local, label data and train a simple classifier.** TF-IDF plus logistic regression beats every local zero-shot model on 16 types (macro-F1 0.69 against 0.61 for JEV-9B, 0.42 for GLiFormer and 0.15 for Laya). **If they can go to a hosted API, start with Gemini 3.5 Flash-Lite, gemini-decision-2 or gpt-6-luna:** 0.70, 0.69 and 0.68 with no labels, at $0.26, $0.07 and $0.12 per 1,000 pages. The flagships reach 0.75 to 0.77 at $6 to $9. No model is a reliable invoice filter: the hosted ones miss 17 to 23 of 50. |
 
 **Auto-accept at 98% precision: no document can safely skip review.** Only Clairic text on CORD had a dev threshold reaching 98%, and on test it gave 0.93 precision [0.86, 1.00] at 31% coverage. A typed-field dev threshold on synthetic wasn't tested (budget). The other options never reach 98% on dev, or give no confidence at all (regex).
 
@@ -45,6 +45,16 @@ JEV-9B's 22 claim-type misses are exactly the 22 arithmetic errors, all answered
 
 With the original wording, Laya answers "yes" on 140 of 150 discount questions with `noul`, and on 150 of 150 with A/B. For 11 of 17 Laya question variants, the fitted temperature reached its upper bound (20), meaning its confidence carries no information. Laya cut 0 inputs at `max_len=8192`.
 
+**Hosted System 1 APIs** (added 2026-12-31). Typed questions in, a probability per option out, no generated text. Same questions as Laya and JEV-9B; they can't return free text, so extraction doesn't apply. Accuracy, with ECE as shipped:
+
+| Question | gemini-decision-2 | gpt-6-luna through OpenAI's Decisions API | gpt-6-luna as a language model |
+|---|---|---|---|
+| Discount yes/no | 1.00 [1.00, 1.00], ECE 0.00 | 1.00 [1.00, 1.00], ECE 0.00 | 1.00 [1.00, 1.00] |
+| Duplicate pair | 1.00 [1.00, 1.00], ECE 0.00 | 1.00 [1.00, 1.00], ECE 0.00 | 0.98 [0.95, 1.00] |
+| Claim type, 4 classes | 0.96 [0.93, 0.99], ECE 0.01 | 0.57 [0.49, 0.64], ECE 0.11 | 0.95 [0.91, 0.98] |
+
+gemini-decision-2 found all 22 arithmetic errors; its six misses are clean invoices called arithmetic errors, four of them at 0.87 confidence or higher. OpenAI's Decisions API called 62 of 90 clean invoices arithmetic errors. The language-model run of the same model also differs in instructions and output format, so the cause isn't isolated. Swapping option order changed none of gemini-decision-2's 300 answers and 9 of 150 duplicate answers from OpenAI's; its headline duplicate form is the direct yes/no question, chosen on dev.
+
 **Document classification** (RVL-CDIP, 800 test pages, 50 per type, OCR text; hosted models saw it with Social Security numbers masked)
 
 | Model | 16 types: accuracy / macro-F1 | Two-step: macro-F1 | Invoice vs rest: precision / recall (local: dev cut-off; hosted: direct answer) |
@@ -54,13 +64,15 @@ With the original wording, Laya answers "yes" on 140 of 150 discount questions w
 | Claude Opus 5.5 | 0.74 [0.72, 0.78] / 0.75 [0.72, 0.78] | not run | 0.89 [0.77, 0.97] / 0.62 [0.49, 0.75] |
 | Gemini 3.5 Flash-Lite | 0.69 [0.66, 0.73] / 0.70 [0.67, 0.73] | not run | 0.87 [0.75, 0.97] / 0.66 [0.53, 0.79] |
 | gpt-6-luna | 0.68 [0.65, 0.71] / 0.68 [0.65, 0.71] | not run | 0.75 [0.61, 0.87] / 0.60 [0.47, 0.74] |
+| gemini-decision-2 | 0.68 [0.65, 0.71] / 0.69 [0.66, 0.72] | not run | 0.71 [0.56, 0.84] / 0.58 [0.45, 0.71] |
+| gpt-6-luna, Decisions API | 0.64 [0.60, 0.67] / 0.65 [0.61, 0.68] | not run | 0.93 [0.83, 1.00] / 0.54 [0.40, 0.68] |
 | TF-IDF + logistic regression (trained on 2,077 pages) | 0.68 [0.65, 0.71] / 0.69 [0.65, 0.71] | – | 0.70 [0.56, 0.83] / 0.64 [0.50, 0.77] |
 | JEV-9B | 0.61 [0.57, 0.64] / 0.61 [0.57, 0.64] | not run | 0.67 [0.54, 0.80] / 0.62 [0.49, 0.75] |
 | GLiFormer `classify()` | 0.44 [0.41, 0.48] / 0.42 [0.39, 0.45] | 0.38 [0.35, 0.41] | 0.36 [0.26, 0.46] / 0.62 [0.49, 0.76] |
 | Laya | 0.17 [0.14, 0.20] / 0.15 [0.12, 0.17] | 0.11 [0.09, 0.13] | 0.37 [0.14, 0.59] / 0.14 [0.05, 0.24] |
 | Majority baseline | 0.06 / 0.01 | – | always "other": accuracy 0.94, recall 0 |
 
-98 of the 800 pages have fewer than 10 OCR words. Without them, GLiFormer reaches macro-F1 0.44 and TF-IDF 0.68 (tables in `metrics.md`). The two-step grouping, defined on dev, made Laya and GLiFormer worse, so it wasn't run for JEV-9B. JEV-9B trails TF-IDF by 0.08 macro-F1 [0.04, 0.11] on the same pages; on invoice vs rest the F1 gap is 0.02 [-0.09, 0.13], which 50 invoices can't settle. On the same pages, the macro-F1 gain over TF-IDF is 0.09 [0.05, 0.12] for Gemini 4 Carbon and gpt-6.3-astra and 0.07 [0.03, 0.10] for Claude Opus 5.5; Flash-Lite and gpt-6-luna can't be told apart from it. On invoice vs rest no hosted model clearly beats TF-IDF, and 14 of the 50 invoices were missed by all five. RVL-CDIP is old and public, so hosted models may have seen it in training, which would flatter them; that can't be checked here. Clairic was **not run** on RVL-CDIP: it doesn't fit this GPU, and the hosted approval covered OpenAI, Google and Anthropic only.
+98 of the 800 pages have fewer than 10 OCR words. Without them, GLiFormer reaches macro-F1 0.44 and TF-IDF 0.68 (tables in `metrics.md`). The two-step grouping, defined on dev, made Laya and GLiFormer worse, so it wasn't run for JEV-9B. JEV-9B trails TF-IDF by 0.08 macro-F1 [0.04, 0.11] on the same pages; on invoice vs rest the F1 gap is 0.02 [-0.09, 0.13], which 50 invoices can't settle. On the same pages, the macro-F1 gain over TF-IDF is 0.09 [0.05, 0.12] for Gemini 4 Carbon and gpt-6.3-astra and 0.07 [0.03, 0.10] for Claude Opus 5.5; Flash-Lite, gpt-6-luna and gemini-decision-2 can't be told apart from it. OpenAI's Decisions API is 0.04 lower [0.00, 0.08]; it refused all 23 pages with no OCR text, counted as wrong. On invoice vs rest no hosted model clearly beats TF-IDF, and 14 of the 50 invoices were missed by all seven. RVL-CDIP is old and public, so hosted models may have seen it in training, which would flatter them; that can't be checked here. Clairic was **not run** on RVL-CDIP: it doesn't fit this GPU, and the hosted approval covered OpenAI, Google and Anthropic only.
 
 **Accuracy vs. API cost (comparison with hosted frontier models).** Same OCR text, same field descriptions, one JSON schema per job, provider-default reasoning, no tuning. Cost is measured spend per 1,000 documents at list price; local models have no API cost and their hardware cost isn't estimated. Full table: `results/test/accuracy_vs_cost.md`.
 
@@ -77,6 +89,8 @@ With the original wording, Laya answers "yes" on 140 of 150 discount questions w
 | gpt-6-luna | 1.00 [1.00, 1.00] / $0.07 | 0.98 [0.95, 1.00] / $0.11 | 0.95 [0.91, 0.98] / $0.15 |
 | Gemini 4 Carbon | 1.00 [1.00, 1.00] / $5.91 | 1.00 [1.00, 1.00] / $10.12 | 0.99 [0.98, 1.00] / $13.22 |
 | Gemini 3.5 Flash-Lite | 1.00 [1.00, 1.00] / $0.22 | 1.00 [1.00, 1.00] / $0.36 | 0.78 [0.71, 0.85] / $0.23 |
+| gemini-decision-2 | 1.00 [1.00, 1.00] / $0.07 | 1.00 [1.00, 1.00] / $0.12 | 0.96 [0.93, 0.99] / $0.06 |
+| gpt-6-luna, Decisions API | 1.00 [1.00, 1.00] / $0.08 | 1.00 [1.00, 1.00] / $0.13 | 0.57 [0.49, 0.64] / $0.06 |
 | JEV-9B (local, no API cost) | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.85 [0.79, 0.91] |
 | Laya (local) / majority | 0.63 / 0.67 | 0.47 / 0.50 | 0.23 / 0.60 |
 
@@ -88,6 +102,7 @@ Extraction cost per 1,000 documents: gpt-6.3-astra $10 to $34, Claude Opus 5.5 $
 - **GLiFormer:** 0.4 to 0.8 s per document for extraction and 0.15 s per page for classification, 4.3 GB of GPU memory.
 - **gpt-6.3-astra / gpt-6-luna / Claude Opus 5.5 (hosted, extraction):** median 2.8 to 7.7 s / 2.3 to 4.7 s / 2.2 to 6.0 s per document.
 - **Hosted models, document classification:** median 0.6 s per page for Gemini 3.5 Flash-Lite, 0.7 to 0.9 s for gpt-6-luna, 0.9 s for Claude Opus 5.5, 1.7 s for gpt-6.3-astra and 3.6 to 4.3 s for Gemini 4 Carbon.
+- **gemini-decision-2 and OpenAI's Decisions API (hosted):** median 0.15 to 0.18 s per question or page, network included.
 - **Clairic (hosted):** about 1 s per image. Text takes 0.6 to 6 s, with a p95 of 120 s on DocILE, where 10 requests timed out.
 
 ## Most common failures
@@ -147,9 +162,10 @@ Yes, for document types that must stay local. With about 130 labeled pages per t
   - Laya ships as 0.7.0 (the card says 0.5), with no route or abstain output.
   - GLiFormer needs a GitHub install with `transformers==5.22.2`, gives no per-field scores (confidence comes from a threshold sweep), caps input at 4,096 tokens and ignores descriptions.
   - The hosted Clairic allows 32 images where the card says 4 (I used 4), and refuses `source_only` on line-item columns.
-- **Scoring fixes after the first test scoring:** two normalizer bugs were fixed for every model, with unit tests (122 pass now). A parenthesized currency note such as `(USD)` broke parsing, and runs of separate numbers were glued into one. No model, prompt or threshold changed.
+- **Scoring fixes after the first test scoring:** two normalizer bugs were fixed for every model, with unit tests (133 pass now, including later additions). A parenthesized currency note such as `(USD)` broke parsing, and runs of separate numbers were glued into one. No model, prompt or threshold changed.
 - **Spend:** Clairic used $15.56 at list price (about $0.29 within the free allowance), plus the $5 per month Workers Paid plan. The comparison used $27.59 on OpenAI (gpt-6.3-astra $27.10, gpt-6-luna $0.49), $24.56 on Anthropic (Claude Opus 5.5), and $35.36 at list price on Gemini (Carbon $33.89, Flash-Lite $1.47, part of it on the free tier). RVL-CDIP accounts for $29.63 of that. The user raised the OpenAI + Gemini cap from $40 to $45 and then $80 on 2026-12-30; $62.95 used.
 - **JEV-9B:** added after the main test (2026-12-30), run locally at a pinned revision (`autotrust/AutoTrust-Decider-Mini-9B`, where the card's `autotrust/JEV-9B` now redirects), with Laya's question wording unchanged. Its headline question form was fixed from dev before the discount and duplicate test runs. The test split ran once. Windows crashed twice during its dev runs (cause not confirmed); one damaged cache line was removed and that page rerun.
+- **Hosted System 1 APIs:** added on 2026-12-31, after the other test scores were known. Question wording was already fixed, and the headline question forms were recorded in `bench/tuned.py` from dev before the test run, which ran once. They cost $0.37 at list price ($0.19 OpenAI, $0.18 Google), on top of the spend above. The user approved sending masked RVL-CDIP pages to both; OpenAI's Decisions API documents no `store` setting.
 - **Comparison runs:** added after the main test, with prompts fixed before any call and no tuning. RVL-CDIP was first kept local; on 2026-12-30 the user approved sending it to OpenAI, Google (paid tier) and Anthropic, with Social Security numbers masked (6 of 800 test pages changed). Local models saw the unmasked text. Gemini 4 Carbon refused 5 classification requests, counted as wrong. Gemini's free tier may let Google use what was sent on it (synthetic, CORD and DocILE text only). The spend log was rebuilt from the cached answers once after parallel writes damaged it.
 
 ## Next test worth running

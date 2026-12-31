@@ -23,7 +23,7 @@ PAD, LINE, VPAD = 0.12, 0.215, 0.11  # inches: cell side padding, line height, c
 SPECS = {
     ("Model (text unless noted)",): ("1_header_fields", "Header fields: share of documents with every field right",
                                      "* DocILE is a 100-document test subset. Higher is better.", None),
-    ("Question",): ("2_audit_decisions", "Audit decisions: share of questions answered right",
+    ("Model", "Discount applied?"): ("2_audit_decisions", "Audit decisions: share of questions answered right",
                     "150 synthetic test items per question. Higher is better.", None),
     ("Model", "Macro-F1 [95% interval]"): ("3_sorting_documents", "Sorting scanned pages into 16 document types",
                                           "800 test pages. Macro-F1 counts every type equally; higher is better. local = no API cost.", None),
