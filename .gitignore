@@ -1,0 +1,19 @@
+.env
+.venv*/
+cache/
+data/
+__pycache__/
+*.pyc
+.claude/
+# Contains full DocILE document text (access-controlled dataset): never publish
+results/smoke.md
+# Unpublished write-ups
+MEDIUM_DRAFT.*
+LINKEDIN_DRAFT.md
+medium_tables/
+medium_preview.png
+CLAUDE.md
+# Kept local at the owner's request
+make_all.py
+PLAN.md
+invoice-model-test-prompt.md

@@ -1,0 +1,2051 @@
+id,model,task,confidence,correct,label,pred,split
+discount-syn-0001,laya noul,discount,0.969,False,no,yes,dev
+discount-syn-0002,laya noul,discount,0.5682,True,no,no,dev
+discount-syn-0003,laya noul,discount,0.9601,False,no,yes,dev
+discount-syn-0005,laya noul,discount,0.8834,False,no,yes,dev
+discount-syn-0006,laya noul,discount,0.9953,True,yes,yes,dev
+discount-syn-0008,laya noul,discount,0.9674,False,no,yes,dev
+discount-syn-0012,laya noul,discount,0.7813,False,no,yes,dev
+discount-syn-0016,laya noul,discount,1.0,True,yes,yes,dev
+discount-syn-0019,laya noul,discount,0.8135,False,no,yes,dev
+discount-syn-0024,laya noul,discount,0.7311,False,no,yes,dev
+discount-syn-0027,laya noul,discount,0.9752,False,no,yes,dev
+discount-syn-0030,laya noul,discount,0.6137,False,no,yes,dev
+discount-syn-0031,laya noul,discount,1.0,True,yes,yes,dev
+discount-syn-0034,laya noul,discount,0.9958,True,yes,yes,dev
+discount-syn-0043,laya noul,discount,1.0,False,no,yes,dev
+discount-syn-0046,laya noul,discount,0.5765,False,no,yes,dev
+discount-syn-0049,laya noul,discount,0.9344,False,no,yes,dev
+discount-syn-0051,laya noul,discount,0.9957,True,yes,yes,dev
+discount-syn-0052,laya noul,discount,0.84,True,yes,yes,dev
+discount-syn-0067,laya noul,discount,0.9941,True,yes,yes,dev
+discount-syn-0071,laya noul,discount,0.6732,True,no,no,dev
+discount-syn-0075,laya noul,discount,1.0,False,no,yes,dev
+discount-syn-0083,laya noul,discount,0.9994,True,yes,yes,dev
+discount-syn-0085,laya noul,discount,0.9229,False,no,yes,dev
+discount-syn-0088,laya noul,discount,0.7778,False,no,yes,dev
+discount-syn-0091,laya noul,discount,0.9497,False,no,yes,dev
+discount-syn-0092,laya noul,discount,1.0,False,no,yes,dev
+discount-syn-0094,laya noul,discount,0.9732,True,yes,yes,dev
+discount-syn-0098,laya noul,discount,1.0,False,no,yes,dev
+discount-syn-0108,laya noul,discount,0.9756,False,no,yes,dev
+discount-syn-0109,laya noul,discount,0.8292,False,no,yes,dev
+discount-syn-0116,laya noul,discount,0.999,False,no,yes,dev
+discount-syn-0120,laya noul,discount,0.7078,False,no,yes,dev
+discount-syn-0139,laya noul,discount,0.7038,False,no,yes,dev
+discount-syn-0141,laya noul,discount,0.8715,False,no,yes,dev
+discount-syn-0152,laya noul,discount,0.8741,True,no,no,dev
+discount-syn-0153,laya noul,discount,0.9989,True,yes,yes,dev
+discount-syn-0159,laya noul,discount,0.6374,True,no,no,dev
+discount-syn-0167,laya noul,discount,0.9686,True,yes,yes,dev
+discount-syn-0169,laya noul,discount,0.8047,False,no,yes,dev
+discount-syn-0170,laya noul,discount,0.966,False,no,yes,dev
+discount-syn-0173,laya noul,discount,0.5624,False,no,yes,dev
+discount-syn-0174,laya noul,discount,0.8522,False,no,yes,dev
+discount-syn-0181,laya noul,discount,1.0,False,no,yes,dev
+discount-syn-0183,laya noul,discount,0.954,False,no,yes,dev
+discount-syn-0185,laya noul,discount,0.9961,False,no,yes,dev
+discount-syn-0189,laya noul,discount,0.6227,False,yes,no,dev
+discount-syn-0190,laya noul,discount,0.5487,True,no,no,dev
+discount-syn-0193,laya noul,discount,0.9989,True,yes,yes,dev
+discount-syn-0194,laya noul,discount,0.9381,False,no,yes,dev
+discount-syn-0001,laya ab,discount,0.8652,False,no,yes,dev
+discount-syn-0002,laya ab,discount,0.9497,False,no,yes,dev
+discount-syn-0003,laya ab,discount,0.947,False,no,yes,dev
+discount-syn-0005,laya ab,discount,0.9019,False,no,yes,dev
+discount-syn-0006,laya ab,discount,0.9553,True,yes,yes,dev
+discount-syn-0008,laya ab,discount,0.9381,False,no,yes,dev
+discount-syn-0012,laya ab,discount,0.9219,False,no,yes,dev
+discount-syn-0016,laya ab,discount,0.9951,True,yes,yes,dev
+discount-syn-0019,laya ab,discount,0.9815,False,no,yes,dev
+discount-syn-0024,laya ab,discount,0.8267,False,no,yes,dev
+discount-syn-0027,laya ab,discount,0.9515,False,no,yes,dev
+discount-syn-0030,laya ab,discount,0.9404,False,no,yes,dev
+discount-syn-0031,laya ab,discount,0.9935,True,yes,yes,dev
+discount-syn-0034,laya ab,discount,0.9755,True,yes,yes,dev
+discount-syn-0043,laya ab,discount,0.9999,False,no,yes,dev
+discount-syn-0046,laya ab,discount,0.906,False,no,yes,dev
+discount-syn-0049,laya ab,discount,0.9533,False,no,yes,dev
+discount-syn-0051,laya ab,discount,0.9161,True,yes,yes,dev
+discount-syn-0052,laya ab,discount,0.963,True,yes,yes,dev
+discount-syn-0067,laya ab,discount,0.884,True,yes,yes,dev
+discount-syn-0071,laya ab,discount,0.9315,False,no,yes,dev
+discount-syn-0075,laya ab,discount,0.9974,False,no,yes,dev
+discount-syn-0083,laya ab,discount,0.9735,True,yes,yes,dev
+discount-syn-0085,laya ab,discount,0.9693,False,no,yes,dev
+discount-syn-0088,laya ab,discount,0.9662,False,no,yes,dev
+discount-syn-0091,laya ab,discount,0.8808,False,no,yes,dev
+discount-syn-0092,laya ab,discount,0.997,False,no,yes,dev
+discount-syn-0094,laya ab,discount,0.9442,True,yes,yes,dev
+discount-syn-0098,laya ab,discount,0.9696,False,no,yes,dev
+discount-syn-0108,laya ab,discount,0.8872,False,no,yes,dev
+discount-syn-0109,laya ab,discount,0.9019,False,no,yes,dev
+discount-syn-0116,laya ab,discount,0.9795,False,no,yes,dev
+discount-syn-0120,laya ab,discount,0.9707,False,no,yes,dev
+discount-syn-0139,laya ab,discount,0.8007,False,no,yes,dev
+discount-syn-0141,laya ab,discount,0.9761,False,no,yes,dev
+discount-syn-0152,laya ab,discount,0.6893,False,no,yes,dev
+discount-syn-0153,laya ab,discount,0.9284,True,yes,yes,dev
+discount-syn-0159,laya ab,discount,0.7957,False,no,yes,dev
+discount-syn-0167,laya ab,discount,0.9137,True,yes,yes,dev
+discount-syn-0169,laya ab,discount,0.6826,False,no,yes,dev
+discount-syn-0170,laya ab,discount,0.9339,False,no,yes,dev
+discount-syn-0173,laya ab,discount,0.7217,False,no,yes,dev
+discount-syn-0174,laya ab,discount,0.9425,False,no,yes,dev
+discount-syn-0181,laya ab,discount,0.9999,False,no,yes,dev
+discount-syn-0183,laya ab,discount,0.8918,False,no,yes,dev
+discount-syn-0185,laya ab,discount,0.9672,False,no,yes,dev
+discount-syn-0189,laya ab,discount,0.7372,True,yes,yes,dev
+discount-syn-0190,laya ab,discount,0.6926,False,no,yes,dev
+discount-syn-0193,laya ab,discount,0.9124,True,yes,yes,dev
+discount-syn-0194,laya ab,discount,0.9729,False,no,yes,dev
+discount-syn-0001,laya ba,discount,0.5234,True,no,no,dev
+discount-syn-0002,laya ba,discount,0.7154,False,no,yes,dev
+discount-syn-0003,laya ba,discount,0.7746,False,no,yes,dev
+discount-syn-0005,laya ba,discount,0.5467,True,no,no,dev
+discount-syn-0006,laya ba,discount,0.6261,True,yes,yes,dev
+discount-syn-0008,laya ba,discount,0.7931,False,no,yes,dev
+discount-syn-0012,laya ba,discount,0.852,False,no,yes,dev
+discount-syn-0016,laya ba,discount,0.696,True,yes,yes,dev
+discount-syn-0019,laya ba,discount,0.7982,True,no,no,dev
+discount-syn-0024,laya ba,discount,0.7931,False,no,yes,dev
+discount-syn-0027,laya ba,discount,0.8105,False,no,yes,dev
+discount-syn-0030,laya ba,discount,0.7217,False,no,yes,dev
+discount-syn-0031,laya ba,discount,0.8397,True,yes,yes,dev
+discount-syn-0034,laya ba,discount,0.8199,True,yes,yes,dev
+discount-syn-0043,laya ba,discount,0.9019,True,no,no,dev
+discount-syn-0046,laya ba,discount,0.5775,False,no,yes,dev
+discount-syn-0049,laya ba,discount,0.7217,False,no,yes,dev
+discount-syn-0051,laya ba,discount,0.7402,True,yes,yes,dev
+discount-syn-0052,laya ba,discount,0.7476,True,yes,yes,dev
+discount-syn-0067,laya ba,discount,0.7549,True,yes,yes,dev
+discount-syn-0071,laya ba,discount,0.6514,True,no,no,dev
+discount-syn-0075,laya ba,discount,0.8706,True,no,no,dev
+discount-syn-0083,laya ba,discount,0.9173,True,yes,yes,dev
+discount-syn-0085,laya ba,discount,0.7491,False,no,yes,dev
+discount-syn-0088,laya ba,discount,0.5622,False,no,yes,dev
+discount-syn-0091,laya ba,discount,0.5583,False,no,yes,dev
+discount-syn-0092,laya ba,discount,0.7549,False,no,yes,dev
+discount-syn-0094,laya ba,discount,0.7154,True,yes,yes,dev
+discount-syn-0098,laya ba,discount,0.5545,False,no,yes,dev
+discount-syn-0108,laya ba,discount,0.6859,False,no,yes,dev
+discount-syn-0109,laya ba,discount,0.7691,False,no,yes,dev
+discount-syn-0116,laya ba,discount,0.6584,False,no,yes,dev
+discount-syn-0120,laya ba,discount,0.539,False,no,yes,dev
+discount-syn-0139,laya ba,discount,0.6225,False,no,yes,dev
+discount-syn-0141,laya ba,discount,0.728,False,no,yes,dev
+discount-syn-0152,laya ba,discount,0.6514,True,no,no,dev
+discount-syn-0153,laya ba,discount,0.752,True,yes,yes,dev
+discount-syn-0159,laya ba,discount,0.6002,False,no,yes,dev
+discount-syn-0167,laya ba,discount,0.6689,False,yes,no,dev
+discount-syn-0169,laya ba,discount,0.6893,False,no,yes,dev
+discount-syn-0170,laya ba,discount,0.6654,False,no,yes,dev
+discount-syn-0173,laya ba,discount,0.5234,True,no,no,dev
+discount-syn-0174,laya ba,discount,0.5699,False,no,yes,dev
+discount-syn-0181,laya ba,discount,0.7432,False,no,yes,dev
+discount-syn-0183,laya ba,discount,0.7635,False,no,yes,dev
+discount-syn-0185,laya ba,discount,0.709,False,no,yes,dev
+discount-syn-0189,laya ba,discount,0.6549,False,yes,no,dev
+discount-syn-0190,laya ba,discount,0.6689,True,no,no,dev
+discount-syn-0193,laya ba,discount,0.7186,True,yes,yes,dev
+discount-syn-0194,laya ba,discount,0.6993,False,no,yes,dev
+discount-syn-0001,laya both,discount,0.6709,False,no,yes,dev
+discount-syn-0002,laya both,discount,0.83255,False,no,yes,dev
+discount-syn-0003,laya both,discount,0.8608,False,no,yes,dev
+discount-syn-0005,laya both,discount,0.6776,False,no,yes,dev
+discount-syn-0006,laya both,discount,0.7907,True,yes,yes,dev
+discount-syn-0008,laya both,discount,0.8656,False,no,yes,dev
+discount-syn-0012,laya both,discount,0.88695,False,no,yes,dev
+discount-syn-0016,laya both,discount,0.84555,True,yes,yes,dev
+discount-syn-0019,laya both,discount,0.59165,False,no,yes,dev
+discount-syn-0024,laya both,discount,0.8099000000000001,False,no,yes,dev
+discount-syn-0027,laya both,discount,0.881,False,no,yes,dev
+discount-syn-0030,laya both,discount,0.8310500000000001,False,no,yes,dev
+discount-syn-0031,laya both,discount,0.9166000000000001,True,yes,yes,dev
+discount-syn-0034,laya both,discount,0.8976999999999999,True,yes,yes,dev
+discount-syn-0043,laya both,discount,0.549,False,no,yes,dev
+discount-syn-0046,laya both,discount,0.74175,False,no,yes,dev
+discount-syn-0049,laya both,discount,0.8375,False,no,yes,dev
+discount-syn-0051,laya both,discount,0.8281499999999999,True,yes,yes,dev
+discount-syn-0052,laya both,discount,0.8553,True,yes,yes,dev
+discount-syn-0067,laya both,discount,0.81945,True,yes,yes,dev
+discount-syn-0071,laya both,discount,0.64005,False,no,yes,dev
+discount-syn-0075,laya both,discount,0.5634,False,no,yes,dev
+discount-syn-0083,laya both,discount,0.9454,True,yes,yes,dev
+discount-syn-0085,laya both,discount,0.8592,False,no,yes,dev
+discount-syn-0088,laya both,discount,0.7642,False,no,yes,dev
+discount-syn-0091,laya both,discount,0.71955,False,no,yes,dev
+discount-syn-0092,laya both,discount,0.87595,False,no,yes,dev
+discount-syn-0094,laya both,discount,0.8298000000000001,True,yes,yes,dev
+discount-syn-0098,laya both,discount,0.76205,False,no,yes,dev
+discount-syn-0108,laya both,discount,0.78655,False,no,yes,dev
+discount-syn-0109,laya both,discount,0.8355,False,no,yes,dev
+discount-syn-0116,laya both,discount,0.8189500000000001,False,no,yes,dev
+discount-syn-0120,laya both,discount,0.75485,False,no,yes,dev
+discount-syn-0139,laya both,discount,0.7116,False,no,yes,dev
+discount-syn-0141,laya both,discount,0.85205,False,no,yes,dev
+discount-syn-0152,laya both,discount,0.51895,False,no,yes,dev
+discount-syn-0153,laya both,discount,0.8402000000000001,True,yes,yes,dev
+discount-syn-0159,laya both,discount,0.69795,False,no,yes,dev
+discount-syn-0167,laya both,discount,0.6224,True,yes,yes,dev
+discount-syn-0169,laya both,discount,0.6859500000000001,False,no,yes,dev
+discount-syn-0170,laya both,discount,0.79965,False,no,yes,dev
+discount-syn-0173,laya both,discount,0.5991500000000001,False,no,yes,dev
+discount-syn-0174,laya both,discount,0.7562,False,no,yes,dev
+discount-syn-0181,laya both,discount,0.87155,False,no,yes,dev
+discount-syn-0183,laya both,discount,0.82765,False,no,yes,dev
+discount-syn-0185,laya both,discount,0.8381,False,no,yes,dev
+discount-syn-0189,laya both,discount,0.54115,True,yes,yes,dev
+discount-syn-0190,laya both,discount,0.51185,False,no,yes,dev
+discount-syn-0193,laya both,discount,0.8155,True,yes,yes,dev
+discount-syn-0194,laya both,discount,0.8361000000000001,False,no,yes,dev
+discount-syn-0001,laya noul_v2,discount,0.9708,False,no,yes,dev
+discount-syn-0002,laya noul_v2,discount,0.8868,True,no,no,dev
+discount-syn-0003,laya noul_v2,discount,0.7035,False,no,yes,dev
+discount-syn-0005,laya noul_v2,discount,0.6898,False,no,yes,dev
+discount-syn-0006,laya noul_v2,discount,0.9828,True,yes,yes,dev
+discount-syn-0008,laya noul_v2,discount,0.979,False,no,yes,dev
+discount-syn-0012,laya noul_v2,discount,0.5713,False,no,yes,dev
+discount-syn-0016,laya noul_v2,discount,1.0,True,yes,yes,dev
+discount-syn-0019,laya noul_v2,discount,0.6174,False,no,yes,dev
+discount-syn-0024,laya noul_v2,discount,0.6179,False,no,yes,dev
+discount-syn-0027,laya noul_v2,discount,0.9651,False,no,yes,dev
+discount-syn-0030,laya noul_v2,discount,0.6058,True,no,no,dev
+discount-syn-0031,laya noul_v2,discount,0.743,True,yes,yes,dev
+discount-syn-0034,laya noul_v2,discount,0.992,True,yes,yes,dev
+discount-syn-0043,laya noul_v2,discount,1.0,False,no,yes,dev
+discount-syn-0046,laya noul_v2,discount,0.7458,True,no,no,dev
+discount-syn-0049,laya noul_v2,discount,0.5482,True,no,no,dev
+discount-syn-0051,laya noul_v2,discount,0.9924,True,yes,yes,dev
+discount-syn-0052,laya noul_v2,discount,0.5852999999999999,False,yes,no,dev
+discount-syn-0067,laya noul_v2,discount,0.9649,True,yes,yes,dev
+discount-syn-0071,laya noul_v2,discount,0.7106,True,no,no,dev
+discount-syn-0075,laya noul_v2,discount,1.0,False,no,yes,dev
+discount-syn-0083,laya noul_v2,discount,0.9958,True,yes,yes,dev
+discount-syn-0085,laya noul_v2,discount,0.5054,False,no,yes,dev
+discount-syn-0088,laya noul_v2,discount,0.8417,False,no,yes,dev
+discount-syn-0091,laya noul_v2,discount,0.9687,False,no,yes,dev
+discount-syn-0092,laya noul_v2,discount,0.8955,False,no,yes,dev
+discount-syn-0094,laya noul_v2,discount,0.9826,True,yes,yes,dev
+discount-syn-0098,laya noul_v2,discount,1.0,False,no,yes,dev
+discount-syn-0108,laya noul_v2,discount,0.8779,False,no,yes,dev
+discount-syn-0109,laya noul_v2,discount,0.8032,False,no,yes,dev
+discount-syn-0116,laya noul_v2,discount,0.9907,False,no,yes,dev
+discount-syn-0120,laya noul_v2,discount,0.5618000000000001,True,no,no,dev
+discount-syn-0139,laya noul_v2,discount,0.7786,True,no,no,dev
+discount-syn-0141,laya noul_v2,discount,0.8966,False,no,yes,dev
+discount-syn-0152,laya noul_v2,discount,0.9824,True,no,no,dev
+discount-syn-0153,laya noul_v2,discount,0.9954,True,yes,yes,dev
+discount-syn-0159,laya noul_v2,discount,0.7212000000000001,True,no,no,dev
+discount-syn-0167,laya noul_v2,discount,0.7318,True,yes,yes,dev
+discount-syn-0169,laya noul_v2,discount,0.7513,False,no,yes,dev
+discount-syn-0170,laya noul_v2,discount,0.9618,False,no,yes,dev
+discount-syn-0173,laya noul_v2,discount,0.6381,True,no,no,dev
+discount-syn-0174,laya noul_v2,discount,0.5988,False,no,yes,dev
+discount-syn-0181,laya noul_v2,discount,1.0,False,no,yes,dev
+discount-syn-0183,laya noul_v2,discount,0.6105,False,no,yes,dev
+discount-syn-0185,laya noul_v2,discount,0.998,False,no,yes,dev
+discount-syn-0189,laya noul_v2,discount,0.7712,False,yes,no,dev
+discount-syn-0190,laya noul_v2,discount,0.9086,True,no,no,dev
+discount-syn-0193,laya noul_v2,discount,0.9978,True,yes,yes,dev
+discount-syn-0194,laya noul_v2,discount,0.8911,False,no,yes,dev
+discount-syn-0001,laya ab_v2,discount,0.6758,True,no,no,dev
+discount-syn-0002,laya ab_v2,discount,0.7982,True,no,no,dev
+discount-syn-0003,laya ab_v2,discount,0.5622,True,no,no,dev
+discount-syn-0005,laya ab_v2,discount,0.8559,True,no,no,dev
+discount-syn-0006,laya ab_v2,discount,0.5,True,yes,yes,dev
+discount-syn-0008,laya ab_v2,discount,0.7025,True,no,no,dev
+discount-syn-0012,laya ab_v2,discount,0.7982,True,no,no,dev
+discount-syn-0016,laya ab_v2,discount,0.8044,False,yes,no,dev
+discount-syn-0019,laya ab_v2,discount,0.7311,True,no,no,dev
+discount-syn-0024,laya ab_v2,discount,0.7372,True,no,no,dev
+discount-syn-0027,laya ab_v2,discount,0.8397,True,no,no,dev
+discount-syn-0030,laya ab_v2,discount,0.8963,True,no,no,dev
+discount-syn-0031,laya ab_v2,discount,0.9511,False,yes,no,dev
+discount-syn-0034,laya ab_v2,discount,0.5078,True,yes,yes,dev
+discount-syn-0043,laya ab_v2,discount,0.7217,True,no,no,dev
+discount-syn-0046,laya ab_v2,discount,0.8597,True,no,no,dev
+discount-syn-0049,laya ab_v2,discount,0.7154,True,no,no,dev
+discount-syn-0051,laya ab_v2,discount,0.6225,False,yes,no,dev
+discount-syn-0052,laya ab_v2,discount,0.8836,False,yes,no,dev
+discount-syn-0067,laya ab_v2,discount,0.8032,False,yes,no,dev
+discount-syn-0071,laya ab_v2,discount,0.8403,True,no,no,dev
+discount-syn-0075,laya ab_v2,discount,0.848,True,no,no,dev
+discount-syn-0083,laya ab_v2,discount,0.5467,False,yes,no,dev
+discount-syn-0085,laya ab_v2,discount,0.8032,True,no,no,dev
+discount-syn-0088,laya ab_v2,discount,0.6893,True,no,no,dev
+discount-syn-0091,laya ab_v2,discount,0.6826,False,no,yes,dev
+discount-syn-0092,laya ab_v2,discount,0.8256,True,no,no,dev
+discount-syn-0094,laya ab_v2,discount,0.7663,False,yes,no,dev
+discount-syn-0098,laya ab_v2,discount,0.539,False,no,yes,dev
+discount-syn-0108,laya ab_v2,discount,0.7635,True,no,no,dev
+discount-syn-0109,laya ab_v2,discount,0.8333,True,no,no,dev
+discount-syn-0116,laya ab_v2,discount,0.5964,True,no,no,dev
+discount-syn-0120,laya ab_v2,discount,0.8868,True,no,no,dev
+discount-syn-0139,laya ab_v2,discount,0.9005,True,no,no,dev
+discount-syn-0141,laya ab_v2,discount,0.6893,True,no,no,dev
+discount-syn-0152,laya ab_v2,discount,0.9329,True,no,no,dev
+discount-syn-0153,laya ab_v2,discount,0.637,False,yes,no,dev
+discount-syn-0159,laya ab_v2,discount,0.8812,True,no,no,dev
+discount-syn-0167,laya ab_v2,discount,0.5156,True,yes,yes,dev
+discount-syn-0169,laya ab_v2,discount,0.7186,True,no,no,dev
+discount-syn-0170,laya ab_v2,discount,0.7249,True,no,no,dev
+discount-syn-0173,laya ab_v2,discount,0.9407,True,no,no,dev
+discount-syn-0174,laya ab_v2,discount,0.9417,True,no,no,dev
+discount-syn-0181,laya ab_v2,discount,0.8963,False,no,yes,dev
+discount-syn-0183,laya ab_v2,discount,0.7186,True,no,no,dev
+discount-syn-0185,laya ab_v2,discount,0.5545,True,no,no,dev
+discount-syn-0189,laya ab_v2,discount,0.93,False,yes,no,dev
+discount-syn-0190,laya ab_v2,discount,0.9675,True,no,no,dev
+discount-syn-0193,laya ab_v2,discount,0.5312,False,yes,no,dev
+discount-syn-0194,laya ab_v2,discount,0.7154,True,no,no,dev
+discount-syn-0001,laya ba_v2,discount,0.5813,True,no,no,dev
+discount-syn-0002,laya ba_v2,discount,0.7186,True,no,no,dev
+discount-syn-0003,laya ba_v2,discount,0.6225,False,no,yes,dev
+discount-syn-0005,laya ba_v2,discount,0.7786,True,no,no,dev
+discount-syn-0006,laya ba_v2,discount,0.6298,False,yes,no,dev
+discount-syn-0008,laya ba_v2,discount,0.5351,False,no,yes,dev
+discount-syn-0012,laya ba_v2,discount,0.5312,True,no,no,dev
+discount-syn-0016,laya ba_v2,discount,0.8418,False,yes,no,dev
+discount-syn-0019,laya ba_v2,discount,0.8129,True,no,no,dev
+discount-syn-0024,laya ba_v2,discount,0.5467,False,no,yes,dev
+discount-syn-0027,laya ba_v2,discount,0.6002,False,no,yes,dev
+discount-syn-0030,laya ba_v2,discount,0.5964,True,no,no,dev
+discount-syn-0031,laya ba_v2,discount,0.6549,False,yes,no,dev
+discount-syn-0034,laya ba_v2,discount,0.6826,False,yes,no,dev
+discount-syn-0043,laya ba_v2,discount,0.6514,True,no,no,dev
+discount-syn-0046,laya ba_v2,discount,0.5254,True,no,no,dev
+discount-syn-0049,laya ba_v2,discount,0.7982,True,no,no,dev
+discount-syn-0051,laya ba_v2,discount,0.5467,True,yes,yes,dev
+discount-syn-0052,laya ba_v2,discount,0.6114,True,yes,yes,dev
+discount-syn-0067,laya ba_v2,discount,0.6002,True,yes,yes,dev
+discount-syn-0071,laya ba_v2,discount,0.7491,True,no,no,dev
+discount-syn-0075,laya ba_v2,discount,0.7957,True,no,no,dev
+discount-syn-0083,laya ba_v2,discount,0.637,False,yes,no,dev
+discount-syn-0085,laya ba_v2,discount,0.6584,True,no,no,dev
+discount-syn-0088,laya ba_v2,discount,0.6584,True,no,no,dev
+discount-syn-0091,laya ba_v2,discount,0.7432,True,no,no,dev
+discount-syn-0092,laya ba_v2,discount,0.637,True,no,no,dev
+discount-syn-0094,laya ba_v2,discount,0.5583,True,yes,yes,dev
+discount-syn-0098,laya ba_v2,discount,0.7827,True,no,no,dev
+discount-syn-0108,laya ba_v2,discount,0.5545,False,no,yes,dev
+discount-syn-0109,laya ba_v2,discount,0.5117,False,no,yes,dev
+discount-syn-0116,laya ba_v2,discount,0.5583,True,no,no,dev
+discount-syn-0120,laya ba_v2,discount,0.6741,True,no,no,dev
+discount-syn-0139,laya ba_v2,discount,0.5059,True,no,no,dev
+discount-syn-0141,laya ba_v2,discount,0.7025,True,no,no,dev
+discount-syn-0152,laya ba_v2,discount,0.537,False,no,yes,dev
+discount-syn-0153,laya ba_v2,discount,0.6792,True,yes,yes,dev
+discount-syn-0159,laya ba_v2,discount,0.502,True,no,no,dev
+discount-syn-0167,laya ba_v2,discount,0.8539,False,yes,no,dev
+discount-syn-0169,laya ba_v2,discount,0.5429,False,no,yes,dev
+discount-syn-0170,laya ba_v2,discount,0.6549,True,no,no,dev
+discount-syn-0173,laya ba_v2,discount,0.5622,False,no,yes,dev
+discount-syn-0174,laya ba_v2,discount,0.6298,False,no,yes,dev
+discount-syn-0181,laya ba_v2,discount,0.7879,True,no,no,dev
+discount-syn-0183,laya ba_v2,discount,0.6758,False,no,yes,dev
+discount-syn-0185,laya ba_v2,discount,0.6619,True,no,no,dev
+discount-syn-0189,laya ba_v2,discount,0.5865,True,yes,yes,dev
+discount-syn-0190,laya ba_v2,discount,0.6206,True,no,no,dev
+discount-syn-0193,laya ba_v2,discount,0.5234,False,yes,no,dev
+discount-syn-0194,laya ba_v2,discount,0.5583,False,no,yes,dev
+discount-syn-0001,laya both_v2,discount,0.6285499999999999,True,no,no,dev
+discount-syn-0002,laya both_v2,discount,0.7584,True,no,no,dev
+discount-syn-0003,laya both_v2,discount,0.53015,False,no,yes,dev
+discount-syn-0005,laya both_v2,discount,0.81725,True,no,no,dev
+discount-syn-0006,laya both_v2,discount,0.5649,False,yes,no,dev
+discount-syn-0008,laya both_v2,discount,0.5837,True,no,no,dev
+discount-syn-0012,laya both_v2,discount,0.6647000000000001,True,no,no,dev
+discount-syn-0016,laya both_v2,discount,0.8230999999999999,False,yes,no,dev
+discount-syn-0019,laya both_v2,discount,0.772,True,no,no,dev
+discount-syn-0024,laya both_v2,discount,0.59525,True,no,no,dev
+discount-syn-0027,laya both_v2,discount,0.61975,True,no,no,dev
+discount-syn-0030,laya both_v2,discount,0.7463500000000001,True,no,no,dev
+discount-syn-0031,laya both_v2,discount,0.8029999999999999,False,yes,no,dev
+discount-syn-0034,laya both_v2,discount,0.5874,False,yes,no,dev
+discount-syn-0043,laya both_v2,discount,0.68655,True,no,no,dev
+discount-syn-0046,laya both_v2,discount,0.69255,True,no,no,dev
+discount-syn-0049,laya both_v2,discount,0.7568,True,no,no,dev
+discount-syn-0051,laya both_v2,discount,0.5379,False,yes,no,dev
+discount-syn-0052,laya both_v2,discount,0.6361,False,yes,no,dev
+discount-syn-0067,laya both_v2,discount,0.6015,False,yes,no,dev
+discount-syn-0071,laya both_v2,discount,0.7947,True,no,no,dev
+discount-syn-0075,laya both_v2,discount,0.82185,True,no,no,dev
+discount-syn-0083,laya both_v2,discount,0.59185,False,yes,no,dev
+discount-syn-0085,laya both_v2,discount,0.7308,True,no,no,dev
+discount-syn-0088,laya both_v2,discount,0.6738500000000001,True,no,no,dev
+discount-syn-0091,laya both_v2,discount,0.5303,True,no,no,dev
+discount-syn-0092,laya both_v2,discount,0.7313000000000001,True,no,no,dev
+discount-syn-0094,laya both_v2,discount,0.604,False,yes,no,dev
+discount-syn-0098,laya both_v2,discount,0.62185,True,no,no,dev
+discount-syn-0108,laya both_v2,discount,0.6045,True,no,no,dev
+discount-syn-0109,laya both_v2,discount,0.6608,True,no,no,dev
+discount-syn-0116,laya both_v2,discount,0.57735,True,no,no,dev
+discount-syn-0120,laya both_v2,discount,0.7804500000000001,True,no,no,dev
+discount-syn-0139,laya both_v2,discount,0.7032,True,no,no,dev
+discount-syn-0141,laya both_v2,discount,0.6959,True,no,no,dev
+discount-syn-0152,laya both_v2,discount,0.69795,True,no,no,dev
+discount-syn-0153,laya both_v2,discount,0.5211,True,yes,yes,dev
+discount-syn-0159,laya both_v2,discount,0.6916,True,no,no,dev
+discount-syn-0167,laya both_v2,discount,0.66915,False,yes,no,dev
+discount-syn-0169,laya both_v2,discount,0.58785,True,no,no,dev
+discount-syn-0170,laya both_v2,discount,0.6899,True,no,no,dev
+discount-syn-0173,laya both_v2,discount,0.68925,True,no,no,dev
+discount-syn-0174,laya both_v2,discount,0.65595,True,no,no,dev
+discount-syn-0181,laya both_v2,discount,0.5542,False,no,yes,dev
+discount-syn-0183,laya both_v2,discount,0.5214,True,no,no,dev
+discount-syn-0185,laya both_v2,discount,0.6082000000000001,True,no,no,dev
+discount-syn-0189,laya both_v2,discount,0.6717500000000001,False,yes,no,dev
+discount-syn-0190,laya both_v2,discount,0.79405,True,no,no,dev
+discount-syn-0193,laya both_v2,discount,0.5273,False,yes,no,dev
+discount-syn-0194,laya both_v2,discount,0.57855,True,no,no,dev
+discount-syn-0001,jev-9b noul_v2,discount,0.9175267368555069,True,no,no,dev
+discount-syn-0002,jev-9b noul_v2,discount,0.99954459752189,True,no,no,dev
+discount-syn-0003,jev-9b noul_v2,discount,0.9999866649905016,True,no,no,dev
+discount-syn-0005,jev-9b noul_v2,discount,0.9999513640505029,True,no,no,dev
+discount-syn-0006,jev-9b noul_v2,discount,0.9022185802459717,True,yes,yes,dev
+discount-syn-0008,jev-9b noul_v2,discount,0.9596696235239506,True,no,no,dev
+discount-syn-0012,jev-9b noul_v2,discount,0.9996817811625078,True,no,no,dev
+discount-syn-0016,jev-9b noul_v2,discount,0.9940738081932068,True,yes,yes,dev
+discount-syn-0019,jev-9b noul_v2,discount,0.9996505885501392,True,no,no,dev
+discount-syn-0024,jev-9b noul_v2,discount,0.9972062958404422,True,no,no,dev
+discount-syn-0027,jev-9b noul_v2,discount,0.9727759528905153,True,no,no,dev
+discount-syn-0030,jev-9b noul_v2,discount,0.997778941411525,True,no,no,dev
+discount-syn-0031,jev-9b noul_v2,discount,0.9971515536308289,True,yes,yes,dev
+discount-syn-0034,jev-9b noul_v2,discount,0.98260498046875,True,yes,yes,dev
+discount-syn-0043,jev-9b noul_v2,discount,0.9975426476448774,True,no,no,dev
+discount-syn-0046,jev-9b noul_v2,discount,0.9989841030910611,True,no,no,dev
+discount-syn-0049,jev-9b noul_v2,discount,0.9969922029413283,True,no,no,dev
+discount-syn-0051,jev-9b noul_v2,discount,0.985418438911438,True,yes,yes,dev
+discount-syn-0052,jev-9b noul_v2,discount,0.9945316314697266,True,yes,yes,dev
+discount-syn-0067,jev-9b noul_v2,discount,0.994102418422699,True,yes,yes,dev
+discount-syn-0071,jev-9b noul_v2,discount,0.999971817007463,True,no,no,dev
+discount-syn-0075,jev-9b noul_v2,discount,0.9998494091851171,True,no,no,dev
+discount-syn-0083,jev-9b noul_v2,discount,0.9487630724906921,True,yes,yes,dev
+discount-syn-0085,jev-9b noul_v2,discount,0.8568047434091568,True,no,no,dev
+discount-syn-0088,jev-9b noul_v2,discount,0.9993380799423903,True,no,no,dev
+discount-syn-0091,jev-9b noul_v2,discount,0.9281610250473022,True,no,no,dev
+discount-syn-0092,jev-9b noul_v2,discount,0.9997255762282293,True,no,no,dev
+discount-syn-0094,jev-9b noul_v2,discount,0.9969569444656372,True,yes,yes,dev
+discount-syn-0098,jev-9b noul_v2,discount,0.9999134112222237,True,no,no,dev
+discount-syn-0108,jev-9b noul_v2,discount,0.8955336734652519,True,no,no,dev
+discount-syn-0109,jev-9b noul_v2,discount,0.9995265059988014,True,no,no,dev
+discount-syn-0116,jev-9b noul_v2,discount,0.9988312526838854,True,no,no,dev
+discount-syn-0120,jev-9b noul_v2,discount,0.9998770327511011,True,no,no,dev
+discount-syn-0139,jev-9b noul_v2,discount,0.948579166084528,True,no,no,dev
+discount-syn-0141,jev-9b noul_v2,discount,0.9982136870967224,True,no,no,dev
+discount-syn-0152,jev-9b noul_v2,discount,0.999822629877599,True,no,no,dev
+discount-syn-0153,jev-9b noul_v2,discount,0.9947294592857361,True,yes,yes,dev
+discount-syn-0159,jev-9b noul_v2,discount,0.8626789748668671,True,no,no,dev
+discount-syn-0167,jev-9b noul_v2,discount,0.9986020922660828,True,yes,yes,dev
+discount-syn-0169,jev-9b noul_v2,discount,0.9994269215967506,True,no,no,dev
+discount-syn-0170,jev-9b noul_v2,discount,0.9585035257041454,True,no,no,dev
+discount-syn-0173,jev-9b noul_v2,discount,0.9997810883360216,True,no,no,dev
+discount-syn-0174,jev-9b noul_v2,discount,0.9997441643790808,True,no,no,dev
+discount-syn-0181,jev-9b noul_v2,discount,0.9999685673210479,True,no,no,dev
+discount-syn-0183,jev-9b noul_v2,discount,0.9995820042095147,True,no,no,dev
+discount-syn-0185,jev-9b noul_v2,discount,0.9989271899685264,True,no,no,dev
+discount-syn-0189,jev-9b noul_v2,discount,0.9935716390609741,True,yes,yes,dev
+discount-syn-0190,jev-9b noul_v2,discount,0.9998574050696334,True,no,no,dev
+discount-syn-0193,jev-9b noul_v2,discount,0.9531131386756897,True,yes,yes,dev
+discount-syn-0194,jev-9b noul_v2,discount,0.9518508315086365,True,no,no,dev
+discount-syn-0001,jev-9b ab_v2,discount,0.9511684775352478,True,no,no,dev
+discount-syn-0002,jev-9b ab_v2,discount,0.999882698059082,True,no,no,dev
+discount-syn-0003,jev-9b ab_v2,discount,0.9999936819076538,True,no,no,dev
+discount-syn-0005,jev-9b ab_v2,discount,0.9999860525131226,True,no,no,dev
+discount-syn-0006,jev-9b ab_v2,discount,0.9802790880203247,True,yes,yes,dev
+discount-syn-0008,jev-9b ab_v2,discount,0.9511684775352478,True,no,no,dev
+discount-syn-0012,jev-9b ab_v2,discount,0.9998999834060669,True,no,no,dev
+discount-syn-0016,jev-9b ab_v2,discount,0.9999305009841919,True,yes,yes,dev
+discount-syn-0019,jev-9b ab_v2,discount,0.9998863935470581,True,no,no,dev
+discount-syn-0024,jev-9b ab_v2,discount,0.9992606043815613,True,no,no,dev
+discount-syn-0027,jev-9b ab_v2,discount,0.9825907349586487,True,no,no,dev
+discount-syn-0030,jev-9b ab_v2,discount,0.9995890259742737,True,no,no,dev
+discount-syn-0031,jev-9b ab_v2,discount,0.9998581409454346,True,yes,yes,dev
+discount-syn-0034,jev-9b ab_v2,discount,0.9995856881141663,True,yes,yes,dev
+discount-syn-0043,jev-9b ab_v2,discount,0.9997406601905823,True,no,no,dev
+discount-syn-0046,jev-9b ab_v2,discount,0.9999619722366333,True,no,no,dev
+discount-syn-0049,jev-9b ab_v2,discount,0.9990161657333374,True,no,no,dev
+discount-syn-0051,jev-9b ab_v2,discount,0.9991866946220398,True,yes,yes,dev
+discount-syn-0052,jev-9b ab_v2,discount,0.9998890161514282,True,yes,yes,dev
+discount-syn-0067,jev-9b ab_v2,discount,0.9997007846832275,True,yes,yes,dev
+discount-syn-0071,jev-9b ab_v2,discount,0.9999886751174927,True,no,no,dev
+discount-syn-0075,jev-9b ab_v2,discount,0.9999748468399048,True,no,no,dev
+discount-syn-0083,jev-9b ab_v2,discount,0.9987519979476929,True,yes,yes,dev
+discount-syn-0085,jev-9b ab_v2,discount,0.8140764236450195,True,no,no,dev
+discount-syn-0088,jev-9b ab_v2,discount,0.9998558759689331,True,no,no,dev
+discount-syn-0091,jev-9b ab_v2,discount,0.9432421326637268,True,no,no,dev
+discount-syn-0092,jev-9b ab_v2,discount,0.999966025352478,True,no,no,dev
+discount-syn-0094,jev-9b ab_v2,discount,0.9998959302902222,True,yes,yes,dev
+discount-syn-0098,jev-9b ab_v2,discount,0.9999843835830688,True,no,no,dev
+discount-syn-0108,jev-9b ab_v2,discount,0.8950713872909546,True,no,no,dev
+discount-syn-0109,jev-9b ab_v2,discount,0.9999223947525024,True,no,no,dev
+discount-syn-0116,jev-9b ab_v2,discount,0.9998807907104492,True,no,no,dev
+discount-syn-0120,jev-9b ab_v2,discount,0.9999784231185913,True,no,no,dev
+discount-syn-0139,jev-9b ab_v2,discount,0.9504256844520569,True,no,no,dev
+discount-syn-0141,jev-9b ab_v2,discount,0.9995890259742737,True,no,no,dev
+discount-syn-0152,jev-9b ab_v2,discount,0.9999865293502808,True,no,no,dev
+discount-syn-0153,jev-9b ab_v2,discount,0.999862551689148,True,yes,yes,dev
+discount-syn-0159,jev-9b ab_v2,discount,0.7753093838691711,True,no,no,dev
+discount-syn-0167,jev-9b ab_v2,discount,0.9999412298202515,True,yes,yes,dev
+discount-syn-0169,jev-9b ab_v2,discount,0.9999510049819946,True,no,no,dev
+discount-syn-0170,jev-9b ab_v2,discount,0.9661180377006531,True,no,no,dev
+discount-syn-0173,jev-9b ab_v2,discount,0.9999804496765137,True,no,no,dev
+discount-syn-0174,jev-9b ab_v2,discount,0.9999710321426392,True,no,no,dev
+discount-syn-0181,jev-9b ab_v2,discount,0.999988317489624,True,no,no,dev
+discount-syn-0183,jev-9b ab_v2,discount,0.9998668432235718,True,no,no,dev
+discount-syn-0185,jev-9b ab_v2,discount,0.9998688697814941,True,no,no,dev
+discount-syn-0189,jev-9b ab_v2,discount,0.9997988343238831,True,yes,yes,dev
+discount-syn-0190,jev-9b ab_v2,discount,0.9999839067459106,True,no,no,dev
+discount-syn-0193,jev-9b ab_v2,discount,0.9857915639877319,True,yes,yes,dev
+discount-syn-0194,jev-9b ab_v2,discount,0.9655944108963013,True,no,no,dev
+discount-syn-0001,jev-9b ba_v2,discount,0.9202184081077576,True,no,no,dev
+discount-syn-0002,jev-9b ba_v2,discount,0.9998112320899963,True,no,no,dev
+discount-syn-0003,jev-9b ba_v2,discount,0.9999932050704956,True,no,no,dev
+discount-syn-0005,jev-9b ba_v2,discount,0.9999903440475464,True,no,no,dev
+discount-syn-0006,jev-9b ba_v2,discount,0.9921783208847046,True,yes,yes,dev
+discount-syn-0008,jev-9b ba_v2,discount,0.948907732963562,True,no,no,dev
+discount-syn-0012,jev-9b ba_v2,discount,0.9997751116752625,True,no,no,dev
+discount-syn-0016,jev-9b ba_v2,discount,0.9999902248382568,True,yes,yes,dev
+discount-syn-0019,jev-9b ba_v2,discount,0.9998337030410767,True,no,no,dev
+discount-syn-0024,jev-9b ba_v2,discount,0.997684121131897,True,no,no,dev
+discount-syn-0027,jev-9b ba_v2,discount,0.9718306660652161,True,no,no,dev
+discount-syn-0030,jev-9b ba_v2,discount,0.9991737008094788,True,no,no,dev
+discount-syn-0031,jev-9b ba_v2,discount,0.9999853372573853,True,yes,yes,dev
+discount-syn-0034,jev-9b ba_v2,discount,0.9998831748962402,True,yes,yes,dev
+discount-syn-0043,jev-9b ba_v2,discount,0.9991866946220398,True,no,no,dev
+discount-syn-0046,jev-9b ba_v2,discount,0.9998881816864014,True,no,no,dev
+discount-syn-0049,jev-9b ba_v2,discount,0.9985604882240295,True,no,no,dev
+discount-syn-0051,jev-9b ba_v2,discount,0.999925971031189,True,yes,yes,dev
+discount-syn-0052,jev-9b ba_v2,discount,0.9999866485595703,True,yes,yes,dev
+discount-syn-0067,jev-9b ba_v2,discount,0.9999674558639526,True,yes,yes,dev
+discount-syn-0071,jev-9b ba_v2,discount,0.9999858140945435,True,no,no,dev
+discount-syn-0075,jev-9b ba_v2,discount,0.9999494552612305,True,no,no,dev
+discount-syn-0083,jev-9b ba_v2,discount,0.9997733235359192,True,yes,yes,dev
+discount-syn-0085,jev-9b ba_v2,discount,0.7403894662857056,True,no,no,dev
+discount-syn-0088,jev-9b ba_v2,discount,0.9997715353965759,True,no,no,dev
+discount-syn-0091,jev-9b ba_v2,discount,0.9397444128990173,True,no,no,dev
+discount-syn-0092,jev-9b ba_v2,discount,0.9999294281005859,True,no,no,dev
+discount-syn-0094,jev-9b ba_v2,discount,0.9999816417694092,True,yes,yes,dev
+discount-syn-0098,jev-9b ba_v2,discount,0.9999774694442749,True,no,no,dev
+discount-syn-0108,jev-9b ba_v2,discount,0.7780634164810181,True,no,no,dev
+discount-syn-0109,jev-9b ba_v2,discount,0.9997751116752625,True,no,no,dev
+discount-syn-0116,jev-9b ba_v2,discount,0.9997988343238831,True,no,no,dev
+discount-syn-0120,jev-9b ba_v2,discount,0.9999613761901855,True,no,no,dev
+discount-syn-0139,jev-9b ba_v2,discount,0.9280068874359131,True,no,no,dev
+discount-syn-0141,jev-9b ba_v2,discount,0.999444305896759,True,no,no,dev
+discount-syn-0152,jev-9b ba_v2,discount,0.999971866607666,True,no,no,dev
+discount-syn-0153,jev-9b ba_v2,discount,0.9999837875366211,True,yes,yes,dev
+discount-syn-0159,jev-9b ba_v2,discount,0.639139711856842,True,no,no,dev
+discount-syn-0167,jev-9b ba_v2,discount,0.9999932050704956,True,yes,yes,dev
+discount-syn-0169,jev-9b ba_v2,discount,0.999871015548706,True,no,no,dev
+discount-syn-0170,jev-9b ba_v2,discount,0.9709481000900269,True,no,no,dev
+discount-syn-0173,jev-9b ba_v2,discount,0.9999518394470215,True,no,no,dev
+discount-syn-0174,jev-9b ba_v2,discount,0.9999696016311646,True,no,no,dev
+discount-syn-0181,jev-9b ba_v2,discount,0.9999794960021973,True,no,no,dev
+discount-syn-0183,jev-9b ba_v2,discount,0.9998283386230469,True,no,no,dev
+discount-syn-0185,jev-9b ba_v2,discount,0.9997101426124573,True,no,no,dev
+discount-syn-0189,jev-9b ba_v2,discount,0.9999852180480957,True,yes,yes,dev
+discount-syn-0190,jev-9b ba_v2,discount,0.9999680519104004,True,no,no,dev
+discount-syn-0193,jev-9b ba_v2,discount,0.996156632900238,True,yes,yes,dev
+discount-syn-0194,jev-9b ba_v2,discount,0.9661180377006531,True,no,no,dev
+discount-syn-0001,jev-9b both_v2,discount,0.9356934428215027,True,no,no,dev
+discount-syn-0002,jev-9b both_v2,discount,0.9998469650745392,True,no,no,dev
+discount-syn-0003,jev-9b both_v2,discount,0.9999934434890747,True,no,no,dev
+discount-syn-0005,jev-9b both_v2,discount,0.9999881982803345,True,no,no,dev
+discount-syn-0006,jev-9b both_v2,discount,0.9862287044525146,True,yes,yes,dev
+discount-syn-0008,jev-9b both_v2,discount,0.9500381052494049,True,no,no,dev
+discount-syn-0012,jev-9b both_v2,discount,0.9998375475406647,True,no,no,dev
+discount-syn-0016,jev-9b both_v2,discount,0.9999603629112244,True,yes,yes,dev
+discount-syn-0019,jev-9b both_v2,discount,0.9998600482940674,True,no,no,dev
+discount-syn-0024,jev-9b both_v2,discount,0.9984723627567291,True,no,no,dev
+discount-syn-0027,jev-9b both_v2,discount,0.9772107005119324,True,no,no,dev
+discount-syn-0030,jev-9b both_v2,discount,0.9993813633918762,True,no,no,dev
+discount-syn-0031,jev-9b both_v2,discount,0.9999217391014099,True,yes,yes,dev
+discount-syn-0034,jev-9b both_v2,discount,0.9997344315052032,True,yes,yes,dev
+discount-syn-0043,jev-9b both_v2,discount,0.999463677406311,True,no,no,dev
+discount-syn-0046,jev-9b both_v2,discount,0.9999250769615173,True,no,no,dev
+discount-syn-0049,jev-9b both_v2,discount,0.9987883269786835,True,no,no,dev
+discount-syn-0051,jev-9b both_v2,discount,0.9995563328266144,True,yes,yes,dev
+discount-syn-0052,jev-9b both_v2,discount,0.9999378323554993,True,yes,yes,dev
+discount-syn-0067,jev-9b both_v2,discount,0.9998341202735901,True,yes,yes,dev
+discount-syn-0071,jev-9b both_v2,discount,0.9999872446060181,True,no,no,dev
+discount-syn-0075,jev-9b both_v2,discount,0.9999621510505676,True,no,no,dev
+discount-syn-0083,jev-9b both_v2,discount,0.999262660741806,True,yes,yes,dev
+discount-syn-0085,jev-9b both_v2,discount,0.7772329449653625,True,no,no,dev
+discount-syn-0088,jev-9b both_v2,discount,0.9998137056827545,True,no,no,dev
+discount-syn-0091,jev-9b both_v2,discount,0.9414932727813721,True,no,no,dev
+discount-syn-0092,jev-9b both_v2,discount,0.999947726726532,True,no,no,dev
+discount-syn-0094,jev-9b both_v2,discount,0.9999387860298157,True,yes,yes,dev
+discount-syn-0098,jev-9b both_v2,discount,0.9999809265136719,True,no,no,dev
+discount-syn-0108,jev-9b both_v2,discount,0.8365674018859863,True,no,no,dev
+discount-syn-0109,jev-9b both_v2,discount,0.9998487532138824,True,no,no,dev
+discount-syn-0116,jev-9b both_v2,discount,0.9998398125171661,True,no,no,dev
+discount-syn-0120,jev-9b both_v2,discount,0.9999698996543884,True,no,no,dev
+discount-syn-0139,jev-9b both_v2,discount,0.939216285943985,True,no,no,dev
+discount-syn-0141,jev-9b both_v2,discount,0.9995166659355164,True,no,no,dev
+discount-syn-0152,jev-9b both_v2,discount,0.9999791979789734,True,no,no,dev
+discount-syn-0153,jev-9b both_v2,discount,0.9999231696128845,True,yes,yes,dev
+discount-syn-0159,jev-9b both_v2,discount,0.7072245478630066,True,no,no,dev
+discount-syn-0167,jev-9b both_v2,discount,0.9999672174453735,True,yes,yes,dev
+discount-syn-0169,jev-9b both_v2,discount,0.9999110102653503,True,no,no,dev
+discount-syn-0170,jev-9b both_v2,discount,0.96853306889534,True,no,no,dev
+discount-syn-0173,jev-9b both_v2,discount,0.9999661445617676,True,no,no,dev
+discount-syn-0174,jev-9b both_v2,discount,0.9999703168869019,True,no,no,dev
+discount-syn-0181,jev-9b both_v2,discount,0.9999839067459106,True,no,no,dev
+discount-syn-0183,jev-9b both_v2,discount,0.9998475909233093,True,no,no,dev
+discount-syn-0185,jev-9b both_v2,discount,0.9997895061969757,True,no,no,dev
+discount-syn-0189,jev-9b both_v2,discount,0.9998920261859894,True,yes,yes,dev
+discount-syn-0190,jev-9b both_v2,discount,0.9999759793281555,True,no,no,dev
+discount-syn-0193,jev-9b both_v2,discount,0.990974098443985,True,yes,yes,dev
+discount-syn-0194,jev-9b both_v2,discount,0.9658562242984772,True,no,no,dev
+discount-syn-0001,claude opus 5.5,discount,0.85,True,no,no,dev
+discount-syn-0002,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0003,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0005,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0006,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0008,claude opus 5.5,discount,0.88,True,no,no,dev
+discount-syn-0012,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0016,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0019,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0024,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0027,claude opus 5.5,discount,0.8,True,no,no,dev
+discount-syn-0030,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0031,claude opus 5.5,discount,0.99,True,yes,yes,dev
+discount-syn-0034,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0043,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0046,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0049,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0051,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0052,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0067,claude opus 5.5,discount,0.99,True,yes,yes,dev
+discount-syn-0071,claude opus 5.5,discount,0.98,True,no,no,dev
+discount-syn-0075,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0083,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0085,claude opus 5.5,discount,0.93,True,no,no,dev
+discount-syn-0088,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0091,claude opus 5.5,discount,0.95,True,no,no,dev
+discount-syn-0092,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0094,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0098,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0108,claude opus 5.5,discount,0.82,True,no,no,dev
+discount-syn-0109,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0116,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0120,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0139,claude opus 5.5,discount,0.88,True,no,no,dev
+discount-syn-0141,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0152,claude opus 5.5,discount,0.98,True,no,no,dev
+discount-syn-0153,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0159,claude opus 5.5,discount,0.93,True,no,no,dev
+discount-syn-0167,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0169,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0170,claude opus 5.5,discount,0.95,True,no,no,dev
+discount-syn-0173,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0174,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0181,claude opus 5.5,discount,0.98,True,no,no,dev
+discount-syn-0183,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0185,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0189,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0190,claude opus 5.5,discount,0.97,True,no,no,dev
+discount-syn-0193,claude opus 5.5,discount,0.97,True,yes,yes,dev
+discount-syn-0194,claude opus 5.5,discount,0.93,True,no,no,dev
+discount-syn-0001,gpt-6.3-astra,discount,0.999,True,no,no,dev
+discount-syn-0002,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0003,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0005,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0006,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0008,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0012,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0016,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0019,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0024,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0027,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0030,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0031,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0034,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0043,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0046,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0049,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0051,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0052,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0067,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0071,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0075,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0083,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0085,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0088,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0091,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0092,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0094,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0098,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0108,gpt-6.3-astra,discount,0.999,True,no,no,dev
+discount-syn-0109,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0116,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0120,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0139,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0141,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0152,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0153,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0159,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0167,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0169,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0170,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0173,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0174,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0181,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0183,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0185,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0189,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0190,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0193,gpt-6.3-astra,discount,1.0,True,yes,yes,dev
+discount-syn-0194,gpt-6.3-astra,discount,1.0,True,no,no,dev
+discount-syn-0001,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0002,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0003,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0005,gpt-6-luna,discount,1.0,True,no,no,dev
+discount-syn-0006,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0008,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0012,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0016,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0019,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0024,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0027,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0030,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0031,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0034,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0043,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0046,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0049,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0051,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0052,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0067,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0071,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0075,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0083,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0085,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0088,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0091,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0092,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0094,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0098,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0108,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0109,gpt-6-luna,discount,1.0,True,no,no,dev
+discount-syn-0116,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0120,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0139,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0141,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0152,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0153,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0159,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0167,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0169,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0170,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0173,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0174,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0181,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0183,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0185,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0189,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0190,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0193,gpt-6-luna,discount,1.0,True,yes,yes,dev
+discount-syn-0194,gpt-6-luna,discount,0.99,True,no,no,dev
+discount-syn-0001,gemini-4-carbon,discount,0.96,True,no,no,dev
+discount-syn-0002,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0003,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0005,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0006,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0008,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0012,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0016,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0019,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0024,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0027,gemini-4-carbon,discount,0.98,True,no,no,dev
+discount-syn-0030,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0031,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0034,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0043,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0046,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0049,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0051,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0052,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0067,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0071,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0075,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0083,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0085,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0088,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0091,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0092,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0094,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0098,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0108,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0109,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0116,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0120,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0139,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0141,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0152,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0153,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0159,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0167,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0169,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0170,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0173,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0174,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0181,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0183,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0185,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0189,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0190,gemini-4-carbon,discount,1.0,True,no,no,dev
+discount-syn-0193,gemini-4-carbon,discount,1.0,True,yes,yes,dev
+discount-syn-0194,gemini-4-carbon,discount,0.99,True,no,no,dev
+discount-syn-0001,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0002,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0003,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0005,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0006,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0008,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0012,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0016,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0019,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0024,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0027,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0030,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0031,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0034,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0043,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0046,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0049,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0051,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0052,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0067,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0071,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0075,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0083,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0085,gemini-3.5-flash-lite,discount,0.95,True,no,no,dev
+discount-syn-0088,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0091,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0092,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0094,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0098,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0108,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0109,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0116,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0120,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0139,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0141,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0152,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0153,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0159,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0167,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0169,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0170,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0173,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0174,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0181,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0183,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0185,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0189,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0190,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+discount-syn-0193,gemini-3.5-flash-lite,discount,1.0,True,yes,yes,dev
+discount-syn-0194,gemini-3.5-flash-lite,discount,1.0,True,no,no,dev
+pair-syn-0001,laya noul,duplicate,0.9921,True,yes,yes,dev
+pair-syn-0002,laya noul,duplicate,0.9932,True,yes,yes,dev
+pair-syn-0003,laya noul,duplicate,0.999,False,no,yes,dev
+pair-syn-0005,laya noul,duplicate,0.9967,False,no,yes,dev
+pair-syn-0006,laya noul,duplicate,0.9966,False,no,yes,dev
+pair-syn-0008,laya noul,duplicate,0.9997,True,yes,yes,dev
+pair-syn-0012,laya noul,duplicate,1.0,False,no,yes,dev
+pair-syn-0016,laya noul,duplicate,1.0,True,yes,yes,dev
+pair-syn-0019,laya noul,duplicate,1.0,True,yes,yes,dev
+pair-syn-0024,laya noul,duplicate,0.9892,False,no,yes,dev
+pair-syn-0027,laya noul,duplicate,0.9997,False,no,yes,dev
+pair-syn-0030,laya noul,duplicate,0.9997,False,no,yes,dev
+pair-syn-0031,laya noul,duplicate,0.9974,True,yes,yes,dev
+pair-syn-0034,laya noul,duplicate,1.0,False,no,yes,dev
+pair-syn-0043,laya noul,duplicate,1.0,True,yes,yes,dev
+pair-syn-0046,laya noul,duplicate,0.9895,False,no,yes,dev
+pair-syn-0049,laya noul,duplicate,0.9884,False,no,yes,dev
+pair-syn-0051,laya noul,duplicate,0.9978,True,yes,yes,dev
+pair-syn-0052,laya noul,duplicate,0.9623,False,no,yes,dev
+pair-syn-0067,laya noul,duplicate,1.0,False,no,yes,dev
+pair-syn-0071,laya noul,duplicate,0.9584,False,no,yes,dev
+pair-syn-0075,laya noul,duplicate,1.0,False,no,yes,dev
+pair-syn-0083,laya noul,duplicate,0.9979,False,no,yes,dev
+pair-syn-0085,laya noul,duplicate,0.9966,False,no,yes,dev
+pair-syn-0088,laya noul,duplicate,0.9995,True,yes,yes,dev
+pair-syn-0091,laya noul,duplicate,0.9995,True,yes,yes,dev
+pair-syn-0092,laya noul,duplicate,0.9999,True,yes,yes,dev
+pair-syn-0094,laya noul,duplicate,1.0,True,yes,yes,dev
+pair-syn-0098,laya noul,duplicate,1.0,False,no,yes,dev
+pair-syn-0108,laya noul,duplicate,0.9997,True,yes,yes,dev
+pair-syn-0109,laya noul,duplicate,0.9901,True,yes,yes,dev
+pair-syn-0116,laya noul,duplicate,0.9968,False,no,yes,dev
+pair-syn-0120,laya noul,duplicate,0.9995,True,yes,yes,dev
+pair-syn-0139,laya noul,duplicate,0.9992,True,yes,yes,dev
+pair-syn-0141,laya noul,duplicate,0.9964,True,yes,yes,dev
+pair-syn-0152,laya noul,duplicate,0.5516,False,yes,no,dev
+pair-syn-0153,laya noul,duplicate,0.9998,True,yes,yes,dev
+pair-syn-0159,laya noul,duplicate,0.9559,False,no,yes,dev
+pair-syn-0167,laya noul,duplicate,1.0,False,no,yes,dev
+pair-syn-0169,laya noul,duplicate,0.9011,False,no,yes,dev
+pair-syn-0170,laya noul,duplicate,0.9955,True,yes,yes,dev
+pair-syn-0173,laya noul,duplicate,0.9705,False,no,yes,dev
+pair-syn-0174,laya noul,duplicate,0.9993,True,yes,yes,dev
+pair-syn-0181,laya noul,duplicate,1.0,True,yes,yes,dev
+pair-syn-0183,laya noul,duplicate,0.9997,False,no,yes,dev
+pair-syn-0185,laya noul,duplicate,0.9997,True,yes,yes,dev
+pair-syn-0189,laya noul,duplicate,0.9934,True,yes,yes,dev
+pair-syn-0190,laya noul,duplicate,0.8673,True,yes,yes,dev
+pair-syn-0193,laya noul,duplicate,0.9957,True,yes,yes,dev
+pair-syn-0194,laya noul,duplicate,0.9997,False,no,yes,dev
+pair-syn-0001,laya ab,duplicate,0.8199,True,yes,yes,dev
+pair-syn-0002,laya ab,duplicate,0.8991,True,yes,yes,dev
+pair-syn-0003,laya ab,duplicate,0.9429,False,no,yes,dev
+pair-syn-0005,laya ab,duplicate,0.8245,False,no,yes,dev
+pair-syn-0006,laya ab,duplicate,0.848,False,no,yes,dev
+pair-syn-0008,laya ab,duplicate,0.7372,True,yes,yes,dev
+pair-syn-0012,laya ab,duplicate,0.7122,False,no,yes,dev
+pair-syn-0016,laya ab,duplicate,0.9662,True,yes,yes,dev
+pair-syn-0019,laya ab,duplicate,0.9868,True,yes,yes,dev
+pair-syn-0024,laya ab,duplicate,0.9086,False,no,yes,dev
+pair-syn-0027,laya ab,duplicate,0.7931,False,no,yes,dev
+pair-syn-0030,laya ab,duplicate,0.7311,False,no,yes,dev
+pair-syn-0031,laya ab,duplicate,0.538,False,yes,no,dev
+pair-syn-0034,laya ab,duplicate,0.9404,False,no,yes,dev
+pair-syn-0043,laya ab,duplicate,0.9727,True,yes,yes,dev
+pair-syn-0046,laya ab,duplicate,0.9073,False,no,yes,dev
+pair-syn-0049,laya ab,duplicate,0.637,False,no,yes,dev
+pair-syn-0051,laya ab,duplicate,0.8256,True,yes,yes,dev
+pair-syn-0052,laya ab,duplicate,0.9425,False,no,yes,dev
+pair-syn-0067,laya ab,duplicate,0.908,False,no,yes,dev
+pair-syn-0071,laya ab,duplicate,0.9724,True,no,no,dev
+pair-syn-0075,laya ab,duplicate,1.0,False,no,yes,dev
+pair-syn-0083,laya ab,duplicate,0.9543,False,no,yes,dev
+pair-syn-0085,laya ab,duplicate,0.848,False,no,yes,dev
+pair-syn-0088,laya ab,duplicate,0.9764,True,yes,yes,dev
+pair-syn-0091,laya ab,duplicate,0.8318,False,yes,no,dev
+pair-syn-0092,laya ab,duplicate,0.5234,True,yes,yes,dev
+pair-syn-0094,laya ab,duplicate,0.8056,True,yes,yes,dev
+pair-syn-0098,laya ab,duplicate,0.9928,False,no,yes,dev
+pair-syn-0108,laya ab,duplicate,0.7635,True,yes,yes,dev
+pair-syn-0109,laya ab,duplicate,0.884,True,yes,yes,dev
+pair-syn-0116,laya ab,duplicate,0.8977,False,no,yes,dev
+pair-syn-0120,laya ab,duplicate,0.9349,True,yes,yes,dev
+pair-syn-0139,laya ab,duplicate,0.9519,True,yes,yes,dev
+pair-syn-0141,laya ab,duplicate,0.7982,True,yes,yes,dev
+pair-syn-0152,laya ab,duplicate,0.8081,True,yes,yes,dev
+pair-syn-0153,laya ab,duplicate,0.8888,True,yes,yes,dev
+pair-syn-0159,laya ab,duplicate,0.5195,True,no,no,dev
+pair-syn-0167,laya ab,duplicate,0.9992,False,no,yes,dev
+pair-syn-0169,laya ab,duplicate,0.7718,False,no,yes,dev
+pair-syn-0170,laya ab,duplicate,0.8311,True,yes,yes,dev
+pair-syn-0173,laya ab,duplicate,0.9662,False,no,yes,dev
+pair-syn-0174,laya ab,duplicate,0.9305,True,yes,yes,dev
+pair-syn-0181,laya ab,duplicate,0.7174,True,yes,yes,dev
+pair-syn-0183,laya ab,duplicate,0.959,False,no,yes,dev
+pair-syn-0185,laya ab,duplicate,0.8741,True,yes,yes,dev
+pair-syn-0189,laya ab,duplicate,0.8355,True,yes,yes,dev
+pair-syn-0190,laya ab,duplicate,0.9294,True,yes,yes,dev
+pair-syn-0193,laya ab,duplicate,0.7982,True,yes,yes,dev
+pair-syn-0194,laya ab,duplicate,0.9641,False,no,yes,dev
+pair-syn-0001,laya ba,duplicate,0.728,True,yes,yes,dev
+pair-syn-0002,laya ba,duplicate,0.8652,True,yes,yes,dev
+pair-syn-0003,laya ba,duplicate,0.7432,False,no,yes,dev
+pair-syn-0005,laya ba,duplicate,0.8081,False,no,yes,dev
+pair-syn-0006,laya ba,duplicate,0.6758,False,no,yes,dev
+pair-syn-0008,laya ba,duplicate,0.966,True,yes,yes,dev
+pair-syn-0012,laya ba,duplicate,0.7746,False,no,yes,dev
+pair-syn-0016,laya ba,duplicate,0.7033,True,yes,yes,dev
+pair-syn-0019,laya ba,duplicate,0.6406,True,yes,yes,dev
+pair-syn-0024,laya ba,duplicate,0.7461,False,no,yes,dev
+pair-syn-0027,laya ba,duplicate,0.7249,False,no,yes,dev
+pair-syn-0030,laya ba,duplicate,0.9439,False,no,yes,dev
+pair-syn-0031,laya ba,duplicate,0.869,True,yes,yes,dev
+pair-syn-0034,laya ba,duplicate,0.5983,True,no,no,dev
+pair-syn-0043,laya ba,duplicate,0.5775,False,yes,no,dev
+pair-syn-0046,laya ba,duplicate,0.7491,False,no,yes,dev
+pair-syn-0049,laya ba,duplicate,0.7931,False,no,yes,dev
+pair-syn-0051,laya ba,duplicate,0.8775,True,yes,yes,dev
+pair-syn-0052,laya ba,duplicate,0.7635,False,no,yes,dev
+pair-syn-0067,laya ba,duplicate,0.8903,False,no,yes,dev
+pair-syn-0071,laya ba,duplicate,0.5156,True,no,no,dev
+pair-syn-0075,laya ba,duplicate,0.752,False,no,yes,dev
+pair-syn-0083,laya ba,duplicate,0.8199,False,no,yes,dev
+pair-syn-0085,laya ba,duplicate,0.6758,False,no,yes,dev
+pair-syn-0088,laya ba,duplicate,0.9563,True,yes,yes,dev
+pair-syn-0091,laya ba,duplicate,0.539,False,yes,no,dev
+pair-syn-0092,laya ba,duplicate,0.5,True,yes,yes,dev
+pair-syn-0094,laya ba,duplicate,0.5622,False,yes,no,dev
+pair-syn-0098,laya ba,duplicate,0.8732,False,no,yes,dev
+pair-syn-0108,laya ba,duplicate,0.8856,True,yes,yes,dev
+pair-syn-0109,laya ba,duplicate,0.8056,True,yes,yes,dev
+pair-syn-0116,laya ba,duplicate,0.5889,False,no,yes,dev
+pair-syn-0120,laya ba,duplicate,0.7122,True,yes,yes,dev
+pair-syn-0139,laya ba,duplicate,0.7341,True,yes,yes,dev
+pair-syn-0141,laya ba,duplicate,0.8459,True,yes,yes,dev
+pair-syn-0152,laya ba,duplicate,0.6442,True,yes,yes,dev
+pair-syn-0153,laya ba,duplicate,0.9098,True,yes,yes,dev
+pair-syn-0159,laya ba,duplicate,0.6549,False,no,yes,dev
+pair-syn-0167,laya ba,duplicate,0.9086,False,no,yes,dev
+pair-syn-0169,laya ba,duplicate,0.8355,False,no,yes,dev
+pair-syn-0170,laya ba,duplicate,0.6826,True,yes,yes,dev
+pair-syn-0173,laya ba,duplicate,0.709,False,no,yes,dev
+pair-syn-0174,laya ba,duplicate,0.5,True,yes,yes,dev
+pair-syn-0181,laya ba,duplicate,0.9305,True,yes,yes,dev
+pair-syn-0183,laya ba,duplicate,0.6352,False,no,yes,dev
+pair-syn-0185,laya ba,duplicate,0.6298,True,yes,yes,dev
+pair-syn-0189,laya ba,duplicate,0.5737,False,yes,no,dev
+pair-syn-0190,laya ba,duplicate,0.7311,True,yes,yes,dev
+pair-syn-0193,laya ba,duplicate,0.8449,True,yes,yes,dev
+pair-syn-0194,laya ba,duplicate,0.9706,False,no,yes,dev
+pair-syn-0001,laya both,duplicate,0.7739499999999999,True,yes,yes,dev
+pair-syn-0002,laya both,duplicate,0.88215,True,yes,yes,dev
+pair-syn-0003,laya both,duplicate,0.84305,False,no,yes,dev
+pair-syn-0005,laya both,duplicate,0.8163,False,no,yes,dev
+pair-syn-0006,laya both,duplicate,0.7619,False,no,yes,dev
+pair-syn-0008,laya both,duplicate,0.8515999999999999,True,yes,yes,dev
+pair-syn-0012,laya both,duplicate,0.7434000000000001,False,no,yes,dev
+pair-syn-0016,laya both,duplicate,0.83475,True,yes,yes,dev
+pair-syn-0019,laya both,duplicate,0.8137,True,yes,yes,dev
+pair-syn-0024,laya both,duplicate,0.82735,False,no,yes,dev
+pair-syn-0027,laya both,duplicate,0.759,False,no,yes,dev
+pair-syn-0030,laya both,duplicate,0.8374999999999999,False,no,yes,dev
+pair-syn-0031,laya both,duplicate,0.6655,True,yes,yes,dev
+pair-syn-0034,laya both,duplicate,0.67105,False,no,yes,dev
+pair-syn-0043,laya both,duplicate,0.6976,True,yes,yes,dev
+pair-syn-0046,laya both,duplicate,0.8282,False,no,yes,dev
+pair-syn-0049,laya both,duplicate,0.71505,False,no,yes,dev
+pair-syn-0051,laya both,duplicate,0.85155,True,yes,yes,dev
+pair-syn-0052,laya both,duplicate,0.853,False,no,yes,dev
+pair-syn-0067,laya both,duplicate,0.89915,False,no,yes,dev
+pair-syn-0071,laya both,duplicate,0.744,True,no,no,dev
+pair-syn-0075,laya both,duplicate,0.876,False,no,yes,dev
+pair-syn-0083,laya both,duplicate,0.8871,False,no,yes,dev
+pair-syn-0085,laya both,duplicate,0.7619,False,no,yes,dev
+pair-syn-0088,laya both,duplicate,0.96635,True,yes,yes,dev
+pair-syn-0091,laya both,duplicate,0.6854,False,yes,no,dev
+pair-syn-0092,laya both,duplicate,0.5117,True,yes,yes,dev
+pair-syn-0094,laya both,duplicate,0.6217,True,yes,yes,dev
+pair-syn-0098,laya both,duplicate,0.933,False,no,yes,dev
+pair-syn-0108,laya both,duplicate,0.82455,True,yes,yes,dev
+pair-syn-0109,laya both,duplicate,0.8448,True,yes,yes,dev
+pair-syn-0116,laya both,duplicate,0.7433000000000001,False,no,yes,dev
+pair-syn-0120,laya both,duplicate,0.82355,True,yes,yes,dev
+pair-syn-0139,laya both,duplicate,0.843,True,yes,yes,dev
+pair-syn-0141,laya both,duplicate,0.82205,True,yes,yes,dev
+pair-syn-0152,laya both,duplicate,0.7261500000000001,True,yes,yes,dev
+pair-syn-0153,laya both,duplicate,0.8993,True,yes,yes,dev
+pair-syn-0159,laya both,duplicate,0.5677,False,no,yes,dev
+pair-syn-0167,laya both,duplicate,0.9539,False,no,yes,dev
+pair-syn-0169,laya both,duplicate,0.80365,False,no,yes,dev
+pair-syn-0170,laya both,duplicate,0.75685,True,yes,yes,dev
+pair-syn-0173,laya both,duplicate,0.8375999999999999,False,no,yes,dev
+pair-syn-0174,laya both,duplicate,0.7152499999999999,True,yes,yes,dev
+pair-syn-0181,laya both,duplicate,0.82395,True,yes,yes,dev
+pair-syn-0183,laya both,duplicate,0.7970999999999999,False,no,yes,dev
+pair-syn-0185,laya both,duplicate,0.75195,True,yes,yes,dev
+pair-syn-0189,laya both,duplicate,0.6309,True,yes,yes,dev
+pair-syn-0190,laya both,duplicate,0.8302499999999999,True,yes,yes,dev
+pair-syn-0193,laya both,duplicate,0.82155,True,yes,yes,dev
+pair-syn-0194,laya both,duplicate,0.9673499999999999,False,no,yes,dev
+pair-syn-0001,laya noul_v2,duplicate,0.9914,True,yes,yes,dev
+pair-syn-0002,laya noul_v2,duplicate,0.9903,True,yes,yes,dev
+pair-syn-0003,laya noul_v2,duplicate,0.9989,False,no,yes,dev
+pair-syn-0005,laya noul_v2,duplicate,0.9912,False,no,yes,dev
+pair-syn-0006,laya noul_v2,duplicate,0.9882,False,no,yes,dev
+pair-syn-0008,laya noul_v2,duplicate,0.9995,True,yes,yes,dev
+pair-syn-0012,laya noul_v2,duplicate,0.9997,False,no,yes,dev
+pair-syn-0016,laya noul_v2,duplicate,0.9998,True,yes,yes,dev
+pair-syn-0019,laya noul_v2,duplicate,1.0,True,yes,yes,dev
+pair-syn-0024,laya noul_v2,duplicate,0.9976,False,no,yes,dev
+pair-syn-0027,laya noul_v2,duplicate,0.9985,False,no,yes,dev
+pair-syn-0030,laya noul_v2,duplicate,0.9973,False,no,yes,dev
+pair-syn-0031,laya noul_v2,duplicate,0.9827,True,yes,yes,dev
+pair-syn-0034,laya noul_v2,duplicate,1.0,False,no,yes,dev
+pair-syn-0043,laya noul_v2,duplicate,1.0,True,yes,yes,dev
+pair-syn-0046,laya noul_v2,duplicate,0.9875,False,no,yes,dev
+pair-syn-0049,laya noul_v2,duplicate,0.9872,False,no,yes,dev
+pair-syn-0051,laya noul_v2,duplicate,0.9991,True,yes,yes,dev
+pair-syn-0052,laya noul_v2,duplicate,0.9877,False,no,yes,dev
+pair-syn-0067,laya noul_v2,duplicate,0.9995,False,no,yes,dev
+pair-syn-0071,laya noul_v2,duplicate,0.9801,False,no,yes,dev
+pair-syn-0075,laya noul_v2,duplicate,1.0,False,no,yes,dev
+pair-syn-0083,laya noul_v2,duplicate,0.9983,False,no,yes,dev
+pair-syn-0085,laya noul_v2,duplicate,0.9882,False,no,yes,dev
+pair-syn-0088,laya noul_v2,duplicate,0.9977,True,yes,yes,dev
+pair-syn-0091,laya noul_v2,duplicate,0.995,True,yes,yes,dev
+pair-syn-0092,laya noul_v2,duplicate,0.9986,True,yes,yes,dev
+pair-syn-0094,laya noul_v2,duplicate,0.9986,True,yes,yes,dev
+pair-syn-0098,laya noul_v2,duplicate,1.0,False,no,yes,dev
+pair-syn-0108,laya noul_v2,duplicate,0.9996,True,yes,yes,dev
+pair-syn-0109,laya noul_v2,duplicate,0.9863,True,yes,yes,dev
+pair-syn-0116,laya noul_v2,duplicate,0.9861,False,no,yes,dev
+pair-syn-0120,laya noul_v2,duplicate,0.9989,True,yes,yes,dev
+pair-syn-0139,laya noul_v2,duplicate,0.9998,True,yes,yes,dev
+pair-syn-0141,laya noul_v2,duplicate,0.994,True,yes,yes,dev
+pair-syn-0152,laya noul_v2,duplicate,0.9775,True,yes,yes,dev
+pair-syn-0153,laya noul_v2,duplicate,0.9996,True,yes,yes,dev
+pair-syn-0159,laya noul_v2,duplicate,0.987,False,no,yes,dev
+pair-syn-0167,laya noul_v2,duplicate,1.0,False,no,yes,dev
+pair-syn-0169,laya noul_v2,duplicate,0.985,False,no,yes,dev
+pair-syn-0170,laya noul_v2,duplicate,0.9936,True,yes,yes,dev
+pair-syn-0173,laya noul_v2,duplicate,0.9939,False,no,yes,dev
+pair-syn-0174,laya noul_v2,duplicate,0.9999,True,yes,yes,dev
+pair-syn-0181,laya noul_v2,duplicate,0.9999,True,yes,yes,dev
+pair-syn-0183,laya noul_v2,duplicate,0.9958,False,no,yes,dev
+pair-syn-0185,laya noul_v2,duplicate,0.9987,True,yes,yes,dev
+pair-syn-0189,laya noul_v2,duplicate,0.9889,True,yes,yes,dev
+pair-syn-0190,laya noul_v2,duplicate,0.9896,True,yes,yes,dev
+pair-syn-0193,laya noul_v2,duplicate,0.9955,True,yes,yes,dev
+pair-syn-0194,laya noul_v2,duplicate,0.999,False,no,yes,dev
+pair-syn-0001,laya ab_v2,duplicate,0.6406,True,yes,yes,dev
+pair-syn-0002,laya ab_v2,duplicate,0.6826,True,yes,yes,dev
+pair-syn-0003,laya ab_v2,duplicate,0.5775,False,no,yes,dev
+pair-syn-0005,laya ab_v2,duplicate,0.6893,True,no,no,dev
+pair-syn-0006,laya ab_v2,duplicate,0.5467,False,no,yes,dev
+pair-syn-0008,laya ab_v2,duplicate,0.7827,False,yes,no,dev
+pair-syn-0012,laya ab_v2,duplicate,0.6926,False,no,yes,dev
+pair-syn-0016,laya ab_v2,duplicate,0.6689,True,yes,yes,dev
+pair-syn-0019,laya ab_v2,duplicate,0.7905,True,yes,yes,dev
+pair-syn-0024,laya ab_v2,duplicate,0.6654,False,no,yes,dev
+pair-syn-0027,laya ab_v2,duplicate,0.728,False,no,yes,dev
+pair-syn-0030,laya ab_v2,duplicate,0.7372,True,no,no,dev
+pair-syn-0031,laya ab_v2,duplicate,0.6002,False,yes,no,dev
+pair-syn-0034,laya ab_v2,duplicate,0.7249,False,no,yes,dev
+pair-syn-0043,laya ab_v2,duplicate,0.7691,True,yes,yes,dev
+pair-syn-0046,laya ab_v2,duplicate,0.5889,False,no,yes,dev
+pair-syn-0049,laya ab_v2,duplicate,0.5737,True,no,no,dev
+pair-syn-0051,laya ab_v2,duplicate,0.6002,False,yes,no,dev
+pair-syn-0052,laya ab_v2,duplicate,0.6792,False,no,yes,dev
+pair-syn-0067,laya ab_v2,duplicate,0.5078,False,no,yes,dev
+pair-syn-0071,laya ab_v2,duplicate,0.566,True,no,no,dev
+pair-syn-0075,laya ab_v2,duplicate,0.7402,False,no,yes,dev
+pair-syn-0083,laya ab_v2,duplicate,0.5889,False,no,yes,dev
+pair-syn-0085,laya ab_v2,duplicate,0.5467,False,no,yes,dev
+pair-syn-0088,laya ab_v2,duplicate,0.637,True,yes,yes,dev
+pair-syn-0091,laya ab_v2,duplicate,0.6225,True,yes,yes,dev
+pair-syn-0092,laya ab_v2,duplicate,0.5467,False,yes,no,dev
+pair-syn-0094,laya ab_v2,duplicate,0.6893,True,yes,yes,dev
+pair-syn-0098,laya ab_v2,duplicate,0.7154,False,no,yes,dev
+pair-syn-0108,laya ab_v2,duplicate,0.6792,False,yes,no,dev
+pair-syn-0109,laya ab_v2,duplicate,0.5737,True,yes,yes,dev
+pair-syn-0116,laya ab_v2,duplicate,0.6442,False,no,yes,dev
+pair-syn-0120,laya ab_v2,duplicate,0.7217,True,yes,yes,dev
+pair-syn-0139,laya ab_v2,duplicate,0.728,True,yes,yes,dev
+pair-syn-0141,laya ab_v2,duplicate,0.5078,False,yes,no,dev
+pair-syn-0152,laya ab_v2,duplicate,0.5927,True,yes,yes,dev
+pair-syn-0153,laya ab_v2,duplicate,0.637,False,yes,no,dev
+pair-syn-0159,laya ab_v2,duplicate,0.5927,False,no,yes,dev
+pair-syn-0167,laya ab_v2,duplicate,0.5699,True,no,no,dev
+pair-syn-0169,laya ab_v2,duplicate,0.6039,False,no,yes,dev
+pair-syn-0170,laya ab_v2,duplicate,0.7905,True,yes,yes,dev
+pair-syn-0173,laya ab_v2,duplicate,0.7249,False,no,yes,dev
+pair-syn-0174,laya ab_v2,duplicate,0.8007,True,yes,yes,dev
+pair-syn-0181,laya ab_v2,duplicate,0.5117,True,yes,yes,dev
+pair-syn-0183,laya ab_v2,duplicate,0.8245,False,no,yes,dev
+pair-syn-0185,laya ab_v2,duplicate,0.539,True,yes,yes,dev
+pair-syn-0189,laya ab_v2,duplicate,0.6478,True,yes,yes,dev
+pair-syn-0190,laya ab_v2,duplicate,0.6002,True,yes,yes,dev
+pair-syn-0193,laya ab_v2,duplicate,0.5737,True,yes,yes,dev
+pair-syn-0194,laya ab_v2,duplicate,0.5312,True,no,no,dev
+pair-syn-0001,laya ba_v2,duplicate,0.5234,True,yes,yes,dev
+pair-syn-0002,laya ba_v2,duplicate,0.6225,True,yes,yes,dev
+pair-syn-0003,laya ba_v2,duplicate,0.5078,False,no,yes,dev
+pair-syn-0005,laya ba_v2,duplicate,0.8056,False,no,yes,dev
+pair-syn-0006,laya ba_v2,duplicate,0.5078,True,no,no,dev
+pair-syn-0008,laya ba_v2,duplicate,0.6723,True,yes,yes,dev
+pair-syn-0012,laya ba_v2,duplicate,0.5117,True,no,no,dev
+pair-syn-0016,laya ba_v2,duplicate,0.6334,True,yes,yes,dev
+pair-syn-0019,laya ba_v2,duplicate,0.5234,True,yes,yes,dev
+pair-syn-0024,laya ba_v2,duplicate,0.6114,False,no,yes,dev
+pair-syn-0027,laya ba_v2,duplicate,0.5312,True,no,no,dev
+pair-syn-0030,laya ba_v2,duplicate,0.897,False,no,yes,dev
+pair-syn-0031,laya ba_v2,duplicate,0.8449,True,yes,yes,dev
+pair-syn-0034,laya ba_v2,duplicate,0.6859,True,no,no,dev
+pair-syn-0043,laya ba_v2,duplicate,0.5156,False,yes,no,dev
+pair-syn-0046,laya ba_v2,duplicate,0.6225,False,no,yes,dev
+pair-syn-0049,laya ba_v2,duplicate,0.78,False,no,yes,dev
+pair-syn-0051,laya ba_v2,duplicate,0.5851,True,yes,yes,dev
+pair-syn-0052,laya ba_v2,duplicate,0.7025,False,no,yes,dev
+pair-syn-0067,laya ba_v2,duplicate,0.5775,False,no,yes,dev
+pair-syn-0071,laya ba_v2,duplicate,0.8245,False,no,yes,dev
+pair-syn-0075,laya ba_v2,duplicate,0.5078,True,no,no,dev
+pair-syn-0083,laya ba_v2,duplicate,0.6225,True,no,no,dev
+pair-syn-0085,laya ba_v2,duplicate,0.5078,True,no,no,dev
+pair-syn-0088,laya ba_v2,duplicate,0.7122,True,yes,yes,dev
+pair-syn-0091,laya ba_v2,duplicate,0.5,True,yes,yes,dev
+pair-syn-0092,laya ba_v2,duplicate,0.5078,True,yes,yes,dev
+pair-syn-0094,laya ba_v2,duplicate,0.6619,False,yes,no,dev
+pair-syn-0098,laya ba_v2,duplicate,0.539,True,no,no,dev
+pair-syn-0108,laya ba_v2,duplicate,0.5156,True,yes,yes,dev
+pair-syn-0109,laya ba_v2,duplicate,0.5851,True,yes,yes,dev
+pair-syn-0116,laya ba_v2,duplicate,0.5467,False,no,yes,dev
+pair-syn-0120,laya ba_v2,duplicate,0.539,True,yes,yes,dev
+pair-syn-0139,laya ba_v2,duplicate,0.5545,True,yes,yes,dev
+pair-syn-0141,laya ba_v2,duplicate,0.709,True,yes,yes,dev
+pair-syn-0152,laya ba_v2,duplicate,0.5851,True,yes,yes,dev
+pair-syn-0153,laya ba_v2,duplicate,0.5078,False,yes,no,dev
+pair-syn-0159,laya ba_v2,duplicate,0.5851,False,no,yes,dev
+pair-syn-0167,laya ba_v2,duplicate,0.5039,False,no,yes,dev
+pair-syn-0169,laya ba_v2,duplicate,0.637,False,no,yes,dev
+pair-syn-0170,laya ba_v2,duplicate,0.6654,True,yes,yes,dev
+pair-syn-0173,laya ba_v2,duplicate,0.7341,False,no,yes,dev
+pair-syn-0174,laya ba_v2,duplicate,0.6039,True,yes,yes,dev
+pair-syn-0181,laya ba_v2,duplicate,0.9105,True,yes,yes,dev
+pair-syn-0183,laya ba_v2,duplicate,0.7491,True,no,no,dev
+pair-syn-0185,laya ba_v2,duplicate,0.5467,False,yes,no,dev
+pair-syn-0189,laya ba_v2,duplicate,0.6689,True,yes,yes,dev
+pair-syn-0190,laya ba_v2,duplicate,0.6225,True,yes,yes,dev
+pair-syn-0193,laya ba_v2,duplicate,0.5851,True,yes,yes,dev
+pair-syn-0194,laya ba_v2,duplicate,0.7982,False,no,yes,dev
+pair-syn-0001,laya both_v2,duplicate,0.582,True,yes,yes,dev
+pair-syn-0002,laya both_v2,duplicate,0.65255,True,yes,yes,dev
+pair-syn-0003,laya both_v2,duplicate,0.5426500000000001,False,no,yes,dev
+pair-syn-0005,laya both_v2,duplicate,0.5581499999999999,False,no,yes,dev
+pair-syn-0006,laya both_v2,duplicate,0.51945,False,no,yes,dev
+pair-syn-0008,laya both_v2,duplicate,0.5551999999999999,False,yes,no,dev
+pair-syn-0012,laya both_v2,duplicate,0.59045,False,no,yes,dev
+pair-syn-0016,laya both_v2,duplicate,0.65115,True,yes,yes,dev
+pair-syn-0019,laya both_v2,duplicate,0.6569499999999999,True,yes,yes,dev
+pair-syn-0024,laya both_v2,duplicate,0.6384000000000001,False,no,yes,dev
+pair-syn-0027,laya both_v2,duplicate,0.5984,False,no,yes,dev
+pair-syn-0030,laya both_v2,duplicate,0.5799,False,no,yes,dev
+pair-syn-0031,laya both_v2,duplicate,0.62235,True,yes,yes,dev
+pair-syn-0034,laya both_v2,duplicate,0.5195,False,no,yes,dev
+pair-syn-0043,laya both_v2,duplicate,0.62675,True,yes,yes,dev
+pair-syn-0046,laya both_v2,duplicate,0.6057,False,no,yes,dev
+pair-syn-0049,laya both_v2,duplicate,0.6031500000000001,False,no,yes,dev
+pair-syn-0051,laya both_v2,duplicate,0.50755,False,yes,no,dev
+pair-syn-0052,laya both_v2,duplicate,0.69085,False,no,yes,dev
+pair-syn-0067,laya both_v2,duplicate,0.5426500000000001,False,no,yes,dev
+pair-syn-0071,laya both_v2,duplicate,0.62925,False,no,yes,dev
+pair-syn-0075,laya both_v2,duplicate,0.6162,False,no,yes,dev
+pair-syn-0083,laya both_v2,duplicate,0.5168,True,no,no,dev
+pair-syn-0085,laya both_v2,duplicate,0.51945,False,no,yes,dev
+pair-syn-0088,laya both_v2,duplicate,0.6746000000000001,True,yes,yes,dev
+pair-syn-0091,laya both_v2,duplicate,0.56125,True,yes,yes,dev
+pair-syn-0092,laya both_v2,duplicate,0.51945,False,yes,no,dev
+pair-syn-0094,laya both_v2,duplicate,0.5137,True,yes,yes,dev
+pair-syn-0098,laya both_v2,duplicate,0.5882000000000001,False,no,yes,dev
+pair-syn-0108,laya both_v2,duplicate,0.5818,False,yes,no,dev
+pair-syn-0109,laya both_v2,duplicate,0.5793999999999999,True,yes,yes,dev
+pair-syn-0116,laya both_v2,duplicate,0.59545,False,no,yes,dev
+pair-syn-0120,laya both_v2,duplicate,0.63035,True,yes,yes,dev
+pair-syn-0139,laya both_v2,duplicate,0.64125,True,yes,yes,dev
+pair-syn-0141,laya both_v2,duplicate,0.6006,True,yes,yes,dev
+pair-syn-0152,laya both_v2,duplicate,0.5889,True,yes,yes,dev
+pair-syn-0153,laya both_v2,duplicate,0.5724,False,yes,no,dev
+pair-syn-0159,laya both_v2,duplicate,0.5889,False,no,yes,dev
+pair-syn-0167,laya both_v2,duplicate,0.5329999999999999,True,no,no,dev
+pair-syn-0169,laya both_v2,duplicate,0.62045,False,no,yes,dev
+pair-syn-0170,laya both_v2,duplicate,0.72795,True,yes,yes,dev
+pair-syn-0173,laya both_v2,duplicate,0.7295,False,no,yes,dev
+pair-syn-0174,laya both_v2,duplicate,0.7022999999999999,True,yes,yes,dev
+pair-syn-0181,laya both_v2,duplicate,0.7111000000000001,True,yes,yes,dev
+pair-syn-0183,laya both_v2,duplicate,0.5377000000000001,False,no,yes,dev
+pair-syn-0185,laya both_v2,duplicate,0.50385,False,yes,no,dev
+pair-syn-0189,laya both_v2,duplicate,0.65835,True,yes,yes,dev
+pair-syn-0190,laya both_v2,duplicate,0.6113500000000001,True,yes,yes,dev
+pair-syn-0193,laya both_v2,duplicate,0.5793999999999999,True,yes,yes,dev
+pair-syn-0194,laya both_v2,duplicate,0.6335,False,no,yes,dev
+pair-syn-0001,jev-9b noul_v2,duplicate,0.9337331056594849,True,yes,yes,dev
+pair-syn-0002,jev-9b noul_v2,duplicate,0.9999603033065796,True,yes,yes,dev
+pair-syn-0003,jev-9b noul_v2,duplicate,0.9981355833588168,True,no,no,dev
+pair-syn-0005,jev-9b noul_v2,duplicate,0.9964036934543401,True,no,no,dev
+pair-syn-0006,jev-9b noul_v2,duplicate,0.967664260417223,True,no,no,dev
+pair-syn-0008,jev-9b noul_v2,duplicate,0.9199275970458984,True,yes,yes,dev
+pair-syn-0012,jev-9b noul_v2,duplicate,0.9820639006793499,True,no,no,dev
+pair-syn-0016,jev-9b noul_v2,duplicate,0.9999762773513794,True,yes,yes,dev
+pair-syn-0019,jev-9b noul_v2,duplicate,0.9959906935691833,True,yes,yes,dev
+pair-syn-0024,jev-9b noul_v2,duplicate,0.9862879505380988,True,no,no,dev
+pair-syn-0027,jev-9b noul_v2,duplicate,0.9888614704832435,True,no,no,dev
+pair-syn-0030,jev-9b noul_v2,duplicate,0.998910351539962,True,no,no,dev
+pair-syn-0031,jev-9b noul_v2,duplicate,0.9483171701431274,True,yes,yes,dev
+pair-syn-0034,jev-9b noul_v2,duplicate,0.9853623788803816,True,no,no,dev
+pair-syn-0043,jev-9b noul_v2,duplicate,0.9586486220359802,True,yes,yes,dev
+pair-syn-0046,jev-9b noul_v2,duplicate,0.9937374610453844,True,no,no,dev
+pair-syn-0049,jev-9b noul_v2,duplicate,0.9954955903813243,True,no,no,dev
+pair-syn-0051,jev-9b noul_v2,duplicate,0.9319012761116028,True,yes,yes,dev
+pair-syn-0052,jev-9b noul_v2,duplicate,0.9893650291487575,True,no,no,dev
+pair-syn-0067,jev-9b noul_v2,duplicate,0.9934649160131812,True,no,no,dev
+pair-syn-0071,jev-9b noul_v2,duplicate,0.9995228023035452,True,no,no,dev
+pair-syn-0075,jev-9b noul_v2,duplicate,0.9992143464041874,True,no,no,dev
+pair-syn-0083,jev-9b noul_v2,duplicate,0.9976998306810856,True,no,no,dev
+pair-syn-0085,jev-9b noul_v2,duplicate,0.967664260417223,True,no,no,dev
+pair-syn-0088,jev-9b noul_v2,duplicate,0.9999920129776001,True,yes,yes,dev
+pair-syn-0091,jev-9b noul_v2,duplicate,0.9998358488082886,True,yes,yes,dev
+pair-syn-0092,jev-9b noul_v2,duplicate,0.981004536151886,True,yes,yes,dev
+pair-syn-0094,jev-9b noul_v2,duplicate,0.972044050693512,True,yes,yes,dev
+pair-syn-0098,jev-9b noul_v2,duplicate,0.9989188035251573,True,no,no,dev
+pair-syn-0108,jev-9b noul_v2,duplicate,0.9106826186180115,True,yes,yes,dev
+pair-syn-0109,jev-9b noul_v2,duplicate,0.9965137839317322,True,yes,yes,dev
+pair-syn-0116,jev-9b noul_v2,duplicate,0.978981101885438,True,no,no,dev
+pair-syn-0120,jev-9b noul_v2,duplicate,0.9643386006355286,True,yes,yes,dev
+pair-syn-0139,jev-9b noul_v2,duplicate,0.9584550857543945,True,yes,yes,dev
+pair-syn-0141,jev-9b noul_v2,duplicate,0.9710200428962708,True,yes,yes,dev
+pair-syn-0152,jev-9b noul_v2,duplicate,0.9998267292976379,True,yes,yes,dev
+pair-syn-0153,jev-9b noul_v2,duplicate,0.9998112320899963,True,yes,yes,dev
+pair-syn-0159,jev-9b noul_v2,duplicate,0.9992560372920707,True,no,no,dev
+pair-syn-0167,jev-9b noul_v2,duplicate,0.9988758788676932,True,no,no,dev
+pair-syn-0169,jev-9b noul_v2,duplicate,0.9948406284675002,True,no,no,dev
+pair-syn-0170,jev-9b noul_v2,duplicate,0.9871063232421875,True,yes,yes,dev
+pair-syn-0173,jev-9b noul_v2,duplicate,0.9934395616874099,True,no,no,dev
+pair-syn-0174,jev-9b noul_v2,duplicate,0.999954342842102,True,yes,yes,dev
+pair-syn-0181,jev-9b noul_v2,duplicate,0.9999704360961914,True,yes,yes,dev
+pair-syn-0183,jev-9b noul_v2,duplicate,0.9983538422966376,True,no,no,dev
+pair-syn-0185,jev-9b noul_v2,duplicate,0.9999871253967285,True,yes,yes,dev
+pair-syn-0189,jev-9b noul_v2,duplicate,0.9999784231185913,True,yes,yes,dev
+pair-syn-0190,jev-9b noul_v2,duplicate,0.9999868869781494,True,yes,yes,dev
+pair-syn-0193,jev-9b noul_v2,duplicate,0.9999880790710449,True,yes,yes,dev
+pair-syn-0194,jev-9b noul_v2,duplicate,0.9992955172201619,True,no,no,dev
+pair-syn-0001,jev-9b ab_v2,duplicate,0.9851086735725403,True,yes,yes,dev
+pair-syn-0002,jev-9b ab_v2,duplicate,0.9999957084655762,True,yes,yes,dev
+pair-syn-0003,jev-9b ab_v2,duplicate,0.9991230368614197,True,no,no,dev
+pair-syn-0005,jev-9b ab_v2,duplicate,0.9989516735076904,True,no,no,dev
+pair-syn-0006,jev-9b ab_v2,duplicate,0.9686228632926941,True,no,no,dev
+pair-syn-0008,jev-9b ab_v2,duplicate,0.9890305399894714,True,yes,yes,dev
+pair-syn-0012,jev-9b ab_v2,duplicate,0.9944279193878174,True,no,no,dev
+pair-syn-0016,jev-9b ab_v2,duplicate,0.9999978542327881,True,yes,yes,dev
+pair-syn-0019,jev-9b ab_v2,duplicate,0.997702419757843,True,yes,yes,dev
+pair-syn-0024,jev-9b ab_v2,duplicate,0.9973293542861938,True,no,no,dev
+pair-syn-0027,jev-9b ab_v2,duplicate,0.9955688118934631,True,no,no,dev
+pair-syn-0030,jev-9b ab_v2,duplicate,0.9995332956314087,True,no,no,dev
+pair-syn-0031,jev-9b ab_v2,duplicate,0.990326464176178,True,yes,yes,dev
+pair-syn-0034,jev-9b ab_v2,duplicate,0.9911282062530518,True,no,no,dev
+pair-syn-0043,jev-9b ab_v2,duplicate,0.9879472851753235,True,yes,yes,dev
+pair-syn-0046,jev-9b ab_v2,duplicate,0.9990875720977783,True,no,no,dev
+pair-syn-0049,jev-9b ab_v2,duplicate,0.9973293542861938,True,no,no,dev
+pair-syn-0051,jev-9b ab_v2,duplicate,0.9930503368377686,True,yes,yes,dev
+pair-syn-0052,jev-9b ab_v2,duplicate,0.9985718727111816,True,no,no,dev
+pair-syn-0067,jev-9b ab_v2,duplicate,0.998621940612793,True,no,no,dev
+pair-syn-0071,jev-9b ab_v2,duplicate,0.9999439716339111,True,no,no,dev
+pair-syn-0075,jev-9b ab_v2,duplicate,0.9996868371963501,True,no,no,dev
+pair-syn-0083,jev-9b ab_v2,duplicate,0.9987218976020813,True,no,no,dev
+pair-syn-0085,jev-9b ab_v2,duplicate,0.9686228632926941,True,no,no,dev
+pair-syn-0088,jev-9b ab_v2,duplicate,0.9999988079071045,True,yes,yes,dev
+pair-syn-0091,jev-9b ab_v2,duplicate,0.9999535083770752,True,yes,yes,dev
+pair-syn-0092,jev-9b ab_v2,duplicate,0.9936279058456421,True,yes,yes,dev
+pair-syn-0094,jev-9b ab_v2,duplicate,0.9951663017272949,True,yes,yes,dev
+pair-syn-0098,jev-9b ab_v2,duplicate,0.9998788833618164,True,no,no,dev
+pair-syn-0108,jev-9b ab_v2,duplicate,0.993319034576416,True,yes,yes,dev
+pair-syn-0109,jev-9b ab_v2,duplicate,0.9988741278648376,True,yes,yes,dev
+pair-syn-0116,jev-9b ab_v2,duplicate,0.995740532875061,True,no,no,dev
+pair-syn-0120,jev-9b ab_v2,duplicate,0.9880414009094238,True,yes,yes,dev
+pair-syn-0139,jev-9b ab_v2,duplicate,0.9519007205963135,True,yes,yes,dev
+pair-syn-0141,jev-9b ab_v2,duplicate,0.9978774785995483,True,yes,yes,dev
+pair-syn-0152,jev-9b ab_v2,duplicate,0.9999662637710571,True,yes,yes,dev
+pair-syn-0153,jev-9b ab_v2,duplicate,0.9999961853027344,True,yes,yes,dev
+pair-syn-0159,jev-9b ab_v2,duplicate,0.9998856782913208,True,no,no,dev
+pair-syn-0167,jev-9b ab_v2,duplicate,0.9998548030853271,True,no,no,dev
+pair-syn-0169,jev-9b ab_v2,duplicate,0.9997472167015076,True,no,no,dev
+pair-syn-0170,jev-9b ab_v2,duplicate,0.999721348285675,True,yes,yes,dev
+pair-syn-0173,jev-9b ab_v2,duplicate,0.998670220375061,True,no,no,dev
+pair-syn-0174,jev-9b ab_v2,duplicate,0.9999936819076538,True,yes,yes,dev
+pair-syn-0181,jev-9b ab_v2,duplicate,0.9999978542327881,True,yes,yes,dev
+pair-syn-0183,jev-9b ab_v2,duplicate,0.997154712677002,True,no,no,dev
+pair-syn-0185,jev-9b ab_v2,duplicate,0.9999984502792358,True,yes,yes,dev
+pair-syn-0189,jev-9b ab_v2,duplicate,0.999997615814209,True,yes,yes,dev
+pair-syn-0190,jev-9b ab_v2,duplicate,0.9999978542327881,True,yes,yes,dev
+pair-syn-0193,jev-9b ab_v2,duplicate,0.9999988079071045,True,yes,yes,dev
+pair-syn-0194,jev-9b ab_v2,duplicate,0.999251663684845,True,no,no,dev
+pair-syn-0001,jev-9b ba_v2,duplicate,0.9954264760017395,True,yes,yes,dev
+pair-syn-0002,jev-9b ba_v2,duplicate,0.9999971389770508,True,yes,yes,dev
+pair-syn-0003,jev-9b ba_v2,duplicate,0.997684121131897,True,no,no,dev
+pair-syn-0005,jev-9b ba_v2,duplicate,0.9976096153259277,True,no,no,dev
+pair-syn-0006,jev-9b ba_v2,duplicate,0.9225189685821533,True,no,no,dev
+pair-syn-0008,jev-9b ba_v2,duplicate,0.9963921904563904,True,yes,yes,dev
+pair-syn-0012,jev-9b ba_v2,duplicate,0.9796557426452637,True,no,no,dev
+pair-syn-0016,jev-9b ba_v2,duplicate,0.9999986886978149,True,yes,yes,dev
+pair-syn-0019,jev-9b ba_v2,duplicate,0.9999039173126221,True,yes,yes,dev
+pair-syn-0024,jev-9b ba_v2,duplicate,0.9892860054969788,True,no,no,dev
+pair-syn-0027,jev-9b ba_v2,duplicate,0.9823169708251953,True,no,no,dev
+pair-syn-0030,jev-9b ba_v2,duplicate,0.9972214698791504,True,no,no,dev
+pair-syn-0031,jev-9b ba_v2,duplicate,0.9968587160110474,True,yes,yes,dev
+pair-syn-0034,jev-9b ba_v2,duplicate,0.9790129661560059,True,no,no,dev
+pair-syn-0043,jev-9b ba_v2,duplicate,0.9975032210350037,True,yes,yes,dev
+pair-syn-0046,jev-9b ba_v2,duplicate,0.9969203472137451,True,no,no,dev
+pair-syn-0049,jev-9b ba_v2,duplicate,0.9946435689926147,True,no,no,dev
+pair-syn-0051,jev-9b ba_v2,duplicate,0.9990240335464478,True,yes,yes,dev
+pair-syn-0052,jev-9b ba_v2,duplicate,0.9912667870521545,True,no,no,dev
+pair-syn-0067,jev-9b ba_v2,duplicate,0.9925394654273987,True,no,no,dev
+pair-syn-0071,jev-9b ba_v2,duplicate,0.9998227953910828,True,no,no,dev
+pair-syn-0075,jev-9b ba_v2,duplicate,0.9990004897117615,True,no,no,dev
+pair-syn-0083,jev-9b ba_v2,duplicate,0.9939224123954773,True,no,no,dev
+pair-syn-0085,jev-9b ba_v2,duplicate,0.9225189685821533,True,no,no,dev
+pair-syn-0088,jev-9b ba_v2,duplicate,0.9999986886978149,True,yes,yes,dev
+pair-syn-0091,jev-9b ba_v2,duplicate,0.9999749660491943,True,yes,yes,dev
+pair-syn-0092,jev-9b ba_v2,duplicate,0.9988287091255188,True,yes,yes,dev
+pair-syn-0094,jev-9b ba_v2,duplicate,0.9991195797920227,True,yes,yes,dev
+pair-syn-0098,jev-9b ba_v2,duplicate,0.9995856881141663,True,no,no,dev
+pair-syn-0108,jev-9b ba_v2,duplicate,0.998046875,True,yes,yes,dev
+pair-syn-0109,jev-9b ba_v2,duplicate,0.999816358089447,True,yes,yes,dev
+pair-syn-0116,jev-9b ba_v2,duplicate,0.9894529581069946,True,no,no,dev
+pair-syn-0120,jev-9b ba_v2,duplicate,0.9978004097938538,True,yes,yes,dev
+pair-syn-0139,jev-9b ba_v2,duplicate,0.9883196353912354,True,yes,yes,dev
+pair-syn-0141,jev-9b ba_v2,duplicate,0.9994925260543823,True,yes,yes,dev
+pair-syn-0152,jev-9b ba_v2,duplicate,0.9999918937683105,True,yes,yes,dev
+pair-syn-0153,jev-9b ba_v2,duplicate,0.9999966621398926,True,yes,yes,dev
+pair-syn-0159,jev-9b ba_v2,duplicate,0.9996127486228943,True,no,no,dev
+pair-syn-0167,jev-9b ba_v2,duplicate,0.9991125464439392,True,no,no,dev
+pair-syn-0169,jev-9b ba_v2,duplicate,0.9987218976020813,True,no,no,dev
+pair-syn-0170,jev-9b ba_v2,duplicate,0.9999445676803589,True,yes,yes,dev
+pair-syn-0173,jev-9b ba_v2,duplicate,0.9941113591194153,True,no,no,dev
+pair-syn-0174,jev-9b ba_v2,duplicate,0.9999982118606567,True,yes,yes,dev
+pair-syn-0181,jev-9b ba_v2,duplicate,0.9999984502792358,True,yes,yes,dev
+pair-syn-0183,jev-9b ba_v2,duplicate,0.9952795505523682,True,no,no,dev
+pair-syn-0185,jev-9b ba_v2,duplicate,0.9999986886978149,True,yes,yes,dev
+pair-syn-0189,jev-9b ba_v2,duplicate,0.9999985694885254,True,yes,yes,dev
+pair-syn-0190,jev-9b ba_v2,duplicate,0.9999983310699463,True,yes,yes,dev
+pair-syn-0193,jev-9b ba_v2,duplicate,0.9999991655349731,True,yes,yes,dev
+pair-syn-0194,jev-9b ba_v2,duplicate,0.9978262782096863,True,no,no,dev
+pair-syn-0001,jev-9b both_v2,duplicate,0.9902675747871399,True,yes,yes,dev
+pair-syn-0002,jev-9b both_v2,duplicate,0.9999964237213135,True,yes,yes,dev
+pair-syn-0003,jev-9b both_v2,duplicate,0.9984035789966583,True,no,no,dev
+pair-syn-0005,jev-9b both_v2,duplicate,0.9982806444168091,True,no,no,dev
+pair-syn-0006,jev-9b both_v2,duplicate,0.9455709159374237,True,no,no,dev
+pair-syn-0008,jev-9b both_v2,duplicate,0.9927113652229309,True,yes,yes,dev
+pair-syn-0012,jev-9b both_v2,duplicate,0.9870418310165405,True,no,no,dev
+pair-syn-0016,jev-9b both_v2,duplicate,0.9999982714653015,True,yes,yes,dev
+pair-syn-0019,jev-9b both_v2,duplicate,0.9988031685352325,True,yes,yes,dev
+pair-syn-0024,jev-9b both_v2,duplicate,0.9933076798915863,True,no,no,dev
+pair-syn-0027,jev-9b both_v2,duplicate,0.9889428913593292,True,no,no,dev
+pair-syn-0030,jev-9b both_v2,duplicate,0.9983773827552795,True,no,no,dev
+pair-syn-0031,jev-9b both_v2,duplicate,0.9935925900936127,True,yes,yes,dev
+pair-syn-0034,jev-9b both_v2,duplicate,0.9850705862045288,True,no,no,dev
+pair-syn-0043,jev-9b both_v2,duplicate,0.9927252531051636,True,yes,yes,dev
+pair-syn-0046,jev-9b both_v2,duplicate,0.9980039596557617,True,no,no,dev
+pair-syn-0049,jev-9b both_v2,duplicate,0.9959864616394043,True,no,no,dev
+pair-syn-0051,jev-9b both_v2,duplicate,0.9960371851921082,True,yes,yes,dev
+pair-syn-0052,jev-9b both_v2,duplicate,0.9949193298816681,True,no,no,dev
+pair-syn-0067,jev-9b both_v2,duplicate,0.9955807030200958,True,no,no,dev
+pair-syn-0071,jev-9b both_v2,duplicate,0.999883383512497,True,no,no,dev
+pair-syn-0075,jev-9b both_v2,duplicate,0.9993436634540558,True,no,no,dev
+pair-syn-0083,jev-9b both_v2,duplicate,0.9963221549987793,True,no,no,dev
+pair-syn-0085,jev-9b both_v2,duplicate,0.9455709159374237,True,no,no,dev
+pair-syn-0088,jev-9b both_v2,duplicate,0.9999987483024597,True,yes,yes,dev
+pair-syn-0091,jev-9b both_v2,duplicate,0.9999642372131348,True,yes,yes,dev
+pair-syn-0092,jev-9b both_v2,duplicate,0.9962283074855804,True,yes,yes,dev
+pair-syn-0094,jev-9b both_v2,duplicate,0.9971429407596588,True,yes,yes,dev
+pair-syn-0098,jev-9b both_v2,duplicate,0.9997322857379913,True,no,no,dev
+pair-syn-0108,jev-9b both_v2,duplicate,0.995682954788208,True,yes,yes,dev
+pair-syn-0109,jev-9b both_v2,duplicate,0.9993452429771423,True,yes,yes,dev
+pair-syn-0116,jev-9b both_v2,duplicate,0.9925967454910278,True,no,no,dev
+pair-syn-0120,jev-9b both_v2,duplicate,0.9929209053516388,True,yes,yes,dev
+pair-syn-0139,jev-9b both_v2,duplicate,0.9701101779937744,True,yes,yes,dev
+pair-syn-0141,jev-9b both_v2,duplicate,0.9986850023269653,True,yes,yes,dev
+pair-syn-0152,jev-9b both_v2,duplicate,0.9999790787696838,True,yes,yes,dev
+pair-syn-0153,jev-9b both_v2,duplicate,0.9999964237213135,True,yes,yes,dev
+pair-syn-0159,jev-9b both_v2,duplicate,0.9997492134571075,True,no,no,dev
+pair-syn-0167,jev-9b both_v2,duplicate,0.9994836747646332,True,no,no,dev
+pair-syn-0169,jev-9b both_v2,duplicate,0.9992345571517944,True,no,no,dev
+pair-syn-0170,jev-9b both_v2,duplicate,0.999832957983017,True,yes,yes,dev
+pair-syn-0173,jev-9b both_v2,duplicate,0.9963907897472382,True,no,no,dev
+pair-syn-0174,jev-9b both_v2,duplicate,0.9999959468841553,True,yes,yes,dev
+pair-syn-0181,jev-9b both_v2,duplicate,0.999998152256012,True,yes,yes,dev
+pair-syn-0183,jev-9b both_v2,duplicate,0.9962171316146851,True,no,no,dev
+pair-syn-0185,jev-9b both_v2,duplicate,0.9999985694885254,True,yes,yes,dev
+pair-syn-0189,jev-9b both_v2,duplicate,0.9999980926513672,True,yes,yes,dev
+pair-syn-0190,jev-9b both_v2,duplicate,0.9999980926513672,True,yes,yes,dev
+pair-syn-0193,jev-9b both_v2,duplicate,0.9999989867210388,True,yes,yes,dev
+pair-syn-0194,jev-9b both_v2,duplicate,0.9985389709472656,True,no,no,dev
+pair-syn-0001,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0002,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0003,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0005,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0006,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0008,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0012,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0016,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0019,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0024,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0027,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0030,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0031,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0034,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0043,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0046,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0049,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0051,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0052,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0067,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0071,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0075,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0083,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0085,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0088,claude opus 5.5,duplicate,0.99,True,yes,yes,dev
+pair-syn-0091,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0092,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0094,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0098,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0108,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0109,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0116,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0120,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0139,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0141,claude opus 5.5,duplicate,0.95,True,yes,yes,dev
+pair-syn-0152,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0153,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0159,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0167,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0169,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0170,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0173,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0174,claude opus 5.5,duplicate,0.95,True,yes,yes,dev
+pair-syn-0181,claude opus 5.5,duplicate,0.99,True,yes,yes,dev
+pair-syn-0183,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0185,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0189,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0190,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0193,claude opus 5.5,duplicate,0.97,True,yes,yes,dev
+pair-syn-0194,claude opus 5.5,duplicate,0.99,True,no,no,dev
+pair-syn-0001,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0002,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0003,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0005,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0006,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0008,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0012,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0016,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0019,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0024,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0027,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0030,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0031,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0034,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0043,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0046,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0049,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0051,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0052,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0067,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0071,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0075,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0083,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0085,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0088,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0091,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0092,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0094,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0098,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0108,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0109,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0116,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0120,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0139,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0141,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0152,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0153,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0159,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0167,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0169,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0170,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0173,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0174,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0181,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0183,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0185,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0189,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0190,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0193,gpt-6.3-astra,duplicate,1.0,True,yes,yes,dev
+pair-syn-0194,gpt-6.3-astra,duplicate,1.0,True,no,no,dev
+pair-syn-0001,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0002,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0003,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0005,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0006,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0008,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0012,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0016,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0019,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0024,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0027,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0030,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0031,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0034,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0043,gpt-6-luna,duplicate,0.99,True,yes,yes,dev
+pair-syn-0046,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0049,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0051,gpt-6-luna,duplicate,0.99,True,yes,yes,dev
+pair-syn-0052,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0067,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0071,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0075,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0083,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0085,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0088,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0091,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0092,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0094,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0098,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0108,gpt-6-luna,duplicate,0.99,True,yes,yes,dev
+pair-syn-0109,gpt-6-luna,duplicate,0.99,True,yes,yes,dev
+pair-syn-0116,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0120,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0139,gpt-6-luna,duplicate,0.99,True,yes,yes,dev
+pair-syn-0141,gpt-6-luna,duplicate,0.99,True,yes,yes,dev
+pair-syn-0152,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0153,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0159,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0167,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0169,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0170,gpt-6-luna,duplicate,0.99,True,yes,yes,dev
+pair-syn-0173,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0174,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0181,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0183,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0185,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0189,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0190,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0193,gpt-6-luna,duplicate,1.0,True,yes,yes,dev
+pair-syn-0194,gpt-6-luna,duplicate,1.0,True,no,no,dev
+pair-syn-0001,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0002,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0003,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0005,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0006,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0008,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0012,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0016,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0019,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0024,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0027,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0030,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0031,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0034,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0043,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0046,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0049,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0051,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0052,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0067,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0071,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0075,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0083,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0085,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0088,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0091,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0092,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0094,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0098,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0108,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0109,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0116,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0120,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0139,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0141,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0152,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0153,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0159,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0167,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0169,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0170,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0173,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0174,gemini-4-carbon,duplicate,0.99,True,yes,yes,dev
+pair-syn-0181,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0183,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0185,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0189,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0190,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0193,gemini-4-carbon,duplicate,1.0,True,yes,yes,dev
+pair-syn-0194,gemini-4-carbon,duplicate,1.0,True,no,no,dev
+pair-syn-0001,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0002,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0003,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0005,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0006,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0008,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0012,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0016,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0019,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0024,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0027,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0030,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0031,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0034,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0043,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0046,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0049,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0051,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0052,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0067,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0071,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0075,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0083,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0085,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0088,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0091,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0092,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0094,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0098,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0108,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0109,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0116,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0120,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0139,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0141,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0152,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0153,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0159,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0167,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0169,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0170,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0173,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0174,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0181,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0183,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+pair-syn-0185,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0189,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0190,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0193,gemini-3.5-flash-lite,duplicate,1.0,True,yes,yes,dev
+pair-syn-0194,gemini-3.5-flash-lite,duplicate,1.0,True,no,no,dev
+claim-syn-0001,laya claim,claim,0.5911,False,no_issue,duplicate_billing,dev
+claim-syn-0002,laya claim,claim,0.6936,False,arithmetic_error,duplicate_billing,dev
+claim-syn-0003,laya claim,claim,0.9998,False,no_issue,duplicate_billing,dev
+claim-syn-0005,laya claim,claim,0.792,True,no_issue,no_issue,dev
+claim-syn-0006,laya claim,claim,1.0,False,no_issue,missed_discount,dev
+claim-syn-0008,laya claim,claim,0.9964,False,missed_discount,duplicate_billing,dev
+claim-syn-0012,laya claim,claim,0.5025,False,arithmetic_error,no_issue,dev
+claim-syn-0016,laya claim,claim,0.8561,False,no_issue,missed_discount,dev
+claim-syn-0019,laya claim,claim,0.5201,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0024,laya claim,claim,0.7422,False,no_issue,duplicate_billing,dev
+claim-syn-0027,laya claim,claim,0.5205,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0030,laya claim,claim,0.6903,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0031,laya claim,claim,0.9029,False,no_issue,missed_discount,dev
+claim-syn-0034,laya claim,claim,0.9997,False,duplicate_billing,missed_discount,dev
+claim-syn-0043,laya claim,claim,0.7633,False,no_issue,duplicate_billing,dev
+claim-syn-0046,laya claim,claim,0.5886,False,no_issue,duplicate_billing,dev
+claim-syn-0049,laya claim,claim,0.5988,False,duplicate_billing,no_issue,dev
+claim-syn-0051,laya claim,claim,0.7832,False,no_issue,missed_discount,dev
+claim-syn-0052,laya claim,claim,0.8775,False,no_issue,missed_discount,dev
+claim-syn-0067,laya claim,claim,0.507,False,no_issue,missed_discount,dev
+claim-syn-0071,laya claim,claim,0.4106,False,no_issue,arithmetic_error,dev
+claim-syn-0075,laya claim,claim,0.8006,False,no_issue,duplicate_billing,dev
+claim-syn-0083,laya claim,claim,1.0,False,no_issue,missed_discount,dev
+claim-syn-0085,laya claim,claim,0.8501,False,missed_discount,no_issue,dev
+claim-syn-0088,laya claim,claim,0.593,False,no_issue,duplicate_billing,dev
+claim-syn-0091,laya claim,claim,0.9995,True,missed_discount,missed_discount,dev
+claim-syn-0092,laya claim,claim,0.646,False,arithmetic_error,duplicate_billing,dev
+claim-syn-0094,laya claim,claim,0.9985,False,duplicate_billing,missed_discount,dev
+claim-syn-0098,laya claim,claim,0.6102,False,no_issue,duplicate_billing,dev
+claim-syn-0108,laya claim,claim,0.9761,False,no_issue,duplicate_billing,dev
+claim-syn-0109,laya claim,claim,0.5994,True,no_issue,no_issue,dev
+claim-syn-0116,laya claim,claim,0.8878,True,no_issue,no_issue,dev
+claim-syn-0120,laya claim,claim,0.8221,True,no_issue,no_issue,dev
+claim-syn-0139,laya claim,claim,0.8058,False,no_issue,duplicate_billing,dev
+claim-syn-0141,laya claim,claim,0.5303,False,arithmetic_error,duplicate_billing,dev
+claim-syn-0152,laya claim,claim,0.6155,True,no_issue,no_issue,dev
+claim-syn-0153,laya claim,claim,0.9715,False,arithmetic_error,duplicate_billing,dev
+claim-syn-0159,laya claim,claim,0.7079,False,missed_discount,no_issue,dev
+claim-syn-0167,laya claim,claim,0.4891,True,no_issue,no_issue,dev
+claim-syn-0169,laya claim,claim,0.5929,False,no_issue,duplicate_billing,dev
+claim-syn-0170,laya claim,claim,0.9965,True,missed_discount,missed_discount,dev
+claim-syn-0173,laya claim,claim,0.663,True,no_issue,no_issue,dev
+claim-syn-0174,laya claim,claim,0.4929,False,arithmetic_error,duplicate_billing,dev
+claim-syn-0181,laya claim,claim,0.6486,False,no_issue,duplicate_billing,dev
+claim-syn-0183,laya claim,claim,0.9955,False,no_issue,duplicate_billing,dev
+claim-syn-0185,laya claim,claim,0.6874,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0189,laya claim,claim,0.4384,True,no_issue,no_issue,dev
+claim-syn-0190,laya claim,claim,0.53,True,no_issue,no_issue,dev
+claim-syn-0193,laya claim,claim,1.0,False,arithmetic_error,missed_discount,dev
+claim-syn-0194,laya claim,claim,0.9918,False,missed_discount,duplicate_billing,dev
+claim-syn-0001,jev-9b claim,claim,0.5368771553039551,True,no_issue,no_issue,dev
+claim-syn-0002,jev-9b claim,claim,0.6358089447021484,False,arithmetic_error,no_issue,dev
+claim-syn-0003,jev-9b claim,claim,0.7535263299942017,True,no_issue,no_issue,dev
+claim-syn-0005,jev-9b claim,claim,0.9015800952911377,True,no_issue,no_issue,dev
+claim-syn-0006,jev-9b claim,claim,0.4141324460506439,False,no_issue,arithmetic_error,dev
+claim-syn-0008,jev-9b claim,claim,0.858781635761261,True,missed_discount,missed_discount,dev
+claim-syn-0012,jev-9b claim,claim,0.7304669618606567,False,arithmetic_error,no_issue,dev
+claim-syn-0016,jev-9b claim,claim,0.611947238445282,True,no_issue,no_issue,dev
+claim-syn-0019,jev-9b claim,claim,0.6751387119293213,False,arithmetic_error,no_issue,dev
+claim-syn-0024,jev-9b claim,claim,0.6719287037849426,True,no_issue,no_issue,dev
+claim-syn-0027,jev-9b claim,claim,0.7405593991279602,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0030,jev-9b claim,claim,0.8074986934661865,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0031,jev-9b claim,claim,0.6723805665969849,True,no_issue,no_issue,dev
+claim-syn-0034,jev-9b claim,claim,0.3533742427825928,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0043,jev-9b claim,claim,0.6232424378395081,True,no_issue,no_issue,dev
+claim-syn-0046,jev-9b claim,claim,0.49463972449302673,True,no_issue,no_issue,dev
+claim-syn-0049,jev-9b claim,claim,0.9733867645263672,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0051,jev-9b claim,claim,0.630601704120636,True,no_issue,no_issue,dev
+claim-syn-0052,jev-9b claim,claim,0.7647293210029602,True,no_issue,no_issue,dev
+claim-syn-0067,jev-9b claim,claim,0.6721575260162354,True,no_issue,no_issue,dev
+claim-syn-0071,jev-9b claim,claim,0.8611176013946533,True,no_issue,no_issue,dev
+claim-syn-0075,jev-9b claim,claim,0.7261082530021667,True,no_issue,no_issue,dev
+claim-syn-0083,jev-9b claim,claim,0.5276762247085571,True,no_issue,no_issue,dev
+claim-syn-0085,jev-9b claim,claim,0.7797393798828125,True,missed_discount,missed_discount,dev
+claim-syn-0088,jev-9b claim,claim,0.6270293593406677,True,no_issue,no_issue,dev
+claim-syn-0091,jev-9b claim,claim,0.9054610729217529,True,missed_discount,missed_discount,dev
+claim-syn-0092,jev-9b claim,claim,0.6929133534431458,False,arithmetic_error,no_issue,dev
+claim-syn-0094,jev-9b claim,claim,0.36682960391044617,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0098,jev-9b claim,claim,0.7927337884902954,True,no_issue,no_issue,dev
+claim-syn-0108,jev-9b claim,claim,0.5450902581214905,True,no_issue,no_issue,dev
+claim-syn-0109,jev-9b claim,claim,0.606848418712616,True,no_issue,no_issue,dev
+claim-syn-0116,jev-9b claim,claim,0.6824846267700195,True,no_issue,no_issue,dev
+claim-syn-0120,jev-9b claim,claim,0.8355680704116821,True,no_issue,no_issue,dev
+claim-syn-0139,jev-9b claim,claim,0.6539165377616882,True,no_issue,no_issue,dev
+claim-syn-0141,jev-9b claim,claim,0.6866426467895508,False,arithmetic_error,no_issue,dev
+claim-syn-0152,jev-9b claim,claim,0.6264614462852478,True,no_issue,no_issue,dev
+claim-syn-0153,jev-9b claim,claim,0.49083903431892395,False,arithmetic_error,no_issue,dev
+claim-syn-0159,jev-9b claim,claim,0.8295984864234924,True,missed_discount,missed_discount,dev
+claim-syn-0167,jev-9b claim,claim,0.5433540344238281,True,no_issue,no_issue,dev
+claim-syn-0169,jev-9b claim,claim,0.6343300938606262,True,no_issue,no_issue,dev
+claim-syn-0170,jev-9b claim,claim,0.9393258094787598,True,missed_discount,missed_discount,dev
+claim-syn-0173,jev-9b claim,claim,0.625608503818512,True,no_issue,no_issue,dev
+claim-syn-0174,jev-9b claim,claim,0.6816017627716064,False,arithmetic_error,no_issue,dev
+claim-syn-0181,jev-9b claim,claim,0.8008956909179688,True,no_issue,no_issue,dev
+claim-syn-0183,jev-9b claim,claim,0.5963941216468811,True,no_issue,no_issue,dev
+claim-syn-0185,jev-9b claim,claim,0.9464834332466125,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0189,jev-9b claim,claim,0.6003172397613525,True,no_issue,no_issue,dev
+claim-syn-0190,jev-9b claim,claim,0.7957226037979126,True,no_issue,no_issue,dev
+claim-syn-0193,jev-9b claim,claim,0.5654284954071045,False,arithmetic_error,no_issue,dev
+claim-syn-0194,jev-9b claim,claim,0.9031823873519897,True,missed_discount,missed_discount,dev
+claim-syn-0001,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0002,claude opus 5.5,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0003,claude opus 5.5,claim,0.85,True,no_issue,no_issue,dev
+claim-syn-0005,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0006,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0008,claude opus 5.5,claim,0.9,True,missed_discount,missed_discount,dev
+claim-syn-0012,claude opus 5.5,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0016,claude opus 5.5,claim,0.9,True,no_issue,no_issue,dev
+claim-syn-0019,claude opus 5.5,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0024,claude opus 5.5,claim,0.9,True,no_issue,no_issue,dev
+claim-syn-0027,claude opus 5.5,claim,0.85,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0030,claude opus 5.5,claim,0.88,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0031,claude opus 5.5,claim,0.95,True,no_issue,no_issue,dev
+claim-syn-0034,claude opus 5.5,claim,0.8,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0043,claude opus 5.5,claim,0.72,True,no_issue,no_issue,dev
+claim-syn-0046,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0049,claude opus 5.5,claim,0.93,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0051,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0052,claude opus 5.5,claim,0.9,True,no_issue,no_issue,dev
+claim-syn-0067,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0071,claude opus 5.5,claim,0.88,False,no_issue,arithmetic_error,dev
+claim-syn-0075,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0083,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0085,claude opus 5.5,claim,0.93,True,missed_discount,missed_discount,dev
+claim-syn-0088,claude opus 5.5,claim,0.9,True,no_issue,no_issue,dev
+claim-syn-0091,claude opus 5.5,claim,0.93,True,missed_discount,missed_discount,dev
+claim-syn-0092,claude opus 5.5,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0094,claude opus 5.5,claim,0.8,False,duplicate_billing,no_issue,dev
+claim-syn-0098,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0108,claude opus 5.5,claim,0.9,True,no_issue,no_issue,dev
+claim-syn-0109,claude opus 5.5,claim,0.88,False,no_issue,arithmetic_error,dev
+claim-syn-0116,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0120,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0139,claude opus 5.5,claim,0.9,False,no_issue,arithmetic_error,dev
+claim-syn-0141,claude opus 5.5,claim,0.97,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0152,claude opus 5.5,claim,0.9,True,no_issue,no_issue,dev
+claim-syn-0153,claude opus 5.5,claim,0.93,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0159,claude opus 5.5,claim,0.9,True,missed_discount,missed_discount,dev
+claim-syn-0167,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0169,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0170,claude opus 5.5,claim,0.93,True,missed_discount,missed_discount,dev
+claim-syn-0173,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0174,claude opus 5.5,claim,0.97,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0181,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0183,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0185,claude opus 5.5,claim,0.93,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0189,claude opus 5.5,claim,0.88,True,no_issue,no_issue,dev
+claim-syn-0190,claude opus 5.5,claim,0.93,True,no_issue,no_issue,dev
+claim-syn-0193,claude opus 5.5,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0194,claude opus 5.5,claim,0.85,True,missed_discount,missed_discount,dev
+claim-syn-0001,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0002,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0003,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0005,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0006,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0008,gpt-6.3-astra,claim,1.0,True,missed_discount,missed_discount,dev
+claim-syn-0012,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0016,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0019,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0024,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0027,gpt-6.3-astra,claim,0.999,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0030,gpt-6.3-astra,claim,0.999,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0031,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0034,gpt-6.3-astra,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0043,gpt-6.3-astra,claim,0.999,True,no_issue,no_issue,dev
+claim-syn-0046,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0049,gpt-6.3-astra,claim,1.0,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0051,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0052,gpt-6.3-astra,claim,0.999,True,no_issue,no_issue,dev
+claim-syn-0067,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0071,gpt-6.3-astra,claim,0.98,False,no_issue,arithmetic_error,dev
+claim-syn-0075,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0083,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0085,gpt-6.3-astra,claim,1.0,True,missed_discount,missed_discount,dev
+claim-syn-0088,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0091,gpt-6.3-astra,claim,1.0,True,missed_discount,missed_discount,dev
+claim-syn-0092,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0094,gpt-6.3-astra,claim,0.99,False,duplicate_billing,no_issue,dev
+claim-syn-0098,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0108,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0109,gpt-6.3-astra,claim,0.98,True,no_issue,no_issue,dev
+claim-syn-0116,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0120,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0139,gpt-6.3-astra,claim,0.96,True,no_issue,no_issue,dev
+claim-syn-0141,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0152,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0153,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0159,gpt-6.3-astra,claim,1.0,True,missed_discount,missed_discount,dev
+claim-syn-0167,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0169,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0170,gpt-6.3-astra,claim,1.0,True,missed_discount,missed_discount,dev
+claim-syn-0173,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0174,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0181,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0183,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0185,gpt-6.3-astra,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0189,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0190,gpt-6.3-astra,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0193,gpt-6.3-astra,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0194,gpt-6.3-astra,claim,1.0,True,missed_discount,missed_discount,dev
+claim-syn-0001,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0002,gpt-6-luna,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0003,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0005,gpt-6-luna,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0006,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0008,gpt-6-luna,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0012,gpt-6-luna,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0016,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0019,gpt-6-luna,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0024,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0027,gpt-6-luna,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0030,gpt-6-luna,claim,0.98,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0031,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0034,gpt-6-luna,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0043,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0046,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0049,gpt-6-luna,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0051,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0052,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0067,gpt-6-luna,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0071,gpt-6-luna,claim,0.99,False,no_issue,arithmetic_error,dev
+claim-syn-0075,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0083,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0085,gpt-6-luna,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0088,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0091,gpt-6-luna,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0092,gpt-6-luna,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0094,gpt-6-luna,claim,0.98,False,duplicate_billing,no_issue,dev
+claim-syn-0098,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0108,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0109,gpt-6-luna,claim,1.0,False,no_issue,arithmetic_error,dev
+claim-syn-0116,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0120,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0139,gpt-6-luna,claim,0.99,False,no_issue,arithmetic_error,dev
+claim-syn-0141,gpt-6-luna,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0152,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0153,gpt-6-luna,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0159,gpt-6-luna,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0167,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0169,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0170,gpt-6-luna,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0173,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0174,gpt-6-luna,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0181,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0183,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0185,gpt-6-luna,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0189,gpt-6-luna,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0190,gpt-6-luna,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0193,gpt-6-luna,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0194,gpt-6-luna,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0001,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0002,gemini-4-carbon,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0003,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0005,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0006,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0008,gemini-4-carbon,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0012,gemini-4-carbon,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0016,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0019,gemini-4-carbon,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0024,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0027,gemini-4-carbon,claim,0.98,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0030,gemini-4-carbon,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0031,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0034,gemini-4-carbon,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0043,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0046,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0049,gemini-4-carbon,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0051,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0052,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0067,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0071,gemini-4-carbon,claim,0.99,False,no_issue,arithmetic_error,dev
+claim-syn-0075,gemini-4-carbon,claim,0.98,True,no_issue,no_issue,dev
+claim-syn-0083,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0085,gemini-4-carbon,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0088,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0091,gemini-4-carbon,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0092,gemini-4-carbon,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0094,gemini-4-carbon,claim,0.88,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0098,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0108,gemini-4-carbon,claim,0.98,True,no_issue,no_issue,dev
+claim-syn-0109,gemini-4-carbon,claim,0.92,True,no_issue,no_issue,dev
+claim-syn-0116,gemini-4-carbon,claim,0.98,True,no_issue,no_issue,dev
+claim-syn-0120,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0139,gemini-4-carbon,claim,0.95,True,no_issue,no_issue,dev
+claim-syn-0141,gemini-4-carbon,claim,1.0,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0152,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0153,gemini-4-carbon,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0159,gemini-4-carbon,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0167,gemini-4-carbon,claim,0.98,True,no_issue,no_issue,dev
+claim-syn-0169,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0170,gemini-4-carbon,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0173,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0174,gemini-4-carbon,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0181,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0183,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0185,gemini-4-carbon,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0189,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0190,gemini-4-carbon,claim,0.99,True,no_issue,no_issue,dev
+claim-syn-0193,gemini-4-carbon,claim,0.99,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0194,gemini-4-carbon,claim,0.99,True,missed_discount,missed_discount,dev
+claim-syn-0001,gemini-3.5-flash-lite,claim,1.0,False,no_issue,arithmetic_error,dev
+claim-syn-0002,gemini-3.5-flash-lite,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0003,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0005,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0006,gemini-3.5-flash-lite,claim,0.95,True,no_issue,no_issue,dev
+claim-syn-0008,gemini-3.5-flash-lite,claim,0.95,True,missed_discount,missed_discount,dev
+claim-syn-0012,gemini-3.5-flash-lite,claim,0.95,False,arithmetic_error,no_issue,dev
+claim-syn-0016,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0019,gemini-3.5-flash-lite,claim,1.0,False,arithmetic_error,no_issue,dev
+claim-syn-0024,gemini-3.5-flash-lite,claim,0.95,False,no_issue,arithmetic_error,dev
+claim-syn-0027,gemini-3.5-flash-lite,claim,1.0,False,duplicate_billing,no_issue,dev
+claim-syn-0030,gemini-3.5-flash-lite,claim,1.0,False,duplicate_billing,no_issue,dev
+claim-syn-0031,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0034,gemini-3.5-flash-lite,claim,1.0,False,duplicate_billing,no_issue,dev
+claim-syn-0043,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0046,gemini-3.5-flash-lite,claim,0.95,True,no_issue,no_issue,dev
+claim-syn-0049,gemini-3.5-flash-lite,claim,0.99,True,duplicate_billing,duplicate_billing,dev
+claim-syn-0051,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0052,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0067,gemini-3.5-flash-lite,claim,0.95,False,no_issue,arithmetic_error,dev
+claim-syn-0071,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0075,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0083,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0085,gemini-3.5-flash-lite,claim,0.95,True,missed_discount,missed_discount,dev
+claim-syn-0088,gemini-3.5-flash-lite,claim,1.0,False,no_issue,arithmetic_error,dev
+claim-syn-0091,gemini-3.5-flash-lite,claim,0.98,True,missed_discount,missed_discount,dev
+claim-syn-0092,gemini-3.5-flash-lite,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0094,gemini-3.5-flash-lite,claim,1.0,False,duplicate_billing,no_issue,dev
+claim-syn-0098,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0108,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0109,gemini-3.5-flash-lite,claim,0.99,False,no_issue,arithmetic_error,dev
+claim-syn-0116,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0120,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0139,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0141,gemini-3.5-flash-lite,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0152,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0153,gemini-3.5-flash-lite,claim,0.95,True,arithmetic_error,arithmetic_error,dev
+claim-syn-0159,gemini-3.5-flash-lite,claim,0.95,True,missed_discount,missed_discount,dev
+claim-syn-0167,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0169,gemini-3.5-flash-lite,claim,0.95,False,no_issue,arithmetic_error,dev
+claim-syn-0170,gemini-3.5-flash-lite,claim,0.98,True,missed_discount,missed_discount,dev
+claim-syn-0173,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0174,gemini-3.5-flash-lite,claim,0.95,False,arithmetic_error,no_issue,dev
+claim-syn-0181,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0183,gemini-3.5-flash-lite,claim,0.95,False,no_issue,arithmetic_error,dev
+claim-syn-0185,gemini-3.5-flash-lite,claim,1.0,False,duplicate_billing,no_issue,dev
+claim-syn-0189,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0190,gemini-3.5-flash-lite,claim,1.0,True,no_issue,no_issue,dev
+claim-syn-0193,gemini-3.5-flash-lite,claim,1.0,False,arithmetic_error,no_issue,dev
+claim-syn-0194,gemini-3.5-flash-lite,claim,0.95,True,missed_discount,missed_discount,dev

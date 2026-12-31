@@ -1,0 +1,6 @@
+torch==2.14.1+cu130
+transformers==5.27.1  # same as .venv-laya; has JevForDecision and the "decision" pipeline
+peft      # loads JEV's System 1 LoRA from adapter/
+accelerate  # device_map offload: 18 GB of bf16 weights on a 12 GB GPU
+python-dotenv
+psutil

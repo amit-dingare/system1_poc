@@ -1,0 +1,28 @@
+{
+ "g1": [
+  "advertisement",
+  "file_folder",
+  "handwritten",
+  "specification"
+ ],
+ "g2": [
+  "budget",
+  "invoice",
+  "resume"
+ ],
+ "g3": [
+  "email",
+  "form",
+  "letter",
+  "memo"
+ ],
+ "g4": [
+  "news_article",
+  "presentation",
+  "scientific_publication",
+  "scientific_report"
+ ],
+ "g5": [
+  "questionnaire"
+ ]
+}

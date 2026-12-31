@@ -1,0 +1,5 @@
+gliformer @ git+https://github.com/Knowledgator/GLiFormer@e63a2c50313d850971312f98cd91738d994e8f65
+torch==2.14.1+cu130
+python-dotenv
+psutil
+transformers==5.22.2  # last release with Qwen3_5ModelOutputWithPast, which GLiFormer e63a2c5 imports
